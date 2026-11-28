@@ -1,23 +1,18 @@
 window.STATS_FALLBACK = {
- "updated": "2026-11-28T06:15:00+09:00",
+ "updated": "2026-11-29T06:30:00+09:00",
  "sample": false,
  "blog": "drama",
  "blogLabel": "드라마",
  "blogName": "달래의 행복나라 여행기♡",
  "source": "네이버 블로그 관리 통계 + 크리에이터 어드바이저",
  "period": {
-  "start": "2026-11-21",
-  "end": "2026-11-27",
-  "label": "11/21 ~ 11/27 최근 7일 리포트",
+  "start": "2026-11-22",
+  "end": "2026-11-28",
+  "label": "11/22 ~ 11/28 최근 7일 리포트",
   "note": "1주 기록"
  },
  "banner": "",
  "daily": [
-  {
-   "day": "토",
-   "date": "11/21",
-   "views": 2408
-  },
   {
    "day": "일",
    "date": "11/22",
@@ -47,24 +42,29 @@ window.STATS_FALLBACK = {
    "day": "금",
    "date": "11/27",
    "views": 1162
+  },
+  {
+   "day": "토",
+   "date": "11/28",
+   "views": 580
   }
  ],
  "sources": [
   {
    "label": "홈판",
-   "pct": 90.71
+   "pct": 83.3
   },
   {
    "label": "검색",
-   "pct": 1.74
+   "pct": 3.65
   },
   {
    "label": "블로그 안",
-   "pct": 2.86
+   "pct": 4.7
   },
   {
    "label": "엔터판·기타",
-   "pct": 4.7
+   "pct": 8.35
   }
  ],
  "types": [
@@ -88,38 +88,38 @@ window.STATS_FALLBACK = {
  "posts": [
   {
    "type": "home",
-   "title": "\"첫방 4%대 드라마라고?\" 3주 만에 넷플릭스 세계 1위 찍은 SBS 드라마",
-   "views": 4168
+   "title": "'공개 나흘 만에 4개국 1위..' 넷플릭스가 처음 한국에서 만든 드라마",
+   "views": 3874
   },
   {
    "type": "home",
-   "title": "'공개 나흘 만에 4개국 1위..' 넷플릭스가 처음 한국에서 만든 드라마",
-   "views": 3714
+   "title": "\"첫방 4%대 드라마라고?\" 3주 만에 넷플릭스 세계 1위 찍은 SBS 드라마",
+   "views": 2238
   },
   {
    "type": "air",
    "title": "재혼 황후 9·10회, 하인리가 끝내 못 밝힌 비밀.. 시즌2로 이어질까?",
-   "views": 471
+   "views": 504
   },
   {
    "type": "home",
    "title": "'시청률은 2%대였는데..' 8주 동안 시청자들 공감을 쌓은 JTBC 드라마",
-   "views": 143
+   "views": 147
   },
   {
    "type": "home",
    "title": "'코미디인 줄 알았는데..' 첫 회 3.2%에서 최종 9.7%로 끝난 드라마",
-   "views": 133
+   "views": 136
   },
   {
    "type": "home",
    "title": "'시청률 0.2% 였는데..' 종영 3개월만에 넷플릭스 3위한 드라마",
-   "views": 113
+   "views": 98
   },
   {
    "type": "home",
    "title": "'2회 만에 넷플릭스 1위..' 2.9%로 시작해 류승룡이 백상 대상까지 받은 드라마",
-   "views": 87
+   "views": 72
   },
   {
    "type": "home",
@@ -129,12 +129,12 @@ window.STATS_FALLBACK = {
   {
    "type": "home",
    "title": "'시청률 3%대인데, 넷플릭스 1위?' 입소문 타고 올라온 드라마",
-   "views": 47
+   "views": 46
   },
   {
    "type": "home",
    "title": "“1·2회 2%대였는데?” 단 2회 만에 넷플릭스 1위 찍은 한국드라마",
-   "views": 42
+   "views": 46
   },
   {
    "type": "air",
@@ -143,27 +143,19 @@ window.STATS_FALLBACK = {
   },
   {
    "type": "home",
-   "title": "'단 4회 만에 해외가 뒤집혔다..' 5개국 1위 찍은 드라마",
-   "views": 29
+   "title": "'7주 동안 무슨 일이..' 11.3%로 시작해서 18.2%로 끝난 드라마",
+   "views": 23
   }
  ],
  "advisor": {
-  "updated": "2026-11-28T06:12:00+09:00",
+  "updated": "2026-11-29T06:25:00+09:00",
   "source": "네이버 크리에이터 어드바이저",
   "url": "https://creator-advisor.naver.com/naver_blog/miae0207",
   "channel": "달래의 행복나라 여행기♡ (miae0207)",
-  "day": "2026-11-27",
-  "dayLabel": "11/27 (금)",
+  "day": "2026-11-28",
+  "dayLabel": "11/28 (토)",
   "revenue": {
    "daily": [
-    {
-     "date": "11/21",
-     "day": "토",
-     "won": 2275,
-     "impressions": 1132,
-     "clicks": 12,
-     "ctr": 1.06
-    },
     {
      "date": "11/22",
      "day": "일",
@@ -207,14 +199,22 @@ window.STATS_FALLBACK = {
     {
      "date": "11/27",
      "day": "금",
+     "won": 2445,
+     "impressions": 1009,
+     "clicks": 12,
+     "ctr": 1.19
+    },
+    {
+     "date": "11/28",
+     "day": "토",
      "won": null,
      "impressions": null,
      "clicks": null,
      "ctr": null
     }
    ],
-   "total7": 9712,
-   "avg7": 1619,
+   "total7": 9882,
+   "avg7": 1647,
    "settledDays": 6,
    "pendingDays": 1,
    "yesterday": null,
@@ -229,51 +229,59 @@ window.STATS_FALLBACK = {
    }
   },
   "traffic": {
-   "views": 1162,
-   "viewsDelta": 594,
-   "viewsPct": 104.6,
-   "mainInflow": 1084,
-   "searchInflow": 20
+   "views": 580,
+   "viewsDelta": -582,
+   "viewsPct": -50.1,
+   "mainInflow": 494,
+   "searchInflow": 21
   },
   "rising": [
    {
     "rank": 1,
-    "title": "재혼 황후 9·10회, 하인리가 끝내 못 밝힌 비밀.. 시즌2로 이어질까?",
-    "created": "2026. 11. 26.",
-    "views": 462,
-    "delta": 453,
-    "is_new": true
-   },
-   {
-    "rank": 2,
-    "title": "\"첫방 4%대 드라마라고?\" 3주 만에 넷플릭스 세계 1위 찍은 SBS 드라마",
-    "created": "2026. 11. 13.",
-    "views": 56,
-    "delta": 52,
+    "title": "'코미디인 줄 알았는데..' 첫 회 3.2%에서 최종 9.7%로 끝난 드라마",
+    "created": "2026. 11. 20.",
+    "views": 44,
+    "delta": 18,
     "is_new": false
    },
    {
+    "rank": 2,
+    "title": "'시청률은 2%대였는데..' 8주 동안 시청자들 공감을 쌓은 JTBC 드라마",
+    "created": "2026. 11. 18.",
+    "views": 7,
+    "delta": 7,
+    "is_new": true
+   },
+   {
     "rank": 3,
-    "title": "'공개 나흘 만에 4개국 1위..' 넷플릭스가 처음 한국에서 만든 드라마",
-    "created": "2026. 11. 11.",
-    "views": 513,
-    "delta": 47,
+    "title": "“1·2회 2%대였는데?” 단 2회 만에 넷플릭스 1위 찍은 한국드라마",
+    "created": "2026. 11. 17.",
+    "views": 6,
+    "delta": 5,
     "is_new": false
    },
    {
     "rank": 4,
-    "title": "'코미디인 줄 알았는데..' 첫 회 3.2%에서 최종 9.7%로 끝난 드라마",
-    "created": "2026. 11. 20.",
-    "views": 26,
-    "delta": 16,
-    "is_new": false
+    "title": "\"천만 배우가 형사로 돌아왔다\" 푸른길 기본정보·출연진 정리",
+    "created": "2026. 11. 13.",
+    "views": 4,
+    "delta": 4,
+    "is_new": true
    },
    {
     "rank": 5,
-    "title": "\"깜짝 커플 발표\" 최현욱♥정채연.. 알고 보니 로맨스 드라마 주연",
-    "created": "2026. 11. 26.",
-    "views": 11,
-    "delta": 11,
+    "title": "\"한유리 대신 강혜성\" 굿파트너2 출연진·OTT 정리",
+    "created": "2026. 10. 30.",
+    "views": 4,
+    "delta": 4,
+    "is_new": true
+   },
+   {
+    "rank": 6,
+    "title": "나인투식스 2회, 법무팀에서 쫓겨난 건 강이지만이 아니었다",
+    "created": "2026. 11. 28.",
+    "views": 3,
+    "delta": 3,
     "is_new": true
    }
   ],
@@ -310,78 +318,78 @@ window.STATS_FALLBACK = {
    }
   ],
   "audience": {
-   "basis": "통합 데이터 > 방문 사용자 분석 (조회수 기준, 2026-11-27)",
+   "basis": "통합 데이터 > 방문 사용자 분석 (조회수 기준, 2026-11-28)",
    "device": [
     {
      "label": "모바일",
-     "pct": 98.3
+     "pct": 97.4
     },
     {
      "label": "PC",
-     "pct": 1.7
+     "pct": 2.6
     }
    ],
    "gender": [
     {
      "label": "여자",
-     "pct": 73.8
+     "pct": 60.3
     },
     {
      "label": "남자",
-     "pct": 26.2
+     "pct": 39.7
     }
    ],
    "age_band": {
     "label": "45~54세",
-    "pct": 50.5
+    "pct": 50.8
    },
    "age_top": [
     {
+     "label": "45~49 남성",
+     "pct": 15.8
+    },
+    {
      "label": "45~49 여성",
-     "pct": 19.5
+     "pct": 14.8
     },
     {
      "label": "50~54 여성",
-     "pct": 17.1
+     "pct": 14.2
     },
     {
      "label": "55~59 여성",
-     "pct": 13.9
+     "pct": 10.7
     },
     {
      "label": "40~44 여성",
-     "pct": 12.3
-    },
-    {
-     "label": "45~49 남성",
-     "pct": 9.9
+     "pct": 8.4
     }
    ],
    "country_top": [
     {
      "label": "대한민국",
-     "pct": 98.5
-    },
-    {
-     "label": "베트남",
-     "pct": 0.3
-    },
-    {
-     "label": "일본",
-     "pct": 0.3
+     "pct": 98.1
     },
     {
      "label": "미국",
+     "pct": 0.7
+    },
+    {
+     "label": "아랍에미리트",
      "pct": 0.3
     },
     {
      "label": "인도네시아",
+     "pct": 0.3
+    },
+    {
+     "label": "일본",
      "pct": 0.2
     }
    ],
    "peak_hour": {
-    "label": "13시",
-    "views": 122
+    "label": "21시",
+    "views": 45
    }
   },
   "searchTerms": [
@@ -391,102 +399,102 @@ window.STATS_FALLBACK = {
     "label": "드라마",
     "terms": [
      {
-      "t": "라이어 원작 결말",
-      "n": 59,
-      "new": false
-     },
-     {
-      "t": "라이어 드라마",
-      "n": 47,
-      "new": false
-     },
-     {
-      "t": "라이어",
-      "n": 40,
-      "new": false
-     },
-     {
-      "t": "라이어 9회",
-      "n": 25,
-      "new": false
-     },
-     {
-      "t": "재혼황후 결말",
-      "n": 14,
-      "new": false
-     },
-     {
-      "t": "라이어 기본정보",
-      "n": 9,
+      "t": "라이어 9회 줄거리",
+      "n": 77,
       "new": false
      },
      {
       "t": "푸른길 기본정보",
-      "n": 9,
-      "new": false
-     },
-     {
-      "t": "재혼황후 몇부작",
-      "n": 8,
-      "new": false
-     },
-     {
-      "t": "나인 투 식스 기본정보",
-      "n": 7,
+      "n": 12,
       "new": false
      },
      {
       "t": "100일의 거짓말",
-      "n": 6,
+      "n": 9,
       "new": false
      },
      {
-      "t": "오늘은 여우비",
-      "n": 6,
+      "t": "라이어",
+      "n": 8,
       "new": false
      },
      {
-      "t": "푸른길 결말",
-      "n": 5,
-      "new": false
-     },
-     {
-      "t": "재혼황후",
-      "n": 5,
-      "new": false
-     },
-     {
-      "t": "라이어 몇부작",
-      "n": 5,
+      "t": "대리수능 기본정보",
+      "n": 7,
       "new": false
      },
      {
       "t": "푸른길",
-      "n": 4,
+      "n": 6,
       "new": false
      },
      {
-      "t": "재혼 황후 기본정보",
+      "t": "굿파트너2",
+      "n": 5,
+      "new": false
+     },
+     {
+      "t": "라이어 원작 결말",
       "n": 3,
       "new": false
      },
      {
-      "t": "욕망의 덫 몇부작",
+      "t": "라이어 드라마",
       "n": 2,
       "new": false
      },
      {
-      "t": "가족관계증명서 90회",
+      "t": "재혼황후 결말",
+      "n": 2,
+      "new": false
+     },
+     {
+      "t": "라이어 기본정보",
+      "n": 1,
+      "new": false
+     },
+     {
+      "t": "푸른길 결말",
+      "n": 1,
+      "new": false
+     },
+     {
+      "t": "100일의 거짓말 15회",
       "n": null,
       "new": true
      },
      {
-      "t": "금토드라마",
+      "t": "100일의 거짓말 15회 줄거리",
       "n": null,
       "new": true
      },
      {
-      "t": "욕망의 덫 67회",
+      "t": "라이어 10회",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "라이어 강지선 살해 용의자 체포",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "100일의 거짓말 스즈키",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "100일의 거짓말 홍석원",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "사랑이온다 한결 친부모 등장",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "나는 솔로 34기",
       "n": null,
       "new": true
      }
@@ -498,97 +506,102 @@ window.STATS_FALLBACK = {
     "label": "방송",
     "terms": [
      {
+      "t": "연애남매2",
+      "n": 27,
+      "new": false
+     },
+     {
+      "t": "그것이 알고 싶다 1513회",
+      "n": 22,
+      "new": false
+     },
+     {
+      "t": "김용건 와이프",
+      "n": 19,
+      "new": false
+     },
+     {
       "t": "그냥사람친구 기본정보",
-      "n": 57,
+      "n": 2,
       "new": false
-     },
-     {
-      "t": "무쇠소녀단3 쇼트트랙 도전 시작",
-      "n": 26,
-      "new": false
-     },
-     {
-      "t": "미성숙부부 개늑시",
-      "n": 23,
-      "new": false
-     },
-     {
-      "t": "이숙캠 미성숙부부",
-      "n": 15,
-      "new": false
-     },
-     {
-      "t": "계약결혼",
-      "n": 6,
-      "new": false
-     },
-     {
-      "t": "연애남매2 오늘 첫 공개",
-      "n": null,
-      "new": true
-     },
-     {
-      "t": "초등생 교사 폭행 영상",
-      "n": null,
-      "new": true
-     },
-     {
-      "t": "강시후 전국대회 준우승",
-      "n": null,
-      "new": true
      },
      {
       "t": "손연재 부부 30억 기부",
+      "n": 2,
+      "new": false
+     },
+     {
+      "t": "그냥사람친구 첫 방송 시청률 5%",
       "n": null,
       "new": true
      },
      {
-      "t": "이혼숙려캠프 2000년생 부부 갈등",
+      "t": "그냥사람친구 첫 방송 시작",
       "n": null,
       "new": true
      },
      {
-      "t": "강시후 골프 준우승",
+      "t": "그냥사람친구 첫방",
       "n": null,
       "new": true
      },
      {
-      "t": "나 혼자 산다 675회",
+      "t": "이지아 유튜브 데뷔",
       "n": null,
       "new": true
      },
      {
-      "t": "강시후 골프대회 준우승",
+      "t": "그것이알고싶다 창녕 아기 유기 사건",
       "n": null,
       "new": true
      },
      {
-      "t": "이준효",
+      "t": "그것이 알고싶다",
       "n": null,
       "new": true
      },
      {
-      "t": "이동연 팬 편지 논란",
+      "t": "임찬규 손새은 결혼",
       "n": null,
       "new": true
      },
      {
-      "t": "양홍원 원현주 이혼",
+      "t": "임찬규 손새은 12월 결혼",
       "n": null,
       "new": true
      },
      {
-      "t": "티빙 환승연애5 2027년 방영 확정",
+      "t": "무엇이든 해줄지니 지수 통큰소비",
       "n": null,
       "new": true
      },
      {
-      "t": "연애남매2 제주도 합숙 공개",
+      "t": "이병호 의사",
       "n": null,
       "new": true
      },
      {
-      "t": "오정세 최성곤 1위",
+      "t": "이병호 의사 프로필",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "연애남매2 출연진",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "김광규 연희동 자가 마련",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "비서진 지수",
+      "n": null,
+      "new": true
+     },
+     {
+      "t": "임원희 아파트",
       "n": null,
       "new": true
      }
@@ -600,57 +613,52 @@ window.STATS_FALLBACK = {
     "label": "자동차",
     "terms": [
      {
-      "t": "렉스턴 신형",
-      "n": 19,
+      "t": "pv5",
+      "n": 38,
       "new": false
      },
      {
-      "t": "포터 풀체인지",
-      "n": 15,
+      "t": "셀토스",
+      "n": 17,
       "new": false
      },
      {
-      "t": "bmw x3",
-      "n": 11,
-      "new": false
-     },
-     {
-      "t": "현대차 신형 7인승 하이브리드 SUV 포착",
-      "n": 11,
-      "new": false
-     },
-     {
-      "t": "폴스타4",
-      "n": 8,
-      "new": false
-     },
-     {
-      "t": "싼타페 페이스리프트",
-      "n": 5,
-      "new": false
-     },
-     {
-      "t": "엔진오일 교환주기",
-      "n": 5,
-      "new": false
-     },
-     {
-      "t": "렉서스 es300h",
-      "n": 5,
+      "t": "gv90",
+      "n": 12,
       "new": false
      },
      {
       "t": "볼보 ex30",
+      "n": 10,
+      "new": false
+     },
+     {
+      "t": "니로 하이브리드",
+      "n": 10,
+      "new": false
+     },
+     {
+      "t": "렉스턴",
+      "n": 10,
+      "new": false
+     },
+     {
+      "t": "폴스타4",
       "n": 5,
       "new": false
      },
      {
-      "t": "렉서스 nx350h",
+      "t": "제네시스 gv90",
       "n": 4,
       "new": false
      },
      {
-      "t": "2027 테슬라 모델 3 포토",
+      "t": "bmw x3",
+      "n": 4,
+      "new": false
+     },
+     {
+      "t": "뷰익 일렉트라 E7",
       "n": 4,
       "new": false
      },
@@ -660,17 +668,7 @@ window.STATS_FALLBACK = {
       "new": false
      },
      {
-      "t": "렉스턴",
-      "n": 1,
-      "new": false
-     },
-     {
-      "t": "제네시스 gv90",
-      "n": 1,
-      "new": false
-     },
-     {
-      "t": "아반떼 신형",
+      "t": "싼타페 페이스리프트",
       "n": 1,
       "new": false
      },
@@ -680,14 +678,14 @@ window.STATS_FALLBACK = {
       "new": false
      },
      {
-      "t": "뷰익 일렉트라 E7",
+      "t": "렉서스 es300h",
       "n": 1,
       "new": false
      },
      {
-      "t": "철도파업",
-      "n": null,
-      "new": true
+      "t": "스포티지",
+      "n": 1,
+      "new": false
      }
     ]
    },
@@ -701,103 +699,103 @@ window.STATS_FALLBACK = {
   "mainTop": [
    {
     "rank": 1,
-    "title": "다이어트가 성형 백배인 이유 ..ㄷㄷ",
-    "url": "https://blog.naver.com/jayuyu/224494128571"
+    "title": "알고보니 중국산 ㅠㅠ 창억떡 호박인절미 웨이팅 안하고 5년째 쿠팡 구매 내돈내산 찐후기 가격 칼로리까지",
+    "url": "https://blog.naver.com/zhujioz335/224487559793"
    },
    {
     "rank": 2,
-    "title": "코스트코 에르노 패딩 다시 들어왔어요… 가격 실화인가요?",
-    "url": "https://blog.naver.com/tock1004/224489954845"
+    "title": "양악 아니고 하악수술 한 나솔 33기 영철.. 대체 얼마나 잘생겨질까?",
+    "url": "https://blog.naver.com/lovelyrael/224491522313"
    },
    {
     "rank": 3,
-    "title": "100일의거짓말 기억을 잃었을 뿐 죽지 않은 소란의 딸 금서희",
-    "url": "https://blog.naver.com/seasun16/224490156120"
+    "title": "드레스 잘못 입은 줄 알았는데...제니가 입자 난리 난 역대급 드레스",
+    "url": "https://blog.naver.com/pflog/224486915352"
    },
    {
     "rank": 4,
-    "title": "올겨울 아줌마 교복은 몽클 패딩 대신 100만원 이하 패딩임.. 안예쁨 VS 고급스러움",
-    "url": "https://blog.naver.com/qufqlc08/224478975609"
-   },
-   {
-    "rank": 5,
     "title": "\"1970~1973년생은 날벼락 맞겠네\" 국민연금 60세부터 생활비로 쓰려 했는데... 정상수령은 65세라니 '걱정'",
     "url": "https://blog.naver.com/yoonkone/224475104226"
    },
    {
-    "rank": 6,
-    "title": "예쁜 얼굴은 아닌데.. 이상하게 자꾸 눈길간다는 채령 실물 후기",
-    "url": "https://blog.naver.com/xoouu/224480600924"
-   },
-   {
-    "rank": 7,
-    "title": "실물 본 사람들 다 놀람.. 인형이 걸어 나온 줄 알았다는 여배우",
-    "url": "https://blog.naver.com/chikachika85/224486638212"
-   },
-   {
-    "rank": 8,
-    "title": "\"소득 재산 조건 없어요\" 내년부터 1인당 최대 15만 원 뿌린다는데",
-    "url": "https://blog.naver.com/qkqk0456/224487091680"
-   },
-   {
-    "rank": 9,
-    "title": "'첫방 시청률 0%대'의 굴욕… 정작 해외에서 통했다, LA 여우주연상까지 받은 힐링 드라마",
-    "url": "https://blog.naver.com/kkultipcloud/224487649999"
-   },
-   {
-    "rank": 10,
-    "title": "\"전국민이 사기당했나\" 국민연금 조기수령 미처 몰랐던 치명적인 함정",
-    "url": "https://blog.naver.com/swifty_7/224492097835"
-   },
-   {
-    "rank": 11,
-    "title": "\"1964~1974년생은 잠 다 잤네\" 65세 정년연장, 운명 갈리는 날 잡혔다는데",
-    "url": "https://blog.naver.com/troilos/224487593883"
-   },
-   {
-    "rank": 12,
-    "title": "\"어쩐지 일본인보다 더 일본인 같더라니…\", <100일의 거짓말> 후쿠다 김중희, 초2부터 고3까지 일본에서 살았다.",
-    "url": "https://blog.naver.com/riverain14/224482080210"
-   },
-   {
-    "rank": 13,
-    "title": "46세 배윤정은 목도 같이 했다는데… 안면거상과 뭐가 다를까?",
-    "url": "https://blog.naver.com/soldi77/224482179017"
-   },
-   {
-    "rank": 14,
-    "title": "100일의 거짓말 김명남 집안이 예사롭지 않다?! 아빠 박학기 엄마 우뢰매 언니 걸그룹",
-    "url": "https://blog.naver.com/dog_mina/224489583493"
-   },
-   {
-    "rank": 15,
-    "title": "권상우가 제일 예쁘다고 했던 .. 단발로 나타난 40세 여배우",
-    "url": "https://blog.naver.com/chikachika85/224486638445"
-   },
-   {
-    "rank": 16,
+    "rank": 5,
     "title": "\"65세부터 무조건 세금뗀다?“ 국민연금 150만 원 과세 기준이라는데",
     "url": "https://blog.naver.com/qkqk0456/224489863687"
    },
    {
+    "rank": 6,
+    "title": "다이어트가 성형 백배인 이유 ..ㄷㄷ",
+    "url": "https://blog.naver.com/jayuyu/224494128571"
+   },
+   {
+    "rank": 7,
+    "title": "\"돈 쓰지 마\" 하던 남대문 스카프 아저씨 한 달 수익, 따져봤더니..",
+    "url": "https://blog.naver.com/jk881822/224476531770"
+   },
+   {
+    "rank": 8,
+    "title": "천만원어치 입고 국방색 아줌마룩 소리 들은 여배우 패션",
+    "url": "https://blog.naver.com/dabiniii-559/224489544399"
+   },
+   {
+    "rank": 9,
+    "title": "\"사돈 처녀 결혼식에 축의금 150만원을 냈는데..\" 며느리가 다음 날 보낸 문자에 굳었다",
+    "url": "https://blog.naver.com/rkdmfskfdp42/224469572462"
+   },
+   {
+    "rank": 10,
+    "title": "코스트코 에르노 패딩 다시 들어왔어요… 가격 실화인가요?",
+    "url": "https://blog.naver.com/tock1004/224489954845"
+   },
+   {
+    "rank": 11,
+    "title": "KT 위즈 내야수 오윤석, KIA 타이거즈와 FA 계약 맺고 새로운 도전을 할까? 김도영 대신 3루수 맡을까?",
+    "url": "https://blog.naver.com/gaoblade/224495023422"
+   },
+   {
+    "rank": 12,
+    "title": "몸에 천만원을 걸치는 재력... 전도연의 어른 여자 패션",
+    "url": "https://blog.naver.com/miming_z/224493911114"
+   },
+   {
+    "rank": 13,
+    "title": "\"전국민이 사기당했나\" 국민연금 조기수령 미처 몰랐던 치명적인 함정",
+    "url": "https://blog.naver.com/swifty_7/224492097835"
+   },
+   {
+    "rank": 14,
+    "title": "충격적 결말! 日 명장 매직 끝났다! \"김연경 원더독스에 지는 수준\" 완전히 망한 흥국생명, 5연패 수렁...선수들 발전이 없다!",
+    "url": "https://blog.naver.com/sports_complex/224495331187"
+   },
+   {
+    "rank": 15,
+    "title": "[계약결혼] 16기 상철 아이즈매거진 영숙 소개팅 영상 삭제 요구, 미수용시 법적 대응 예고",
+    "url": "https://blog.naver.com/dodongtak0/224495027322"
+   },
+   {
+    "rank": 16,
+    "title": "191만원대 같은 옷인데 머리가 다 했네.. 김현주·송지효·채정안 원피스",
+    "url": "https://blog.naver.com/choyam_/224495275219"
+   },
+   {
     "rank": 17,
-    "title": "16기 상철 강정환 목격담으로 28기 영숙 정유진부터 아이들도 현커나 재혼 가능? (계약결혼)",
-    "url": "https://blog.naver.com/19hwang74/224493790430"
+    "title": "드레스 300벌 입어 보고 고른 게..'이끼색' 드레스?? 칸 첫 레드카펫 아이유",
+    "url": "https://blog.naver.com/jbidea/224489601399"
    },
    {
     "rank": 18,
-    "title": "얼굴은 소멸 직전인데.. 161cm 여배우의 넘사벽 비율",
-    "url": "https://blog.naver.com/influha/224488320724"
+    "title": "'안 어울린다'욕 엄청 먹었다! 100일의 거짓말 송지효가 떠올리게 한 시청률 50% 국민 사극",
+    "url": "https://blog.naver.com/odri2058/224491192859"
    },
    {
     "rank": 19,
-    "title": "엇갈린 희비, 청룡영화상 가능한 사랑 4관왕 암살자들 유해진 무관",
-    "url": "https://blog.naver.com/dearwinterrain/224492295519"
+    "title": "시부모님 패딩은 180만원.. 저희 아빠 점퍼는 19만원 ..이거 맞나요?",
+    "url": "https://blog.naver.com/crimori/224479488900"
    },
    {
     "rank": 20,
-    "title": "“단발이 신의 한 수였네..” 데뷔 19년 만에 인생머리하고 리즈 찍는 여배우 (+드레스)",
-    "url": "https://blog.naver.com/dbwlduf1/224487472310"
+    "title": "이애영은 살아 있다?.. 스즈키가 13년 버틴 이유까지, 반전 예측 쏟아진 100일의 거짓말",
+    "url": "https://blog.naver.com/businessfinder/224491888728"
    }
   ]
  }
