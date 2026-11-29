@@ -1,23 +1,18 @@
 {
-  "updated": "2026-11-29T06:30:00+09:00",
+  "updated": "2026-11-30T06:40:00+09:00",
   "sample": false,
   "blog": "drama",
   "blogLabel": "드라마",
   "blogName": "달래의 행복나라 여행기♡",
   "source": "네이버 블로그 관리 통계 + 크리에이터 어드바이저",
   "period": {
-    "start": "2026-11-22",
-    "end": "2026-11-28",
-    "label": "11/22 ~ 11/28 최근 7일 리포트",
+    "start": "2026-11-23",
+    "end": "2026-11-29",
+    "label": "11/23 ~ 11/29 최근 7일 리포트",
     "note": "1주 기록"
   },
   "banner": "",
   "daily": [
-    {
-      "day": "일",
-      "date": "11/22",
-      "views": 2164
-    },
     {
       "day": "월",
       "date": "11/23",
@@ -47,24 +42,29 @@
       "day": "토",
       "date": "11/28",
       "views": 580
+    },
+    {
+      "day": "일",
+      "date": "11/29",
+      "views": 633
     }
   ],
   "sources": [
     {
       "label": "홈판",
-      "pct": 83.3
+      "pct": 84.91
     },
     {
       "label": "검색",
-      "pct": 3.65
+      "pct": 7.06
     },
     {
       "label": "블로그 안",
-      "pct": 4.7
+      "pct": 3.85
     },
     {
       "label": "엔터판·기타",
-      "pct": 8.35
+      "pct": 4.18
     }
   ],
   "types": [
@@ -89,37 +89,37 @@
     {
       "type": "home",
       "title": "'공개 나흘 만에 4개국 1위..' 넷플릭스가 처음 한국에서 만든 드라마",
-      "views": 3874
+      "views": 3431
     },
     {
       "type": "home",
       "title": "\"첫방 4%대 드라마라고?\" 3주 만에 넷플릭스 세계 1위 찍은 SBS 드라마",
-      "views": 2238
+      "views": 1082
     },
     {
       "type": "air",
       "title": "재혼 황후 9·10회, 하인리가 끝내 못 밝힌 비밀.. 시즌2로 이어질까?",
-      "views": 504
-    },
-    {
-      "type": "home",
-      "title": "'시청률은 2%대였는데..' 8주 동안 시청자들 공감을 쌓은 JTBC 드라마",
-      "views": 147
+      "views": 516
     },
     {
       "type": "home",
       "title": "'코미디인 줄 알았는데..' 첫 회 3.2%에서 최종 9.7%로 끝난 드라마",
-      "views": 136
+      "views": 318
     },
     {
       "type": "home",
-      "title": "'시청률 0.2% 였는데..' 종영 3개월만에 넷플릭스 3위한 드라마",
-      "views": 98
+      "title": "'시청률은 2%대였는데..' 8주 동안 시청자들 공감을 쌓은 JTBC 드라마",
+      "views": 115
     },
     {
       "type": "home",
       "title": "'2회 만에 넷플릭스 1위..' 2.9%로 시작해 류승룡이 백상 대상까지 받은 드라마",
-      "views": 72
+      "views": 71
+    },
+    {
+      "type": "home",
+      "title": "'시청률 0.2% 였는데..' 종영 3개월만에 넷플릭스 3위한 드라마",
+      "views": 62
     },
     {
       "type": "home",
@@ -127,43 +127,35 @@
       "views": 50
     },
     {
+      "type": "air",
+      "title": "100일의 거짓말 14회, 사토를 칠 방법보다 놀라운 건 마지막 5분이었다",
+      "views": 41
+    },
+    {
       "type": "home",
       "title": "'시청률 3%대인데, 넷플릭스 1위?' 입소문 타고 올라온 드라마",
-      "views": 46
+      "views": 34
     },
     {
       "type": "home",
       "title": "“1·2회 2%대였는데?” 단 2회 만에 넷플릭스 1위 찍은 한국드라마",
-      "views": 46
-    },
-    {
-      "type": "air",
-      "title": "100일의 거짓말 14회, 사토를 칠 방법보다 놀라운 건 마지막 5분이었다",
-      "views": 40
+      "views": 31
     },
     {
       "type": "home",
-      "title": "'7주 동안 무슨 일이..' 11.3%로 시작해서 18.2%로 끝난 드라마",
-      "views": 23
+      "title": "\"첫방 보고 접은 사람 손\" 시청률 역주행 드라마 순위 정리",
+      "views": 22
     }
   ],
   "advisor": {
-    "updated": "2026-11-29T06:25:00+09:00",
+    "updated": "2026-11-30T06:35:00+09:00",
     "source": "네이버 크리에이터 어드바이저",
     "url": "https://creator-advisor.naver.com/naver_blog/miae0207",
     "channel": "달래의 행복나라 여행기♡ (miae0207)",
-    "day": "2026-11-28",
-    "dayLabel": "11/28 (토)",
+    "day": "2026-11-29",
+    "dayLabel": "11/29 (일)",
     "revenue": {
       "daily": [
-        {
-          "date": "11/22",
-          "day": "일",
-          "won": 2736,
-          "impressions": 1137,
-          "clicks": 17,
-          "ctr": 1.5
-        },
         {
           "date": "11/23",
           "day": "월",
@@ -207,14 +199,22 @@
         {
           "date": "11/28",
           "day": "토",
+          "won": 733,
+          "impressions": 364,
+          "clicks": 6,
+          "ctr": 1.65
+        },
+        {
+          "date": "11/29",
+          "day": "일",
           "won": null,
           "impressions": null,
           "clicks": null,
           "ctr": null
         }
       ],
-      "total7": 9882,
-      "avg7": 1647,
+      "total7": 7879,
+      "avg7": 1313,
       "settledDays": 6,
       "pendingDays": 1,
       "yesterday": null,
@@ -229,57 +229,57 @@
       }
     },
     "traffic": {
-      "views": 580,
-      "viewsDelta": -582,
-      "viewsPct": -50.1,
-      "mainInflow": 494,
-      "searchInflow": 21
+      "views": 633,
+      "viewsDelta": 53,
+      "viewsPct": 9.1,
+      "mainInflow": 541,
+      "searchInflow": 44
     },
     "rising": [
       {
         "rank": 1,
         "title": "'코미디인 줄 알았는데..' 첫 회 3.2%에서 최종 9.7%로 끝난 드라마",
         "created": "2026. 11. 20.",
-        "views": 44,
-        "delta": 18,
+        "views": 198,
+        "delta": 154,
         "is_new": false
       },
       {
         "rank": 2,
-        "title": "'시청률은 2%대였는데..' 8주 동안 시청자들 공감을 쌓은 JTBC 드라마",
-        "created": "2026. 11. 18.",
+        "title": "\"첫방 4%대 드라마라고?\" 3주 만에 넷플릭스 세계 1위 찍은 SBS 드라마",
+        "created": "2026. 11. 13.",
+        "views": 61,
+        "delta": 51,
+        "is_new": false
+      },
+      {
+        "rank": 3,
+        "title": "뱀꿈해몽 총정리ㅣ상황별 해석 한눈에 알아보기",
+        "created": "2026. 03. 23.",
         "views": 7,
         "delta": 7,
         "is_new": true
       },
       {
-        "rank": 3,
-        "title": "“1·2회 2%대였는데?” 단 2회 만에 넷플릭스 1위 찍은 한국드라마",
-        "created": "2026. 11. 17.",
+        "rank": 4,
+        "title": "'6주 동안 무슨 일이..' 1회 3.7%로 시작해서 13.6%로 끝난 드라마",
+        "created": "2026. 11. 09.",
         "views": 6,
         "delta": 5,
         "is_new": false
       },
       {
-        "rank": 4,
-        "title": "\"천만 배우가 형사로 돌아왔다\" 푸른길 기본정보·출연진 정리",
-        "created": "2026. 11. 13.",
-        "views": 4,
-        "delta": 4,
-        "is_new": true
-      },
-      {
         "rank": 5,
-        "title": "\"한유리 대신 강혜성\" 굿파트너2 출연진·OTT 정리",
-        "created": "2026. 10. 30.",
+        "title": "“결혼식 사진 한 장 없더니…” 폴킴이 밝힌 의외의 이유",
+        "created": "2026. 09. 29.",
         "views": 4,
         "delta": 4,
         "is_new": true
       },
       {
         "rank": 6,
-        "title": "나인투식스 2회, 법무팀에서 쫓겨난 건 강이지만이 아니었다",
-        "created": "2026. 11. 28.",
+        "title": "사람 죽는 꿈 해몽 총정리｜길몽일까 흉몽일까? 상황별 완벽 정리",
+        "created": "2026. 02. 23.",
         "views": 3,
         "delta": 3,
         "is_new": true
@@ -318,78 +318,78 @@
       }
     ],
     "audience": {
-      "basis": "통합 데이터 > 방문 사용자 분석 (조회수 기준, 2026-11-28)",
+      "basis": "통합 데이터 > 방문 사용자 분석 (조회수 기준, 2026-11-29)",
       "device": [
         {
           "label": "모바일",
-          "pct": 97.4
+          "pct": 96.8
         },
         {
           "label": "PC",
-          "pct": 2.6
+          "pct": 3.2
         }
       ],
       "gender": [
         {
           "label": "여자",
-          "pct": 60.3
+          "pct": 64.3
         },
         {
           "label": "남자",
-          "pct": 39.7
+          "pct": 35.7
         }
       ],
       "age_band": {
         "label": "45~54세",
-        "pct": 50.8
+        "pct": 46.9
       },
       "age_top": [
         {
-          "label": "45~49 남성",
-          "pct": 15.8
-        },
-        {
           "label": "45~49 여성",
-          "pct": 14.8
-        },
-        {
-          "label": "50~54 여성",
-          "pct": 14.2
-        },
-        {
-          "label": "55~59 여성",
-          "pct": 10.7
+          "pct": 15.9
         },
         {
           "label": "40~44 여성",
-          "pct": 8.4
+          "pct": 13.1
+        },
+        {
+          "label": "50~54 여성",
+          "pct": 12.2
+        },
+        {
+          "label": "45~49 남성",
+          "pct": 12.1
+        },
+        {
+          "label": "55~59 여성",
+          "pct": 11.4
         }
       ],
       "country_top": [
         {
           "label": "대한민국",
-          "pct": 98.1
+          "pct": 98.7
         },
         {
           "label": "미국",
-          "pct": 0.7
-        },
-        {
-          "label": "아랍에미리트",
-          "pct": 0.3
-        },
-        {
-          "label": "인도네시아",
-          "pct": 0.3
+          "pct": 0.5
         },
         {
           "label": "일본",
+          "pct": 0.3
+        },
+        {
+          "label": "싱가포르",
+          "pct": 0.3
+        },
+        {
+          "label": "스위스",
           "pct": 0.2
         }
       ],
       "peak_hour": {
-        "label": "21시",
-        "views": 45
+        "label": "08시",
+        "views": 73
       }
     },
     "searchTerms": [
@@ -699,103 +699,103 @@
     "mainTop": [
       {
         "rank": 1,
+        "title": "71세 시어머니, 며느리가 얼려 둔 국 12봉지에 한마디 했다가 새벽 4시 반에 깼습니다",
+        "url": "https://blog.naver.com/daily_home_story/224490362145"
+      },
+      {
+        "rank": 2,
         "title": "알고보니 중국산 ㅠㅠ 창억떡 호박인절미 웨이팅 안하고 5년째 쿠팡 구매 내돈내산 찐후기 가격 칼로리까지",
         "url": "https://blog.naver.com/zhujioz335/224487559793"
       },
       {
-        "rank": 2,
-        "title": "양악 아니고 하악수술 한 나솔 33기 영철.. 대체 얼마나 잘생겨질까?",
-        "url": "https://blog.naver.com/lovelyrael/224491522313"
-      },
-      {
         "rank": 3,
-        "title": "드레스 잘못 입은 줄 알았는데...제니가 입자 난리 난 역대급 드레스",
-        "url": "https://blog.naver.com/pflog/224486915352"
-      },
-      {
-        "rank": 4,
-        "title": "\"1970~1973년생은 날벼락 맞겠네\" 국민연금 60세부터 생활비로 쓰려 했는데... 정상수령은 65세라니 '걱정'",
-        "url": "https://blog.naver.com/yoonkone/224475104226"
-      },
-      {
-        "rank": 5,
-        "title": "\"65세부터 무조건 세금뗀다?“ 국민연금 150만 원 과세 기준이라는데",
-        "url": "https://blog.naver.com/qkqk0456/224489863687"
-      },
-      {
-        "rank": 6,
-        "title": "다이어트가 성형 백배인 이유 ..ㄷㄷ",
-        "url": "https://blog.naver.com/jayuyu/224494128571"
-      },
-      {
-        "rank": 7,
         "title": "\"돈 쓰지 마\" 하던 남대문 스카프 아저씨 한 달 수익, 따져봤더니..",
         "url": "https://blog.naver.com/jk881822/224476531770"
       },
       {
-        "rank": 8,
-        "title": "천만원어치 입고 국방색 아줌마룩 소리 들은 여배우 패션",
-        "url": "https://blog.naver.com/dabiniii-559/224489544399"
-      },
-      {
-        "rank": 9,
-        "title": "\"사돈 처녀 결혼식에 축의금 150만원을 냈는데..\" 며느리가 다음 날 보낸 문자에 굳었다",
-        "url": "https://blog.naver.com/rkdmfskfdp42/224469572462"
-      },
-      {
-        "rank": 10,
-        "title": "코스트코 에르노 패딩 다시 들어왔어요… 가격 실화인가요?",
-        "url": "https://blog.naver.com/tock1004/224489954845"
-      },
-      {
-        "rank": 11,
-        "title": "KT 위즈 내야수 오윤석, KIA 타이거즈와 FA 계약 맺고 새로운 도전을 할까? 김도영 대신 3루수 맡을까?",
-        "url": "https://blog.naver.com/gaoblade/224495023422"
-      },
-      {
-        "rank": 12,
-        "title": "몸에 천만원을 걸치는 재력... 전도연의 어른 여자 패션",
-        "url": "https://blog.naver.com/miming_z/224493911114"
-      },
-      {
-        "rank": 13,
-        "title": "\"전국민이 사기당했나\" 국민연금 조기수령 미처 몰랐던 치명적인 함정",
-        "url": "https://blog.naver.com/swifty_7/224492097835"
-      },
-      {
-        "rank": 14,
-        "title": "충격적 결말! 日 명장 매직 끝났다! \"김연경 원더독스에 지는 수준\" 완전히 망한 흥국생명, 5연패 수렁...선수들 발전이 없다!",
-        "url": "https://blog.naver.com/sports_complex/224495331187"
-      },
-      {
-        "rank": 15,
-        "title": "[계약결혼] 16기 상철 아이즈매거진 영숙 소개팅 영상 삭제 요구, 미수용시 법적 대응 예고",
-        "url": "https://blog.naver.com/dodongtak0/224495027322"
-      },
-      {
-        "rank": 16,
-        "title": "191만원대 같은 옷인데 머리가 다 했네.. 김현주·송지효·채정안 원피스",
-        "url": "https://blog.naver.com/choyam_/224495275219"
-      },
-      {
-        "rank": 17,
-        "title": "드레스 300벌 입어 보고 고른 게..'이끼색' 드레스?? 칸 첫 레드카펫 아이유",
-        "url": "https://blog.naver.com/jbidea/224489601399"
-      },
-      {
-        "rank": 18,
-        "title": "'안 어울린다'욕 엄청 먹었다! 100일의 거짓말 송지효가 떠올리게 한 시청률 50% 국민 사극",
-        "url": "https://blog.naver.com/odri2058/224491192859"
-      },
-      {
-        "rank": 19,
+        "rank": 4,
         "title": "시부모님 패딩은 180만원.. 저희 아빠 점퍼는 19만원 ..이거 맞나요?",
         "url": "https://blog.naver.com/crimori/224479488900"
       },
       {
+        "rank": 5,
+        "title": "헬스장 가는 줄 알았는데.. 싱가포르로 출국한 186cm 남배우",
+        "url": "https://blog.naver.com/dangerous_fighter/224491922414"
+      },
+      {
+        "rank": 6,
+        "title": "10살 연하와 공개열애 2년째.. 볼가운 입으니 44세로 안 보이는 여배우",
+        "url": "https://blog.naver.com/habit_of_makingmoney/224492139935"
+      },
+      {
+        "rank": 7,
+        "title": "\"사돈 처녀 결혼식에 축의금 150만원을 냈는데..\" 며느리가 다음 날 보낸 문자에 굳었다",
+        "url": "https://blog.naver.com/rkdmfskfdp42/224469572462"
+      },
+      {
+        "rank": 8,
+        "title": "tvN 드라마 <100일의 거짓말> 결말 앞두고 터진 친일 미화 김태웅(사토 히데오) 이가경, 신태진 의미 남매설정 새드 엔딩일까? 류보리 작가의 말 들어보니",
+        "url": "https://blog.naver.com/doona90/224496222746"
+      },
+      {
+        "rank": 9,
+        "title": "딩크부부로 10년 살며 3억 모았는데, 남편이 1억을 달라고 합니다.",
+        "url": "https://blog.naver.com/gsy1448/224487511956"
+      },
+      {
+        "rank": 10,
+        "title": "다이어트가 성형 백배인 이유 ..ㄷㄷ",
+        "url": "https://blog.naver.com/jayuyu/224494128571"
+      },
+      {
+        "rank": 11,
+        "title": "대학생 아들 원룸 구해주려다 포기했습니다.. 결국 들어간 곳은 고시원이었습니다",
+        "url": "https://blog.naver.com/ldife_s2/224483275767"
+      },
+      {
+        "rank": 12,
+        "title": "얼마나 예쁘길래, 별명이 \"여자 차은우\"라는 여배우",
+        "url": "https://blog.naver.com/romance1019/224434229783"
+      },
+      {
+        "rank": 13,
+        "title": "심리학자가 알려주는 '생일 숨김 처리'한 사람이 더 현명하게 잘 사는 이유",
+        "url": "https://blog.naver.com/bookiemb/224491024143"
+      },
+      {
+        "rank": 14,
+        "title": "30대 남친 자산 오픈에 실망한 제가 속물인가요?",
+        "url": "https://blog.naver.com/goldrope1/224491429391"
+      },
+      {
+        "rank": 15,
+        "title": "드레스 잘못 입은 줄 알았는데...제니가 입자 난리 난 역대급 드레스",
+        "url": "https://blog.naver.com/pflog/224486915352"
+      },
+      {
+        "rank": 16,
+        "title": "“진짜 심하게 예쁘다..” 나는솔로 16기 영숙 한복 차림 공개",
+        "url": "https://blog.naver.com/runlikelion/224493587434"
+      },
+      {
+        "rank": 17,
+        "title": "“시급 1만 5천원 드릴게요” 하원도우미 면접 간 60대, 딸네선 이만큼 받았다..",
+        "url": "https://blog.naver.com/ck_pro/224485948927"
+      },
+      {
+        "rank": 18,
+        "title": "[오피셜] 경악 또 경악! '이제 김연경 이끄는 원더독스 가야하나' 도쿄 올림픽 4강 이끌었던 베테랑 세터 염혜선, 심각한 부진! 정관장은 역대 단일 세트 최소 득점 기록 경신",
+        "url": "https://blog.naver.com/sports_complex/224496482908"
+      },
+      {
+        "rank": 19,
+        "title": "제니가 입었을 땐 몰랐는데... 얼굴까지 가린 채 같은 드레스 입은 해외 스타",
+        "url": "https://blog.naver.com/eococo231/224482000084"
+      },
+      {
         "rank": 20,
-        "title": "이애영은 살아 있다?.. 스즈키가 13년 버틴 이유까지, 반전 예측 쏟아진 100일의 거짓말",
-        "url": "https://blog.naver.com/businessfinder/224491888728"
+        "title": "“청바지에 드레스까지?”…80세 윤여정 화보에서 더 눈길 간 건",
+        "url": "https://blog.naver.com/teodorateodora/224486413117"
       }
     ]
   }
