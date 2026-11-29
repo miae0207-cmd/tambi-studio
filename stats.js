@@ -609,7 +609,7 @@
       }).join(' · ');
       html += '<div class="aud-block">' +
         '<div class="aud-head"><span>나이</span><b>' + esc(band.label) + '가 ' +
-        num(band.pct, 0).toFixed(1) + '% — 절반 이상</b></div>' +
+        num(band.pct, 0).toFixed(1) + '%' + (num(band.pct, 0) >= 50 ? ' — 절반 이상' : ' — 가장 많은 연령대') + '</b></div>' +
         '<div class="aud-bar"><i style="width:' + num(band.pct, 0).toFixed(1) +
         '%;background:linear-gradient(90deg,#B79CF9,#7C3AED)"></i></div>' +
         '<p class="aud-note">' + cells + '</p>' +
