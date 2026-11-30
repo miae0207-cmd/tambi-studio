@@ -1046,12 +1046,380 @@
     }
   ];
 
+  /* ================================================================
+     2026-11-30 · 본문 붙여넣기 → 클릭되는 제목 15개
+       홈판+검색형(combo) 8개 : 핵심 키워드를 맨 앞 + 쉼표 뒤 클릭 훅
+       홈판형(home)   7개     : 작품명 없이 '따옴표 훅' + 반전·감정 마무리
+     · 숫자는 본문에 적힌 값만 씁니다. 시청률·수상 같은 상투 훅은 쓰지 않습니다.
+     · 본문의 낱말로 드라마 / 자동차 / 지원금·경제를 알아서 가려 말투를 바꿉니다.
+     ================================================================ */
+  var BODY_STOP = {};
+  ('그,이,저,것,수,등,및,더,좀,잘,안,못,거,때,사람,경우,부분,정도,우리,여러분,지금,정말,진짜,그리고,하지만,그래서,그러나,또한,이번,오늘,내일,올해,작년,다음,대한,통해,위해,있는,없는,한다,했다,됩니다,입니다,합니다,드립니다,있어요,없어요,해요,에요,이에요,그것,이것,저것,무엇,어떤,어떻게,때문에,그래도,그런데,그러면,이렇게,그렇게,저렇게,아주,너무,많이,조금,모두,다시,아직,이미,바로,특히,사실,역시,물론,하나,두,세,첫,정도,내용,방법,생각,이야기,글,블로그,분들,분,그냥,관련,대해,라고,라는,습니다,때문,바랍니다,주세요')
+    .split(',').forEach(function (w) { if (w) BODY_STOP[w] = true; });
+
+  var PARTICLES = ['으로서', '으로써', '에서는', '에게서', '이라고', '라고는', '에서', '에게', '으로',
+    '까지', '부터', '처럼', '보다', '마다', '조차', '밖에', '이라', '라는', '이나', '든지',
+    '한테', '께서', '하고', '라고', '라도', '은', '는', '이', '가', '을', '를', '의', '에',
+    '와', '과', '도', '만', '로', '랑', '야', '여', '께'];
+
+  function stripParticle(w) {
+    for (var i = 0; i < PARTICLES.length; i++) {
+      var p = PARTICLES[i];
+      if (w.length - p.length >= 2 && w.slice(w.length - p.length) === p) return w.slice(0, w.length - p.length);
+    }
+    return w;
+  }
+
+  var GENRE_WORDS = {
+    drama: ['드라마', '회차', '방영', '시청률', '배우', '주연', '조연', '넷플릭스', '티빙', '웨이브', '디즈니',
+      'OTT', '결말', '엔딩', '캐릭터', 'OST', '본방', '막방', '출연', '연출', '극본', '장면', '명대사', '정주행'],
+    car: ['중고차', '신차', '차량', '차종', '시세', '연비', '주행', '엔진', '타이어', '보험', '정비', '리콜',
+      '감가', '옵션', '주차', '오일', '브레이크', '세단', 'SUV', '경차', '하이브리드', '전기차', '출고', '견적'],
+    money: ['지원금', '신청', '소득', '마감', '혜택', '수급', '바우처', '장려금', '급여', '세액공제', '연금',
+      '보험료', '감면', '납부', '지자체', '정부', '복지', '기준', '중위', '신청서', '접수', '환급', '공제', '월세', '전세',
+      '장학금', '학자금', '수당', '보조금', '급식', '전기요금', '세금', '연말정산', 'IRP', '퇴직연금', '국민연금', '건보료']
+  };
+
+  function analyzeBody(text) {
+    var out = { keywords: [], numbers: [], quotes: [], genre: 'generic', hits: { drama: 0, car: 0, money: 0 } };
+    var src = String(text || '').replace(/\r/g, '\n').replace(/[ \t]+/g, ' ').trim();
+    if (!src) return out;
+
+    /* 1) 숫자 · 금액 · 기간 · 비율 (본문에 있는 값만) */
+    var numRe = /(\d[\d,]*(?:\.\d+)?(?:만|억)?\d*)\s*(만\s?원|억\s?원|천\s?원|원|퍼센트|%|년|개월|개월째|월|일|주|회차|회|차례|명|곳|개|시간|분|세|평|km|㎞|킬로미터|톤|cc)/g;
+    var m, seenNum = {};
+    while ((m = numRe.exec(src)) !== null) {
+      var prev = m.index > 0 ? src.charAt(m.index - 1) : '';
+      if (/[\d.,만억]/.test(prev)) continue;
+      var unit = m[2].replace(/\s/g, '');
+      if (unit === '퍼센트') unit = '%';
+      if (unit === '회차') unit = '회';
+      if (unit === '㎞' || unit === '킬로미터') unit = 'km';
+      var raw = m[1].replace(/[.,]$/, '') + unit;
+      if (seenNum[raw] || raw.length > 10) continue;
+      seenNum[raw] = true;
+      var kind = /원$/.test(unit) ? 'money' : (unit === '%' ? 'rate' : (/^(회|차례)$/.test(unit) ? 'ep' : 'time'));
+      out.numbers.push({ raw: raw, kind: kind, unit: unit });
+    }
+
+    /* 2) 핵심 키워드 (자주 나온 낱말 + 두 낱말 붙은 말) */
+    var tokens = src.split(/[^0-9가-힣A-Za-z]+/).filter(function (t) { return t.length >= 2; });
+    var freq = {}, order = [], i;
+    for (i = 0; i < tokens.length; i++) {
+      var base = stripParticle(tokens[i]);
+      if (base.length < 2) base = tokens[i];
+      base = base.replace(/(이었다|였다|입니다|이에요|이다|했다|한다|된다|있다|없다|같다|했던|았던|었던|보였다|났다|었다|았다)$/, '');
+      if (base.length < 2) base = tokens[i];
+      if (BODY_STOP[base] || /^\d+$/.test(base)) continue;
+      if (!freq[base]) { freq[base] = 0; order.push(base); }
+      freq[base]++;
+    }
+    var scored = order.map(function (w) {
+      return { w: w, s: freq[w] * 2 + Math.min(w.length, 6) * 0.6 };
+    });
+    var bfreq = {}, border = [];
+    for (i = 0; i < tokens.length - 1; i++) {
+      var a1 = stripParticle(tokens[i]), b1 = stripParticle(tokens[i + 1]);
+      if (a1.length < 2 || b1.length < 2) continue;
+      if (BODY_STOP[a1] || BODY_STOP[b1]) continue;
+      var bi = a1 + ' ' + b1;
+      if (bi.length > 13) continue;
+      if (!bfreq[bi]) { bfreq[bi] = 0; border.push(bi); }
+      bfreq[bi]++;
+    }
+    border.forEach(function (w) {
+      if (bfreq[w] >= 2) scored.push({ w: w, s: bfreq[w] * 2.2 + 1.6 });
+    });
+    scored.sort(function (x, y) { return y.s - x.s; });
+    var seenKw = {};
+    for (i = 0; i < scored.length && out.keywords.length < 6; i++) {
+      var kw = scored[i].w;
+      if (seenKw[kw]) continue;
+      seenKw[kw] = true;
+      out.keywords.push(kw);
+    }
+
+    /* 3) 장르 추정 */
+    Object.keys(GENRE_WORDS).forEach(function (g) {
+      GENRE_WORDS[g].forEach(function (w) {
+        var c = src.split(w).length - 1;
+        if (c > 0) out.hits[g] += c;
+      });
+    });
+    var best = 'generic', bestN = 0;
+    Object.keys(out.hits).forEach(function (g) {
+      if (out.hits[g] > bestN) { bestN = out.hits[g]; best = g; }
+    });
+    if (bestN >= 2) out.genre = best;
+    /* '8회·6화'처럼 회차 표현이 있으면 드라마로 */
+    if (out.genre !== 'drama' && /\d+\s*(?:회|화)(?:에서|에서는|부터|째|,|\s|$)/.test(src)) out.hits.drama += 2;
+    if (out.hits.drama >= 2 && out.hits.drama >= bestN) out.genre = 'drama';
+
+    /* 4) 따옴표 훅 재료가 될 문장 조각 */
+    var CONN = /(는데|지만|더니|면|니까|라서|다면|어서|아서|거든|면서|하니|길래|고요|지만요)$/;
+    var TRIG = /(알고 보니|결국|사실은|반전|놓치면|손해|후회|마감|처음엔|처음에는|충격|의외|생각보다|아무도|모르고|사라|날린|아까|터졌|뒤집|달라|늘었|줄었|끝났|시작)/;
+    /* 소수점(16.5%)·자릿점(2,100원)에서 문장이 끊기지 않게 */
+    var safe = src.replace(/(\d)\.(\d)/g, '$1<>$2').replace(/(\d),(\d)/g, '$1@@$2');
+    var sentences = safe.match(/[^.!?。\n]+(?:[.!?。]+(?=\s|$)|\.(?=\s|$)|$)/g) || [];
+    sentences = sentences.map(function (s) { return s.split('<>').join('.'); });
+    var cand = [], cseen = {};
+    function consider(q, extra) {
+      q = String(q || '').replace(/@@/g, ',').replace(/^[\s"'“”‘’\-–—•·()\[\]]+|[\s"'“”‘’()\[\]]+$/g, '').trim();
+      q = q.replace(/^(그리고|그런데|하지만|그러나|그래서|또한|또|및|이렇게|그렇게)\s+/, '');
+      if (q.length < 6 || q.length > 26) return;
+      var sc = extra || 0;
+      if (CONN.test(q)) sc += 3;
+      if (TRIG.test(q)) sc += 2;
+      if (/\d/.test(q)) sc += 1;
+      if (sc === 0) return;
+      var k2 = q.replace(/\s/g, '');
+      if (cseen[k2]) return;
+      cseen[k2] = true;
+      cand.push({ q: q, s: sc + Math.min(q.length, 20) * 0.05 });
+    }
+    sentences.forEach(function (sent) {
+      var clauses = sent.replace(/[.!?。]+$/, '').split(/[,·]\s*/);
+      for (var j = 0; j < clauses.length; j++) {
+        var raw = clauses[j];
+        consider(raw);
+        if (raw.length <= 26) continue;
+        /* 긴 문장은 반전 신호 뒤부터 */
+        var tri = raw.match(/(?:알고 보니|결국|사실은|반전|그런데|하지만|처음엔|마지막에는|지금은)\s*[^]{3,22}$/);
+        if (tri) consider(tri[0]);
+        /* 이어지는 말(~는데·~지만·~면서)에서 끊기 — 낱말 중간에서 자르지 않음 */
+        var cut = raw.match(/^(.{6,22}(?:는데|지만|더니|거든|니까|면서|하니|길래))(?=\s|[,]|$)/);
+        if (cut) consider(cut[1]);
+        /* 서술어(~했다·~였다·~된다)로 끝나는 앞부분 */
+        var pred = raw.match(/^(.{6,24}?(?:했다|였다|된다|한다|있다|없다|났다|왔다|갔다|봤다|싶다|모른다|안다))(?=\s|$)/);
+        if (pred) consider(pred[1]);
+      }
+    });
+    cand.sort(function (x, y) { return y.s - x.s; });
+    out.quotes = cand.slice(0, 8).map(function (c) { return c.q; });
+    return out;
+  }
+
+  /* 장르별 말투 — 뒤에 붙는 훅·따옴표 훅·마무리 */
+  var TITLE_PACK = {
+    drama: {
+      hooks: [
+        '결말까지 한 번에 몰아보게 된다', '이 장면에서 다들 숨죽였다', '여기서부터 판이 뒤집힌다',
+        '그 대사가 알고 보면 복선이었다', '마지막 5분이 진짜였다', '보다가 소리 지른 사람 많을 듯',
+        '두 번 보면 완전히 다르게 보인다', '주인공이 왜 그랬는지 이제 안다', '안 본 사람은 꼭 봐야 할 화',
+        '이건 반칙이라고밖에', '이 장면 하나로 다시 봤다', '끝나고 한참 멍했다', '조용히 오래 남는 화'
+      ],
+      quotes: [
+        '아직도 안 본 사람?', '1화만 보고 껐다가', '결말 알고 다시 보면', '이 장면에서 다들 울었다',
+        '주인공이 그 선택을 했다고?', '이 대사 그냥 지나친 사람?', '3화부터 완전히 달라진다',
+        '이 배우가 여기 나온다고?', 'OST만 들어도 눈물 난다', '마지막 회까지 보고도',
+        '이건 진짜 반칙이지', '왜 이걸 이제 알았지?', '한 번 보면 잊히지 않는다', '이 장면 하나로 다시 봤다'
+      ],
+      payoffs: [
+        '지금도 회자되는 드라마', '두 번째 정주행하게 되는 드라마', '결말까지 손에 땀 쥐는 드라마',
+        '완전히 다르게 읽히는 드라마', '마지막까지 마음 아픈 드라마', '알고 보면 전부 복선인 드라마',
+        '안 본 사람 후회할 드라마', '캐스팅부터 달랐던 드라마', '장면이 오래 남는 드라마',
+        '한참 멍하게 되는 드라마', '조용히 역주행한 드라마', '두고두고 생각나는 드라마'
+      ],
+      nums: [
+        { kind: 'ep', s: '{C} {N}, 여기서 판이 뒤집힌다' }
+      ]
+    },
+    car: {
+      hooks: [
+        '지금 사면 손해 볼 수 있다', '중고차 시장에서 인기 급상승', '겨울철에 특히 조심해야 한다',
+        '이번 달부터 달라진다', '오너들이 가장 후회하는 부분', '3년 뒤 감가에서 갈린다',
+        '연비 차이가 이 정도였다니', '정비비 아끼는 방법 있다', '사기 전에 꼭 확인할 것',
+        '초보가 놓치기 쉬운 부분', '비교해보면 답 나온다', '옵션 없이 사면 후회한다'
+      ],
+      quotes: [
+        '겨울에 이거 안 하면 손해', '이 옵션 없이 사면 후회한다', '3년 타고 팔면 얼마나 빠질까?',
+        '아무도 안 알려주는 중고차 진실', '신차보다 중고가 낫다?', '연비만 보고 사면 큰일 난다',
+        '이 차 생각보다 조용하다?', '정비비가 이렇게 나온다고?', '초보가 제일 많이 하는 실수',
+        '지금이 가장 싸다?'
+      ],
+      payoffs: [
+        '오너들이 뒤늦게 후회하는 차', '중고로 사면 더 아까운 차', '감가 큰 차 피하는 법',
+        '확인 안 하면 손해 보는 차', '지금 시세가 뒤집힌 차', '실제로 타보니 달랐던 차',
+        '유지비 적은 차 고르는 법', '사기 전에 꼭 봐야 하는 것', '초보가 놓치기 쉬운 부분', '연말에 달라지는 차값'
+      ],
+      nums: [
+        { kind: 'rate', s: '{C}, {N} 차이로 갈린다', needs: 'discount' }
+      ]
+    },
+    money: {
+      hooks: [
+        '이번 달 놓치면 못 받는다', '대상인지 3분이면 확인된다', '신청 안 하면 그냥 사라진다',
+        '조건 하나만 맞으면 된다', '작년과 달라진 부분부터 보자', '마감 전에 서두르는 게 낫다',
+        '아직도 모르는 사람이 많다', '신청 방법은 의외로 간단하다', '중복으로 받을 수 있는지부터',
+        '소득 기준부터 확인해야 한다', '온라인으로 10분이면 끝난다', '지금 신청하면 바로 된다'
+      ],
+      quotes: [
+        '이거 신청 안 하면 손해', '대상인 줄 모르고 지나친 사람?', '작년엔 안 됐는데 올해는 된다?',
+        '12월에 신청해야 받는다', '조건 하나만 맞으면 된다', '아직도 안 받은 사람 있다?',
+        '소득 기준 넘어도 받는 경우 있다?', '이건 진짜 몰라서 손해', '신청 방법이 이렇게 간단했다니', '올해부터 달라졌다'
+      ],
+      payoffs: [
+        '몰라서 못 받는 돈', '확인 3분이면 끝나는 일', '올해 달라진 제도', '마감 임박한 혜택',
+        '조건이 생각보다 쉬운 제도', '신청하면 바로 들어오는 돈', '놓치면 그냥 사라지는 혜택',
+        '소득 기준부터 봐야 하는 제도', '10분이면 신청 끝나는 혜택', '중복 수급도 확인해야 하는 제도'
+      ],
+      nums: [
+        { kind: 'money', s: '{C}, {N} 놓치면 그냥 사라진다' },
+        { kind: 'money', s: '{C}, {N} 받는 조건부터 확인' },
+        { kind: 'rate', s: '{C}, {N} 깎이는 혜택 있다', needs: 'discount' }
+      ]
+    },
+    generic: {
+      hooks: [
+        '지금 확인 안 하면 손해 본다', '알고 보면 간단한 이야기', '한 번에 정리해봤다',
+        '모르는 사람이 더 많다', '이번 달에 달라진다', '직접 해보니 달랐다', '처음엔 몰랐던 부분', '3분이면 확인된다'
+      ],
+      quotes: ['이거 모르면 손해', '알고 보니 이거였다', '지금 확인 안 하면 늦는다', '처음엔 다들 지나친다', '생각보다 간단했다', '이번 달에 달라진다'],
+      payoffs: ['지금 확인해야 하는 정보', '모르면 손해 보는 이야기', '한 번에 정리해봤다', '알고 보면 간단한 이야기', '놓치면 아쉬운 정보', '3분이면 확인되는 정보'],
+      nums: [
+        { kind: 'money', s: '{C}, {N} 차이가 크다', needs: 'discount' },
+        { kind: 'time', s: '{C}, {N} 만에 달라졌다', needs: 'discount' }
+      ]
+    }
+  };
+
+  function shuffleIn(arr, rand) {
+    var a = arr.slice(0);
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(rand() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+
+  /* 본문/키워드로 제목 15개. 반환: { items:[], analysis:{} } */
+  function buildSmartTitles(o) {
+    o = o || {};
+    var rand = typeof o.rand === 'function' ? o.rand : function () { return Math.random(); };
+    var analysis = analyzeBody(o.body || '');
+    var genre = (o.topic && o.topic !== 'auto') ? o.topic : analysis.genre;
+    if (genre === 'generic' && (o.work || o.keyword)) {
+      /* 본문이 짧아도 키워드에 '지원금·차·드라마'가 있으면 그 말투로 */
+      var guess = analyzeBody(tidy((o.work || '') + ' ' + (o.keyword || '')));
+      if (guess.genre !== 'generic') genre = guess.genre;
+    }
+    if (!TITLE_PACK[genre]) genre = 'generic';
+    var pack = TITLE_PACK[genre];
+
+    var key = tidy(o.work || '');
+    var point = tidy(o.keyword || '');
+    var core = key || analysis.keywords[0] || '';
+    if (!core) core = tidy(String(o.body || '').slice(0, 12));
+    var coreFull = tidy(core + (point ? ' ' + point : ''));
+
+    var combo = [], home = [], seen = {};
+
+    function clean(text) {
+      return tidy(String(text || ''))
+        .replace(/\s+,/g, ',')
+        .replace(/,\s*,/g, ',')
+        .replace(/\s{2,}/g, ' ')
+        .trim();
+    }
+    function add(list, text, limitMax) {
+      text = clean(text);
+      if (!text || seen[text]) return false;
+      if (findAggro(text).length) return false;
+      if (text.length < 14) return false;
+      if (text.length > (limitMax || 44)) return false;
+      if (list === home && key.length >= 2 && text.indexOf(key) !== -1) return false;
+      seen[text] = true;
+      var len = charLen(text);
+      list.push({ text: text, len: len, fit: fitOf(len), group: list === home ? 'home' : 'combo' });
+      return true;
+    }
+
+    /* ── ① 홈판+검색형: 키워드 맨 앞 + 쉼표 뒤 훅 ── */
+    if (coreFull) {
+      /* 본문 숫자를 살린 제목 (최대 2개) */
+      var usedNum = {};
+      var nums = shuffleIn(pack.nums.slice(0), rand);
+      for (var n = 0; n < nums.length && combo.length < 2; n++) {
+        if (nums[n].kind === 'ep' && /회|차례|화/.test(point)) continue;
+        if (nums[n].needs === 'discount' && !/(감면|할인|인하|깎|낮아|내려|줄어|경감|차이)/.test(o.body || '')) continue;
+        var cands = analysis.numbers.filter(function (x) {
+          if (x.kind !== nums[n].kind) return false;
+          /* 날짜(12월·31일)는 금액·기간 훅에 어색해서 뺍니다 */
+          if (x.kind === 'time' && /^(월|일)$/.test(x.unit)) return false;
+          return true;
+        });
+        if (!cands.length) continue;
+        var num = cands[Math.floor(rand() * cands.length) % cands.length];
+        if (usedNum[num.raw]) continue;
+        usedNum[num.raw] = true;
+        var cn = nums[n].s.replace(/\{C\}/g, coreFull).replace(/\{N\}/g, num.raw);
+        if (add(combo, cn)) {}
+      }
+      /* 훅 목록 */
+      var hookList = shuffleIn(pack.hooks.slice(0), rand);
+      for (var h = 0; h < hookList.length && combo.length < 8; h++) {
+        add(combo, coreFull + ', ' + hookList[h], 38);
+      }
+      if (combo.length < 8) {
+        for (var h2 = 0; h2 < hookList.length && combo.length < 8; h2++) {
+          add(combo, coreFull + ', ' + hookList[h2], 44);
+        }
+      }
+      /* 키워드가 너무 길면 앞부분만 써서 채웁니다 */
+      if (combo.length < 8) {
+        var shortCore = coreFull.length > 18 ? coreFull.slice(0, 18).replace(/\s+\S*$/, '') : coreFull;
+        for (var h3 = 0; h3 < hookList.length && combo.length < 8; h3++) {
+          add(combo, shortCore + ', ' + hookList[h3], 44);
+        }
+      }
+    }
+
+    /* ── ② 홈판형: '따옴표 훅' + 마무리 (작품명 없이) ── */
+    var typedHooks = [o.hook, (o.hooks && o.hooks.rank), (o.hooks && o.hooks.cast),
+      (o.hooks && o.hooks.making), (o.hooks && o.hooks.rewatch)].filter(Boolean).map(tidy);
+    var quoteSrc = typedHooks.concat(analysis.quotes, shuffleIn(pack.quotes.slice(0), rand));
+    var payoffs = shuffleIn(pack.payoffs.slice(0), rand);
+    var payoffIdx = 0;
+    var seenQuote = {}, usedPay = {};
+    for (var qi = 0; qi < quoteSrc.length && home.length < 7; qi++) {
+      var q = String(quoteSrc[qi]).replace(/["'“”‘’]/g, '').trim();
+      if (q.length < 5 || q.length > 26) continue;
+      if (seenQuote[q]) continue;
+      seenQuote[q] = true;
+      for (var pi = 0; pi < payoffs.length * 2 && home.length < 7; pi++) {
+        var pay = payoffs[(payoffIdx + pi) % payoffs.length];
+        if (usedPay[pay]) continue;
+        if (add(home, "'" + hookEnd(q) + "' " + pay, 40)) {
+          usedPay[pay] = true;
+          payoffIdx = (payoffIdx + pi + 1) % payoffs.length;
+          break;
+        }
+      }
+    }
+    if (home.length < 7) {
+      for (var pi2 = 0; pi2 < payoffs.length * 2 && home.length < 7; pi2++) {
+        var pay2 = payoffs[pi2 % payoffs.length];
+        add(home, "'" + hookEnd(pack.quotes[pi2 % pack.quotes.length]) + "' " + pay2, 40);
+      }
+    }
+
+    /* 긴 제목은 뒤로, 28~36자에 가까운 것부터 */
+    var near = function (x) { return Math.abs(x.len - 32); };
+    combo.sort(function (a, b) { return near(a) - near(b); });
+    home.sort(function (a, b) { return near(a) - near(b); });
+
+    var items = combo.slice(0, 8).concat(home.slice(0, 7));
+    return { items: items, analysis: analysis, genre: genre, core: core, coreFull: coreFull };
+  }
+
   window.HF = {
     CATEGORIES: CATEGORIES,
     TONE_LABEL: TONE_LABEL,
     CHECKLIST: CHECKLIST,
     buildAngles: buildAngles,
     buildTitles: buildTitles,
+    buildSmartTitles: buildSmartTitles,
+    analyzeBody: analyzeBody,
     fitOf: fitOf,
     findAggro: findAggro,
     charLen: charLen,

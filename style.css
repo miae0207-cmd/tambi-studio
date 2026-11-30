@@ -1382,3 +1382,26 @@ input[type="text"]:focus { outline: none; border-color: var(--violet); backgroun
   letter-spacing: -.02em;
 }
 .draft-body .draft-h:first-child { margin-top: 0; }
+
+/* ===== 제목 뽑기 — 본문 붙여넣기 (2026-11-30) ===== */
+textarea {
+  width: 100%; min-height: 150px;
+  border: 1px solid var(--line); border-radius: 13px;
+  background: var(--cream);
+  padding: 12px 13px;
+  font-size: 14px; line-height: 1.62; color: var(--ink);
+  font-family: inherit;
+  resize: vertical;
+  -webkit-appearance: none;
+}
+textarea::placeholder { color: #C4ADB6; }
+textarea:focus { outline: none; border-color: var(--violet); background: #fff; box-shadow: 0 0 0 3px rgba(124,58,237,.14); }
+.title-scan {
+  background: var(--violet-soft);
+  border-color: var(--violet-line);
+  box-shadow: none;
+}
+.ts-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ts-top b { font-size: 13px; letter-spacing: -.02em; }
+.ts-line { font-size: 12.5px; color: var(--ink-2); margin-top: 6px; line-height: 1.5; }
+.t-basket { display: flex; flex-direction: column; }

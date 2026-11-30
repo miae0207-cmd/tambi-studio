@@ -12,7 +12,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=22">
 <link rel="stylesheet" href="image-editor.css?v=5">
 </head>
 <body>
@@ -75,32 +75,34 @@
     </section>
 
     <!-- ============ 제목 ============ -->
-    <section class="view" id="view-titles" aria-label="제목과 각도">
+    <section class="view" id="view-titles" aria-label="제목 뽑기">
       <div class="view-head">
-        <h2>제목 · 각도 뽑기</h2>
-        <span class="view-sub" style="margin:0">📺 드라마 전용</span>
+        <h2>제목 뽑기</h2>
+        <span class="view-sub" style="margin:0">본문만 붙여넣어도 OK</span>
       </div>
 
-      <div id="formulaCard"></div>
-
       <div class="card">
-        <div class="seg" id="modeSwitch" role="group" aria-label="제목 모드">
-          <button type="button" data-mode="show" class="on" aria-pressed="true">방영중<br>작품명 포함</button>
-          <button type="button" data-mode="hide" aria-pressed="false">과거작<br>작품명 숨김</button>
-        </div>
+        <label class="field">
+          <span>본문 붙여넣기 <i>글 전체를 그대로</i></span>
+          <textarea id="genBody" rows="7" placeholder="블로그에 쓸 본문을 그대로 붙여넣으세요. 핵심 키워드·숫자·반전 문장을 찾아 클릭되는 제목 15개를 뽑습니다." autocomplete="off"></textarea>
+        </label>
+        <p class="hint">본문이 없어도 아래 키워드만으로 뽑을 수 있어요.</p>
+
+        <span class="sec-label" style="margin-top:16px">주제</span>
+        <div class="chips" id="titleTopic" role="group" aria-label="주제 선택"></div>
 
         <label class="field">
-          <span>작품명</span>
-          <input type="text" id="genWork" placeholder="예: 100일의 거짓말, ENA 드라마 제목" autocomplete="off">
+          <span>작품명 · 핵심 키워드 <i>선택 — 비우면 본문에서 찾아요</i></span>
+          <input type="text" id="genWork" placeholder="예: 성균관 스캔들, 그랜저, 국가장학금" autocomplete="off">
         </label>
 
         <label class="field">
-          <span>회차·포인트 <i>(방영중은 회차를 꼭)</i></span>
-          <input type="text" id="genKeyword" placeholder="예: 12회, 정체, 명대사" autocomplete="off">
+          <span>회차·포인트 <i>선택</i></span>
+          <input type="text" id="genKeyword" placeholder="예: 8회, 중고 시세, 2차 신청" autocomplete="off">
         </label>
 
         <details class="fold perf-fold" id="perfFold">
-          <summary>➕ 숫자·성과·훅 넣기 <i>선택 — 4가지 결로 따로 뽑아요</i></summary>
+          <summary>➕ 숫자·성과·훅 직접 넣기 <i>선택</i></summary>
           <div class="fold-body">
             <label class="field">
               <span>① 시청률·순위 훅 <i>'..'나 '?'로 끊기</i></span>
@@ -123,28 +125,26 @@
               <input type="text" id="genOutcome" placeholder="예: 넷플릭스 3위 한 / 5개국 1위 찍은" autocomplete="off">
             </label>
             <label class="field">
-              <span>방송사</span>
-              <input type="text" id="genChannel" placeholder="예: JTBC, tvN, KBS" autocomplete="off">
+              <span>방송사 · 차종 · 기관</span>
+              <input type="text" id="genChannel" placeholder="예: JTBC, 현대, 보건복지부" autocomplete="off">
             </label>
             <label class="field">
               <span>배우 <i>선택</i></span>
               <input type="text" id="genActor" placeholder="예: 손현주" autocomplete="off">
             </label>
-            <p class="hint">확인한 숫자만 적어주세요. 훅은 ‘..’나 ‘?’로 끊고 뒤는 꼭 ‘~드라마’로 끝나게 뽑습니다. 비워둔 결은 구어체 의문으로 채워요.</p>
+            <p class="hint">확인한 숫자만 적어주세요. 적은 훅은 홈판형 '따옴표 훅'으로 먼저 씁니다.</p>
           </div>
         </details>
 
-        <div class="chips" id="toneChips" role="group" aria-label="톤 선택"></div>
-
         <div class="gen-actions">
-          <button type="button" class="btn primary wide" id="runTitles">제목 뽑기</button>
+          <button type="button" class="btn primary wide" id="runTitles">제목 15개 뽑기</button>
           <button type="button" class="btn soft wide" id="runAngles">각도 보기</button>
         </div>
-        <p class="mode-note" id="modeNote"></p>
       </div>
 
       <div id="titleOut"></div>
       <div id="angleOut"></div>
+      <div id="formulaCard"></div>
     </section>
 
     <!-- ============ 이미지 ============ -->
@@ -480,189 +480,6 @@
       </div>
     </section>
 
-    <!-- ============ 통계 리포트 ============ -->
-    <section class="view" id="view-stats" aria-label="통계 리포트">
-      <div class="view-head">
-        <h2>통계 리포트</h2>
-        <button type="button" class="btn ghost sm" id="statRefresh">↻ 새로고침</button>
-      </div>
-
-      <div class="stat-seg" id="statSeg" role="tablist" aria-label="통계 보기 전환">
-        <button type="button" class="on" role="tab" aria-selected="true" data-pane="basic">📈 방문 통계</button>
-        <button type="button" role="tab" aria-selected="false" data-pane="adv">💜 어드바이저</button>
-      </div>
-
-      <div class="stat-pane" id="paneBasic">
-
-      <div class="report-hero">
-        <p class="rh-eyebrow">블로그 방문자 통계</p>
-        <h3 class="rh-title" id="statTitle">주간 리포트</h3>
-        <p class="rh-meta" id="statMeta">불러오는 중…</p>
-      </div>
-
-      <div class="sample-banner" id="statBanner" hidden></div>
-
-      <div class="kpi-grid" id="statKpi"></div>
-
-      <div class="card">
-        <div class="card-head">
-          <h3>요일별 조회수</h3>
-          <span class="card-note" id="weekLegend"></span>
-        </div>
-        <div class="chart-box" id="weekChart"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h3>어디서 들어왔나</h3>
-          <span class="card-note">유입 비율</span>
-        </div>
-        <div id="sourceChart"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h3>조회수 많은 글</h3>
-          <span class="card-note">막대색 = 글 유형</span>
-        </div>
-        <div id="rankList"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h3>글 유형별 조회</h3>
-          <span class="card-note">목록 숫자 기준</span>
-        </div>
-        <div id="typeChart"></div>
-      </div>
-
-      </div>
-
-      <div class="stat-pane" id="paneAdv" hidden>
-
-      <!-- ── 크리에이터 어드바이저 ── -->
-      <div class="adv-band" id="advBand">
-        <p class="adv-eyebrow">네이버 크리에이터 어드바이저</p>
-        <h3 class="adv-band-title">💜 수익 · 급상승 · 인기 검색어</h3>
-        <p class="adv-band-sub" id="advBandSub">11/19(목) 기준 · 네이버가 직접 집계한 값</p>
-        <div class="adv-jump" id="advJump" role="group" aria-label="어드바이저 바로가기"></div>
-      </div>
-
-      <div class="card" id="advRevenueCard">
-        <div class="card-head">
-          <h3>💰 예상수익</h3>
-          <span class="card-note">리워드 · 최근 7일</span>
-        </div>
-        <div id="advRevenue"></div>
-      </div>
-
-      <div class="card" id="advRisingCard">
-        <div class="card-head">
-          <h3>🔥 어제 급상승 콘텐츠</h3>
-          <span class="card-note" id="advRisingNote">내 글</span>
-        </div>
-        <div id="advRising"></div>
-      </div>
-
-      <div class="card" id="advAudienceCard">
-        <div class="card-head">
-          <h3>👥 독자 구성</h3>
-          <span class="card-note">최근 15일 표</span>
-        </div>
-        <div id="advAudience"></div>
-      </div>
-
-      <div class="card" id="advSearchCard">
-        <div class="card-head">
-          <h3>🔎 주제별 인기 유입 검색어</h3>
-          <span class="card-note">네이버 블로그 전체</span>
-        </div>
-        <p class="adv-hint">내 블로그로 들어온 검색어가 아니라, 그 주제에서 요즘 사람들이 찾는 검색어예요. 소재 고르는 데 쓰세요.</p>
-        <div class="adv-groups" id="advSearchTabs" role="group" aria-label="주제 선택"></div>
-        <div id="advSearchBody"></div>
-      </div>
-
-      <div class="card" id="advLastCard">
-        <div class="card-head">
-          <h3>📌 지난주 돋보였던 글 5건</h3>
-          <span class="card-note">눌러서 바로 보기</span>
-        </div>
-        <p class="adv-hint">네이버가 뽑은 지난주 인기 글이에요(다른 블로그). 제목을 누르면 그 글로 바로 들어가요.</p>
-        <div id="advLastWeek"></div>
-      </div>
-
-      <div class="card" id="advMainCard">
-        <div class="card-head">
-          <h3>🏆 네이버 메인 유입 TOP 20</h3>
-          <span class="card-note">홈판 벤치마킹</span>
-        </div>
-        <p class="adv-hint">메인(홈판)에서 실제로 터진 제목 20개예요. 문장 결을 그대로 참고하세요. 제목을 누르면 해당 블로그 글로 바로 이동합니다.</p>
-        <div id="advMain"></div>
-      </div>
-
-      </div>
-
-      <div class="tip-card">
-        <b>이 숫자는 어디서 왔나</b>
-        <ol>
-          <li id="srcNotePeriod">네이버 블로그 <b>관리 → 통계</b>에 찍힌 실제 기록입니다(11/15 ~ 11/21, 7일).</li>
-          <li id="srcNoteSource">요일별 조회수는 <b>조회수 일간</b> 원본, 유입 비율은 11/21 <b>유입 분석</b> 값입니다.</li>
-          <li>글별 조회수는 날짜별 <b>조회수 순위</b> 7장을 합산한 값이라, 순위권 밖 글·블로그 홈 유입분이 빠져 하루 0~1% 차이가 납니다.</li>
-          <li id="srcNoteAdv">예상수익·광고·급상승·독자 구성은 <b>크리에이터 어드바이저</b>(creator-advisor.naver.com) 11/21 값입니다.</li>
-          <li>주제별 인기 검색어와 메인 유입 TOP 20은 <b>네이버 블로그 전체</b> 기준이라, 내 블로그 숫자와는 다릅니다.</li>
-        </ol>
-        <p class="stat-foot" id="statUpdated"></p>
-      </div>
-    </section>
-
-    <!-- ============ 저장함 ============ -->
-    <section class="view" id="view-saved" aria-label="저장한 제목">
-      <div class="view-head">
-        <h2>저장함</h2>
-        <button type="button" class="btn ghost sm" id="clearSaved">전체 삭제</button>
-      </div>
-      <p class="view-sub">세 블로그 제목을 모두 모읍니다. 마음에 든 건 그대로 붙여넣으세요.</p>
-      <div class="chips" id="savedFilter" role="group" aria-label="저장함 필터"></div>
-      <div id="savedList"></div>
-    </section>
-
-    <!-- ============ 홈판 수집 ============ -->
-    <section class="view" id="view-homefeed" aria-label="네이버 홈판 블로그 수집">
-      <div class="view-head">
-        <h2>🔥 홈판 수집</h2>
-        <span class="view-sub" style="margin:0">네이버 모바일 홈</span>
-      </div>
-      <p class="view-sub">네이버 모바일 홈(홈판)에 지금 떠 있는 <b>블로그 글</b>만 모았습니다. 제목을 누르면 원문으로 바로 갑니다.</p>
-
-      <div class="hf-meta">
-        <span class="hf-stamp" id="hfTime">수집 시각 불러오는 중</span>
-        <span class="hf-count" id="hfSummary"></span>
-      </div>
-
-      <div class="chips" id="hfCats" role="group" aria-label="홈판 카테고리"></div>
-
-      <label class="search-field">
-        <span aria-hidden="true">🔍</span>
-        <input type="text" id="hfSearch" placeholder="블로그명 · 글 제목으로 찾기" autocomplete="off">
-      </label>
-
-      <div class="hf-actions">
-        <button type="button" class="btn primary" id="hfCsv">📥 CSV 저장</button>
-      </div>
-
-      <div class="hf-list" id="hfList"></div>
-
-      <div class="tip-card">
-        <b>이 목록은 어디서 왔나</b>
-        <ol>
-          <li>네이버 모바일 홈(m.naver.com)의 판별 <b>실제 화면</b>에서 블로그로 연결되는 글만 추렸습니다.</li>
-          <li><b>오늘 방문자</b>는 각 블로그 모바일 홈에 찍힌 값입니다. 못 읽은 칸은 <b>-</b>로 둡니다.</li>
-          <li>홈판은 계정·시간마다 바뀌므로, 이 목록도 <b>수집한 그 시각의 스냅샷</b>입니다.</li>
-          <li>덜어낸 것: 카페·네이버IN·뉴스로 연결되는 카드(블로그가 아니라서).</li>
-        </ol>
-      </div>
-    </section>
-
   </main>
 
   <nav class="tabbar" role="tablist" aria-label="메뉴">
@@ -675,27 +492,14 @@
     <button type="button" class="tab" data-tab="images" role="tab" aria-selected="false">
       <span class="ti" aria-hidden="true">🖼</span>이미지
     </button>
-    <button type="button" class="tab" data-tab="homefeed" role="tab" aria-selected="false">
-      <span class="ti" aria-hidden="true">🔥</span>홈판
-    </button>
-    <button type="button" class="tab" data-tab="stats" role="tab" aria-selected="false">
-      <span class="ti" aria-hidden="true">📊</span>통계
-    </button>
-    <button type="button" class="tab" data-tab="saved" role="tab" aria-selected="false">
-      <span class="ti" aria-hidden="true">💗</span>저장함<span class="dotbadge" id="savedBadge"></span>
-    </button>
   </nav>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </div>
 
-<script src="engine.js?v=7"></script>
+<script src="engine.js?v=9"></script>
 <script src="topics-data.js?v=9"></script>
-<script src="stats-data.js?v=10"></script>
-<script src="homefeed-data.js?v=3"></script>
-<script src="app.js?v=21"></script>
-<script src="stats.js?v=13"></script>
-<script src="homefeed.js?v=1"></script>
+<script src="app.js?v=23"></script>
 <script src="image-editor.js?v=4"></script>
 <script src="gif-maker.js?v=3"></script>
 </body>

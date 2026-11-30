@@ -20,6 +20,8 @@
     saved: [],
     checks: {},
     mode: 'show',
+    body: '',
+    titleTopic: 'auto',
     work: '',
     keyword: '',
     hook: '',
@@ -47,6 +49,8 @@
       if (!o || typeof o !== 'object') return;
       if (typeof o.goal === 'number' && o.goal > 0 && o.goal <= 20) state.goal = Math.round(o.goal);
       if (o.log && typeof o.log === 'object') state.log = o.log;
+      if (typeof o.body === 'string') state.body = o.body;
+      if (o.titleTopic === 'drama' || o.titleTopic === 'car' || o.titleTopic === 'money' || o.titleTopic === 'auto') state.titleTopic = o.titleTopic;
       if (Array.isArray(o.saved)) {
         state.saved = o.saved.filter(function (x) { return x && x.text; }).map(function (x) {
           return {
@@ -157,13 +161,7 @@
     var acts = el('span', 'mt-acts');
     var b = el('button', 'copy-btn', '복사');
     b.addEventListener('click', function () { copyText(text, b); });
-    var sv = el('button', 'copy-btn save', '저장');
-    sv.addEventListener('click', function () {
-      var added = addSaved(text, blog, name, kind, mode);
-      sv.textContent = added ? '저장됨 ✓' : '이미 저장됨';
-    });
     acts.appendChild(b);
-    acts.appendChild(sv);
     row.appendChild(acts);
     return row;
   }
@@ -591,6 +589,7 @@
     var f = t.formula || {};
     state.work = t.work;
     state.keyword = (t.keywords && t.keywords[0]) || '';
+    state.body = '';
     state.mode = t.status === 'airing' ? 'show' : 'hide';
     state.hooks = {
       rank: (f.hooks && f.hooks.rank) || f.hook || '',
@@ -607,8 +606,8 @@
     setTab('titles');
     runTitles(true);
     toast(t.status === 'airing'
-      ? '방영중 공식으로 채웠어요 · [작품명] [회차], [훅]'
-      : '과거작 공식으로 채웠어요 · 작품명 숨김');
+      ? '작품명·회차·훅을 채우고 15개를 뽑았어요'
+      : '작품명·훅을 채우고 15개를 뽑았어요');
   }
 
   /* ---- 본문 초안 (접지 않고 바로 보이게) ---- */
@@ -838,6 +837,8 @@
 
   /* ---------------- generator ---------------- */
   function syncGenInputs() {
+    var body = $('genBody');
+    if (body) body.value = state.body || '';
     $('genWork').value = state.work || '';
     $('genKeyword').value = state.keyword || '';
     $('genHookRank').value = state.hooks.rank || '';
@@ -847,18 +848,31 @@
     $('genOutcome').value = state.outcome || '';
     $('genChannel').value = state.channel || '';
     $('genActor').value = state.actor || '';
-    document.querySelectorAll('#modeSwitch button').forEach(function (b) {
-      var on = b.getAttribute('data-mode') === state.mode;
-      b.classList.toggle('on', on);
-      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    renderTitleTopic();
+  }
+
+  var TITLE_TOPICS = [
+    { k: 'auto', t: '자동' },
+    { k: 'drama', t: '📺 드라마' },
+    { k: 'car', t: '🚗 자동차' },
+    { k: 'money', t: '💰 지원금·경제' }
+  ];
+
+  function renderTitleTopic() {
+    var box = $('titleTopic');
+    if (!box) return;
+    box.innerHTML = '';
+    TITLE_TOPICS.forEach(function (d) {
+      var b = el('button', 'chip' + (state.titleTopic === d.k ? ' on' : ''), d.t);
+      b.type = 'button';
+      b.setAttribute('aria-pressed', state.titleTopic === d.k ? 'true' : 'false');
+      b.addEventListener('click', function () {
+        state.titleTopic = d.k;
+        saveState();
+        renderTitleTopic();
+      });
+      box.appendChild(b);
     });
-    var note = $('modeNote');
-    if (state.mode === 'hide') {
-      note.textContent = "과거작 공식: ① 시청률·순위 ② 캐스팅·배우 ③ 제작·원작 ④ 재평가·몰입 — 네 결로 번갈아 뽑아요. 형식은 ‘훅 .. / ? + ~드라마’, 작품명은 빠집니다.";
-    } else {
-      note.textContent = '방영중 공식: [작품명] [회차], [한 줄 훅]. 회차를 넣어야 검색과 홈판을 같이 잡습니다.';
-    }
-    renderToneChips();
   }
 
   function primaryKeyword(raw) {
@@ -938,14 +952,18 @@
   }
 
   function runTitles(skipToast) {
+    var bodyEl = $('genBody');
+    var body = bodyEl ? bodyEl.value.trim() : '';
     var work = $('genWork').value.trim();
-    if (!work) {
-      toast('작품명을 먼저 적어주세요');
-      $('genWork').focus();
+    var kw = $('genKeyword').value.trim();
+    if (!body && !work) {
+      toast('본문을 붙여넣거나 작품명·키워드를 적어주세요');
+      (bodyEl || $('genWork')).focus();
       return;
     }
+    state.body = body;
     state.work = work;
-    state.keyword = $('genKeyword').value.trim();
+    state.keyword = kw;
     state.hooks = {
       rank: $('genHookRank').value.trim(),
       cast: $('genHookCast').value.trim(),
@@ -958,80 +976,116 @@
     state.actor = $('genActor').value.trim();
     saveState();
 
-    var kw = primaryKeyword(state.keyword);
-    if (HF && HF.buildTitles) {
-      var list = HF.buildTitles({
-        mode: state.mode,
-        work: work,
-        keyword: kw,
-        hook: state.hook,
-        hooks: state.hooks,
-        outcome: state.outcome,
-        channel: state.channel,
-        actor: state.actor,
-        tone: state.tone,
-        limit: 9,
-        rand: Math.random
-      });
-      renderTitles(list);
-      if (!skipToast) toast(list.length ? '제목 ' + list.length + '개를 뽑았어요' : '키워드를 조금 바꿔 다시 시도해 주세요');
+    if (!HF || !HF.buildSmartTitles) {
+      toast('제목 엔진을 불러오지 못했어요');
+      return;
+    }
+    var res = HF.buildSmartTitles({
+      body: body,
+      work: work,
+      keyword: kw,
+      topic: state.titleTopic,
+      hook: state.hook,
+      hooks: state.hooks,
+      outcome: state.outcome,
+      channel: state.channel,
+      actor: state.actor,
+      rand: Math.random
+    });
+    renderTitles(res);
+    if (!skipToast) {
+      toast(res.items.length ? '제목 ' + res.items.length + '개를 뽑았어요' : '본문을 조금 더 넣어 다시 시도해 주세요');
     }
   }
 
-  function renderTitles(list) {
+  function renderTitles(res) {
     var out = $('titleOut');
     out.innerHTML = '';
-    var head = el('div', 'block-title');
-    head.appendChild(el('h3', null, '추천 제목'));
-    head.appendChild(el('span', null, state.mode === 'hide' ? '작품명 숨김 · 24~45자 우선' : '작품명 포함 · 24~45자 우선'));
-    out.appendChild(head);
-
-    if (!list || !list.length) {
-      out.appendChild(el('div', 'empty', '조건에 맞는 제목이 없어요. 회차를 넣거나 다른 톤으로 바꿔보세요.'));
+    var list = (res && res.items) || [];
+    if (!list.length) {
+      out.appendChild(el('div', 'empty', '제목을 못 만들었어요. 본문을 조금 더 넣거나 핵심 키워드를 적어주세요.'));
       return;
     }
 
-    var basket = el('div', null);
-    list.forEach(function (t) {
-      var row = el('div', 't-row');
-      row.appendChild(el('p', 't-text', t.text));
-      var meta = el('div', 't-meta');
-      meta.appendChild(el('span', 'fit ' + t.fit.cls, t.fit.label + ' · ' + t.len + '자'));
-      if (t.flavor) meta.appendChild(el('span', 'tone-tag flavor', t.flavor));
-      else if (t.toneLabel) meta.appendChild(el('span', 'tone-tag', t.toneLabel));
-
-      var acts = el('div', 't-acts');
-      var cp = el('button', null, '복사');
-      cp.addEventListener('click', function () { copyText(t.text, cp); });
-      var sv = el('button', 'save', '저장');
-      sv.addEventListener('click', function () {
-        var added = addSaved(t.text, 'drama', state.work, state.mode === 'hide' ? 'homefeed' : 'search', state.mode);
-        sv.textContent = added ? '저장됨 ✓' : '이미 저장됨';
-        sv.classList.add('saved');
-      });
-      acts.appendChild(cp);
-      acts.appendChild(sv);
-      meta.appendChild(acts);
-      row.appendChild(meta);
-      basket.appendChild(row);
-    });
-    out.appendChild(basket);
-
-    if (!HF.findAggro || HF.findAggro(list.map(function (t) { return t.text; }).join(' ')).length === 0) {
-      var ok = el('p', 'view-sub', '자극어(충격·경악 등) 없이 뽑았어요. 길이가 ‘적정’인 제목부터 쓰면 좋아요.');
-      ok.style.margin = '2px 2px 0';
-      out.appendChild(ok);
+    /* 본문에서 뭐을 잡았는지 — 숫자·키워드 확인용 */
+    var a = res.analysis || {};
+    if ((a.keywords && a.keywords.length) || (a.numbers && a.numbers.length)) {
+      var scan = el('div', 'card title-scan');
+      var top = el('div', 'ts-top');
+      top.appendChild(el('b', null, '📌 본문에서 잡은 재료'));
+      if (res.genre) top.appendChild(el('span', 'kind-tag', GENRE_LABEL[res.genre] || GENRE_LABEL.generic));
+      scan.appendChild(top);
+      if (a.keywords && a.keywords.length) scan.appendChild(el('p', 'ts-line', '키워드 · ' + a.keywords.slice(0, 4).join(', ')));
+      if (a.numbers && a.numbers.length) {
+        scan.appendChild(el('p', 'ts-line', '숫자 · ' + a.numbers.slice(0, 4).map(function (x) { return x.raw; }).join(', ')));
+      }
+      if (a.quotes && a.quotes.length) scan.appendChild(el('p', 'ts-line', '따옴표 훅 재료 · ' + a.quotes.length + '개'));
+      out.appendChild(scan);
     }
+
+    var groups = [
+      { k: 'combo', icon: '🔥', title: '홈판+검색형', sub: '키워드 앞 + 클릭 훅' },
+      { k: 'home', icon: '💜', title: '홈판형', sub: "'따옴표 훅' + 반전 마무리" }
+    ];
+    groups.forEach(function (g) {
+      var items = list.filter(function (x) { return x.group === g.k; });
+      if (!items.length) return;
+
+      var head = el('div', 'block-title');
+      head.appendChild(el('h3', null, g.icon + ' ' + g.title + ' · ' + items.length + '개'));
+      head.appendChild(el('span', null, g.sub));
+      out.appendChild(head);
+
+      var basket = el('div', 't-basket');
+      items.forEach(function (t) {
+        var row = el('div', 't-row');
+        row.appendChild(el('p', 't-text', t.text));
+        var meta = el('div', 't-meta');
+        meta.appendChild(el('span', 'fit ' + t.fit.cls, t.fit.label + ' · ' + t.len + '자'));
+        var acts = el('div', 't-acts');
+        var cp = el('button', null, '복사');
+        cp.addEventListener('click', function () { copyText(t.text, cp); });
+        acts.appendChild(cp);
+        meta.appendChild(acts);
+        row.appendChild(meta);
+        basket.appendChild(row);
+      });
+      out.appendChild(basket);
+
+      var all = el('button', 'btn ghost sm', g.title + ' ' + items.length + '개 복사');
+      all.type = 'button';
+      all.style.marginTop = '8px';
+      all.addEventListener('click', function () {
+        copyText(items.map(function (x) { return x.text; }).join('\n'), all);
+      });
+      out.appendChild(all);
+    });
+
+    var total = el('p', 'view-sub');
+    total.style.margin = '14px 2px 0';
+    total.textContent = '마음에 드는 것만 골라 쓰세요. 다시 누르면 다른 조합으로 15개가 나옵니다.';
+    out.appendChild(total);
   }
+
+  var GENRE_LABEL = { drama: '📺 드라마', car: '🚗 자동차', money: '💰 지원금·경제', generic: '📄 일반' };
 
   function runAngles() {
     var work = $('genWork').value.trim();
     if (!work) {
-      toast('작품명을 먼저 적어주세요');
+      var bodyEl = $('genBody');
+      var body = bodyEl ? bodyEl.value.trim() : '';
+      if (body && HF.analyzeBody) {
+        var info = HF.analyzeBody(body);
+        work = info.keywords[0] || '';
+      }
+    }
+    if (!work) {
+      toast('작품명이나 핵심 키워드를 적어주세요');
       $('genWork').focus();
       return;
     }
     state.work = work;
+    $('genWork').value = work;
     state.keyword = $('genKeyword').value.trim();
     saveState();
 
@@ -1090,98 +1144,6 @@
 
       d.appendChild(body);
       out.appendChild(d);
-    });
-  }
-
-  /* ---------------- saved ---------------- */
-  function addSaved(text, blog, name, kind, mode) {
-    var exists = state.saved.some(function (x) { return x.text === text; });
-    if (exists) return false;
-    state.saved.unshift({
-      text: text,
-      blog: blog || 'drama',
-      name: name || '',
-      kind: kind || '',
-      mode: mode === 'hide' ? 'hide' : (mode === 'show' ? 'show' : '')
-    });
-    state.saved = state.saved.slice(0, 300);
-    saveState();
-    renderSaved();
-    renderSavedFilter();
-    updateSavedBadge();
-    return true;
-  }
-
-  function updateSavedBadge() {
-    var n = state.saved.length;
-    var b = $('savedBadge');
-    if (b) b.textContent = n ? String(n) : '';
-  }
-
-  function renderSaved() {
-    var box = $('savedList');
-    if (!box) return;
-    box.innerHTML = '';
-    var items = state.saved.filter(function (x) {
-      return state.savedFilter === 'all' || x.blog === state.savedFilter;
-    });
-    if (!items.length) {
-      box.appendChild(el('div', 'empty', '아직 저장한 제목이 없어요.\n카드나 제목 뽑기에서 ‘저장’을 누르면 여기에 모입니다.'));
-      return;
-    }
-    items.forEach(function (x) {
-      var row = el('div', 'saved-row');
-      var mid = el('div');
-      mid.style.flex = '1 1 auto';
-      mid.appendChild(el('span', 's-text', x.text));
-      var memo = [blogLabel(x.blog)];
-      if (x.name) memo.push(x.name);
-      if (x.blog === 'drama') {
-        if (x.kind === 'homefeed') memo.push('과거작 · 작품명 숨김');
-        else if (x.mode === 'hide') memo.push('과거작');
-        else if (x.mode === 'show') memo.push('방영중');
-      } else if (x.kind === 'homefeed') {
-        memo.push('홈판형');
-      }
-      mid.appendChild(el('span', 's-meta', memo.join(' · ')));
-      row.appendChild(mid);
-
-      var act = el('div', 's-act');
-      var cp = el('button', null, '복사');
-      cp.addEventListener('click', function () { copyText(x.text, cp); });
-      var del = el('button', 'del', '삭제');
-      del.addEventListener('click', function () {
-        state.saved = state.saved.filter(function (y) { return y !== x; });
-        saveState();
-        renderSaved();
-        renderSavedFilter();
-        updateSavedBadge();
-        toast('삭제했어요');
-      });
-      act.appendChild(cp);
-      act.appendChild(del);
-      row.appendChild(act);
-      box.appendChild(row);
-    });
-  }
-
-  function renderSavedFilter() {
-    var box = $('savedFilter');
-    if (!box) return;
-    box.innerHTML = '';
-    var defs = [{ k: 'all', t: '전체' }].concat(BLOGS.map(function (b) {
-      return { k: b.id, t: b.label };
-    }));
-    defs.forEach(function (d) {
-      var n = d.k === 'all' ? state.saved.length : state.saved.filter(function (x) { return x.blog === d.k; }).length;
-      var b = el('button', 'chip' + (state.savedFilter === d.k ? ' on' : ''), d.t + ' ' + n);
-      b.type = 'button';
-      b.addEventListener('click', function () {
-        state.savedFilter = d.k;
-        renderSavedFilter();
-        renderSaved();
-      });
-      box.appendChild(b);
     });
   }
 
@@ -1264,7 +1226,7 @@
   }
 
   /* ---------------- tabs ---------------- */
-  var TABS = ['topics', 'titles', 'images', 'homefeed', 'stats', 'saved'];
+  var TABS = ['topics', 'titles', 'images'];
 
   function setTab(name) {
     if (TABS.indexOf(name) < 0) name = 'topics';
@@ -1298,7 +1260,6 @@
     document.querySelectorAll('.tab').forEach(function (b) {
       b.addEventListener('click', function () { setTab(b.getAttribute('data-tab')); });
     });
-    $('savedBadge').addEventListener('click', function () { setTab('saved'); });
 
     renderBlogSwitch();
     renderTopicsMeta();
@@ -1317,6 +1278,13 @@
 
     renderFormulaCard();
     syncGenInputs();
+    var bodyIn = $('genBody');
+    if (bodyIn) {
+      bodyIn.addEventListener('input', function () {
+        state.body = this.value;
+        saveState();
+      });
+    }
     $('genWork').addEventListener('input', function () { state.work = this.value; saveState(); });
     $('genKeyword').addEventListener('input', function () { state.keyword = this.value; saveState(); });
     ['genHook', 'genOutcome', 'genChannel', 'genActor'].forEach(function (id) {
@@ -1332,14 +1300,6 @@
     });
     $('genKeyword').addEventListener('keydown', function (e) {
       if (e.key === 'Enter') { e.preventDefault(); runTitles(); }
-    });
-    document.querySelectorAll('#modeSwitch button').forEach(function (b) {
-      b.addEventListener('click', function () {
-        state.mode = b.getAttribute('data-mode');
-        saveState();
-        syncGenInputs();
-        if ($('genWork').value.trim()) { runTitles(true); runAnglesSilent(); }
-      });
     });
     $('runTitles').addEventListener('click', function () { runTitles(); });
     $('runAngles').addEventListener('click', function () { runAngles(); });
@@ -1364,21 +1324,7 @@
       toast('체크리스트를 비웠어요');
     });
 
-    renderSavedFilter();
-    renderSaved();
-    updateSavedBadge();
-    $('clearSaved').addEventListener('click', function () {
-      if (!state.saved.length) { toast('저장함이 비어 있어요'); return; }
-      state.saved = [];
-      saveState();
-      renderSaved();
-      renderSavedFilter();
-      updateSavedBadge();
-      toast('저장함을 비웠어요');
-    });
-
-    var h = (window.location.hash || '').replace('#', '');
-    setTab(TABS.indexOf(h) >= 0 ? h : 'topics');
+    var h = (window.location.hash || '').replace('#', '');    setTab(TABS.indexOf(h) >= 0 ? h : 'topics');
   }
 
   function runAnglesSilent() {
