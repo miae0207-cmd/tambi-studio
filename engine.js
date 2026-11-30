@@ -1347,6 +1347,7 @@
       /* 본문이 짧아도 키워드에 '지원금·차·드라마'가 있으면 그 말투로 */
       var guess = analyzeBody(tidy((o.work || '') + ' ' + (o.keyword || '')));
       if (guess.genre !== 'generic') genre = guess.genre;
+      else if (!o.topic || o.topic === 'auto') genre = 'drama'; /* 제목 탭은 드라마가 기본 */
     }
     if (!TITLE_PACK[genre]) genre = 'generic';
     var pack = TITLE_PACK[genre];
@@ -1422,7 +1423,11 @@
     /* ── ② 홈판형: '따옴표 훅' + 마무리 (작품명 없이) ── */
     var typedHooks = [o.hook, (o.hooks && o.hooks.rank), (o.hooks && o.hooks.cast),
       (o.hooks && o.hooks.making), (o.hooks && o.hooks.rewatch)].filter(Boolean).map(tidy);
-    var quoteSrc = typedHooks.concat(analysis.quotes, shuffleIn(pack.quotes.slice(0), rand));
+    /* 본문을 붙여넣었으면 본문의 문장이 먼저, 예전에 적어둔 훅은 뒤로 */
+    var bodyQuotes = analysis.quotes || [];
+    var quoteSrc = bodyQuotes.length
+      ? bodyQuotes.concat(shuffleIn(pack.quotes.slice(0), rand))
+      : typedHooks.concat(shuffleIn(pack.quotes.slice(0), rand));
     var payoffs = shuffleIn(pack.payoffs.slice(0), rand);
     var payoffIdx = 0;
     var seenQuote = {}, usedPay = {};
