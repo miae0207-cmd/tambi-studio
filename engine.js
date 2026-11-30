@@ -1070,6 +1070,9 @@
     return w;
   }
 
+  var ACTION_WORDS = {};
+  ('신청 지원 확인 방법 대상 경우 가구 사람 내용 기준 접수 안내 정리 이용 가능 필요 때문에 생각 부분 신청서 혜택 마감 소개 설명 비교 선택 결정 시작 마무리 결과 문제 상황 정도 느낌 분위기').split(' ').forEach(function (w) { if (w) ACTION_WORDS[w] = true; });
+
   var GENRE_WORDS = {
     drama: ['드라마', '회차', '방영', '시청률', '배우', '주연', '조연', '넷플릭스', '티빙', '웨이브', '디즈니',
       'OTT', '결말', '엔딩', '캐릭터', 'OST', '본방', '막방', '출연', '연출', '극본', '장면', '명대사', '정주행'],
@@ -1081,7 +1084,7 @@
   };
 
   function analyzeBody(text) {
-    var out = { keywords: [], numbers: [], quotes: [], genre: 'generic', hits: { drama: 0, car: 0, money: 0 } };
+    var out = { keywords: [], numbers: [], quotes: [], genre: 'generic', hits: { drama: 0, car: 0, money: 0 }, core: '' };
     var src = String(text || '').replace(/\r/g, '\n').replace(/[ \t]+/g, ' ').trim();
     if (!src) return out;
 
@@ -1110,12 +1113,23 @@
       if (base.length < 2) base = tokens[i];
       base = base.replace(/(이었다|였다|입니다|이에요|이다|했다|한다|된다|있다|없다|같다|했던|았던|었던|보였다|났다|었다|았다)$/, '');
       if (base.length < 2) base = tokens[i];
-      if (BODY_STOP[base] || /^\d+$/.test(base)) continue;
+      if (BODY_STOP[base] || /^\d/.test(base)) continue;
       if (!freq[base]) { freq[base] = 0; order.push(base); }
       freq[base]++;
     }
+    var head40 = src.slice(0, 60);
+    function nounish(w) {
+      if (w.length < 2) return false;
+      if (ACTION_WORDS[w]) return false;
+      if (/다$/.test(w)) return false;
+      if (/(면서|는데|인데|지만|하니|니까|해서|하여|하며|되어|되며|어서|아서|려면|려고|어요|아요)$/.test(w)) return false;
+      return true;
+    }
     var scored = order.map(function (w) {
-      return { w: w, s: freq[w] * 2 + Math.min(w.length, 6) * 0.6 };
+      var s = freq[w] * 2 + Math.min(w.length, 6) * 0.6;
+      if (head40.indexOf(w) !== -1) s += 4;
+      if (ACTION_WORDS[w]) s *= 0.45;
+      return { w: w, s: s };
     });
     var bfreq = {}, border = [];
     for (i = 0; i < tokens.length - 1; i++) {
@@ -1128,16 +1142,47 @@
       bfreq[bi]++;
     }
     border.forEach(function (w) {
-      if (bfreq[w] >= 2) scored.push({ w: w, s: bfreq[w] * 2.2 + 1.6 });
+      var inHead = head40.indexOf(w) !== -1;
+      if (bfreq[w] >= 2 || inHead) {
+        var bs = bfreq[w] * 2.2 + 1.6 + (inHead ? 3.5 : 0) + 1.5;
+        scored.push({ w: w, s: bs });
+      }
     });
     scored.sort(function (x, y) { return y.s - x.s; });
     var seenKw = {};
+    function nounishAll(w) {
+      var words = String(w).split(' ');
+      for (var wi = 0; wi < words.length; wi++) { if (!nounish(words[wi])) return false; }
+      return true;
+    }
     for (i = 0; i < scored.length && out.keywords.length < 6; i++) {
       var kw = scored[i].w;
       if (seenKw[kw]) continue;
+      if (!nounishAll(kw)) continue;
       seenKw[kw] = true;
       out.keywords.push(kw);
     }
+    /* 제목 앞에 세울 말: 첫 문장 앞머리의 핵심 명사구를 우선 */
+    var firstSent = (src.split(/[.!?。\n]/)[0] || '').trim();
+    var firstToks = firstSent.split(/[^0-9가-힣A-Za-z]+/).filter(Boolean);
+    var leading = [];
+    for (i = 0; i < firstToks.length && leading.length < 3; i++) {
+      var lw = stripParticle(firstToks[i]);
+      if (/\d/.test(lw) || !nounish(lw)) break;
+      if ((leading.join(' ') + ' ' + lw).trim().length > 18) break;
+      leading.push(lw);
+    }
+    var coreGuess = leading.length ? leading.join(' ') : (out.keywords[0] || '');
+    var coreScore = -1;
+    if (!leading.length) {
+      for (i = 0; i < scored.length && i < 18; i++) {
+        var cw = scored[i].w;
+        if (!nounishAll(cw) || /\d/.test(cw)) continue;
+        var cv = scored[i].s + Math.min(cw.replace(/\s/g, '').length, 9) * 0.9;
+        if (cv > coreScore) { coreScore = cv; coreGuess = cw; }
+      }
+    }
+    out.core = coreGuess;
 
     /* 3) 장르 추정 */
     Object.keys(GENRE_WORDS).forEach(function (g) {
@@ -1152,7 +1197,7 @@
     });
     if (bestN >= 2) out.genre = best;
     /* '8회·6화'처럼 회차 표현이 있으면 드라마로 */
-    if (out.genre !== 'drama' && /\d+\s*(?:회|화)(?:에서|에서는|부터|째|,|\s|$)/.test(src)) out.hits.drama += 2;
+    if (out.genre !== 'drama' && /\d+\s*(?:회|화)/.test(src)) out.hits.drama += 2;
     if (out.hits.drama >= 2 && out.hits.drama >= bestN) out.genre = 'drama';
 
     /* 4) 따옴표 훅 재료가 될 문장 조각 */
@@ -1308,7 +1353,7 @@
 
     var key = tidy(o.work || '');
     var point = tidy(o.keyword || '');
-    var core = key || analysis.keywords[0] || '';
+    var core = key || analysis.core || analysis.keywords[0] || '';
     if (!core) core = tidy(String(o.body || '').slice(0, 12));
     var coreFull = tidy(core + (point ? ' ' + point : ''));
 
@@ -1327,7 +1372,7 @@
       if (findAggro(text).length) return false;
       if (text.length < 14) return false;
       if (text.length > (limitMax || 44)) return false;
-      if (list === home && key.length >= 2 && text.indexOf(key) !== -1) return false;
+      if (list === home && genre === 'drama' && core.length >= 2 && text.indexOf(core) !== -1) return false;
       seen[text] = true;
       var len = charLen(text);
       list.push({ text: text, len: len, fit: fitOf(len), group: list === home ? 'home' : 'combo' });
@@ -1389,7 +1434,7 @@
       for (var pi = 0; pi < payoffs.length * 2 && home.length < 7; pi++) {
         var pay = payoffs[(payoffIdx + pi) % payoffs.length];
         if (usedPay[pay]) continue;
-        if (add(home, "'" + hookEnd(q) + "' " + pay, 40)) {
+        if (add(home, "'" + hookEnd(q) + "' " + pay, 38)) {
           usedPay[pay] = true;
           payoffIdx = (payoffIdx + pi + 1) % payoffs.length;
           break;
@@ -1399,7 +1444,7 @@
     if (home.length < 7) {
       for (var pi2 = 0; pi2 < payoffs.length * 2 && home.length < 7; pi2++) {
         var pay2 = payoffs[pi2 % payoffs.length];
-        add(home, "'" + hookEnd(pack.quotes[pi2 % pack.quotes.length]) + "' " + pay2, 40);
+        add(home, "'" + hookEnd(pack.quotes[pi2 % pack.quotes.length]) + "' " + pay2, 42);
       }
     }
 
