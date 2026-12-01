@@ -605,6 +605,7 @@
     saveState();
     syncGenInputs();
     setTab('titles');
+    fromTopicOnce = true;
     runTitles(true);
     toast('이 소재로 제목 15개를 뽑았어요');
   }
@@ -899,12 +900,16 @@
     });
   }
 
+  /* 소재 탭 '이 작품으로 제목 뽑기'로 넘어온 한 번만 쓰는 표시 */
+  var fromTopicOnce = false;
+
   function runTitles(skipToast) {
     var bodyEl = $('genBody');
     var body = (bodyEl ? bodyEl.value : (state.body || '')).trim();
-    /* 소재 탭에서 '이 작품으로 제목 뽑기'로 넘어온 경우에만 작품명·키워드를 씁니다.
+    /* 소재 탭에서 '이 작품으로 제목 뽑기'로 넘어온 그 순간에만 작품명·키워드를 씁니다.
        본문을 붙여넣었으면 본문만 보고 뽑습니다(예전 작품명이 섞이지 않게). */
-    var fromTopic = !body && !!state.work;
+    var fromTopic = !body && fromTopicOnce && !!state.work;
+    fromTopicOnce = false;
     if (!body && !fromTopic) {
       toast('본문을 붙여넣어 주세요');
       if (bodyEl) bodyEl.focus();
@@ -1140,6 +1145,7 @@
     if (bodyIn) {
       bodyIn.addEventListener('input', function () {
         state.body = this.value;
+        fromTopicOnce = false;
         saveState();
       });
       /* PC에서 Ctrl(⌘)+Enter로도 바로 뽑기 */
