@@ -1509,6 +1509,12 @@
         hookList = hookList.filter(function (h) { return h.length >= 11; })
           .concat(hookList.filter(function (h) { return h.length < 11; }));
       }
+      /* 24자 아래로 짧아지는 훅은 뒤로 — 앞에서부터 적정 길이로 채웁니다 */
+      hookList.sort(function (a, b) {
+        var fa = (coreFull.length + 2 + a.length) >= 24 ? 1 : 0;
+        var fb = (coreFull.length + 2 + b.length) >= 24 ? 1 : 0;
+        return fb - fa;
+      });
       for (var h = 0; h < hookList.length && combo.length < 8; h++) {
         if (repeatsCore(hookList[h])) continue;
         add(combo, coreFull + ', ' + hookList[h], 38);
