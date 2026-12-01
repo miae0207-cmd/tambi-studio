@@ -1272,7 +1272,8 @@
     car: {
       hooks: [
         '초보가 놓치기 쉬운 부분', '비교해보면 답이 바로 나온다', '옵션 없이 사면 후회한다', '지금 사면 손해 볼 수 있다',
-        '오너들이 가장 후회하는 부분', '겨울철에 특히 조심해야 한다'
+        '오너들이 가장 후회하는 부분', '겨울철에 특히 조심해야 한다', '중고로 사면 더 아까운 차', '사기 전에 확인할 게 있다',
+        '시세가 이렇게까지 떨어졌다', '정비비까지 따져봐야 한다', '연비만 보고 고르면 안 된다', '지금이 바꿀 때인지 따져보자'
       ],
       quotes: [
         '겨울에 이거 안 하면 손해', '이 옵션 없이 사면 후회한다', '3년 타고 팔면 얼마나 빠질까?',
@@ -1414,6 +1415,13 @@
         var shortCore = coreFull.length > 18 ? coreFull.slice(0, 18).replace(/\s+\S*$/, '') : coreFull;
         for (var h3 = 0; h3 < hookList.length && combo.length < 8; h3++) {
           add(combo, shortCore + ', ' + hookList[h3], 44);
+        }
+      }
+      /* 그래도 모자라면 마무리 문구로 8개를 채웁니다 (주제별 훅이 적을 때) */
+      if (combo.length < 8) {
+        var fillPay = shuffleIn(pack.payoffs.slice(0), rand);
+        for (var f1 = 0; f1 < fillPay.length && combo.length < 8; f1++) {
+          add(combo, coreFull + ', ' + fillPay[f1], 44);
         }
       }
     }

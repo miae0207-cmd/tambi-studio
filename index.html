@@ -12,7 +12,7 @@
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
 <link rel="manifest" href="manifest.json">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 <link rel="stylesheet" href="image-editor.css?v=5">
 </head>
 <body>
@@ -78,73 +78,22 @@
     <section class="view" id="view-titles" aria-label="제목 뽑기">
       <div class="view-head">
         <h2>제목 뽑기</h2>
-        <span class="view-sub" style="margin:0">본문만 붙여넣어도 OK</span>
+        <span class="view-sub" style="margin:0">본문 붙여넣고 버튼만</span>
       </div>
 
-      <div class="card">
+      <div class="card title-form">
         <label class="field">
           <span>본문 붙여넣기 <i>글 전체를 그대로</i></span>
-          <textarea id="genBody" rows="7" placeholder="블로그에 쓸 본문을 그대로 붙여넣으세요. 핵심 키워드·숫자·반전 문장을 찾아 클릭되는 제목 15개를 뽑습니다." autocomplete="off"></textarea>
+          <textarea id="genBody" rows="10" placeholder="쓸 글 본문을 그대로 붙여넣고 아래 버튼만 누르세요. 제목 15개가 바로 나옵니다." autocomplete="off"></textarea>
         </label>
-        <p class="hint">본문이 없어도 아래 키워드만으로 뽑을 수 있어요.</p>
 
         <span class="sec-label" style="margin-top:16px">주제</span>
         <div class="chips" id="titleTopic" role="group" aria-label="주제 선택"></div>
 
-        <label class="field">
-          <span>작품명 · 핵심 키워드 <i>선택 — 비우면 본문에서 찾아요</i></span>
-          <input type="text" id="genWork" placeholder="예: 성균관 스캔들, 그랜저, 국가장학금" autocomplete="off">
-        </label>
-
-        <label class="field">
-          <span>회차·포인트 <i>선택</i></span>
-          <input type="text" id="genKeyword" placeholder="예: 8회, 중고 시세, 2차 신청" autocomplete="off">
-        </label>
-
-        <details class="fold perf-fold" id="perfFold">
-          <summary>➕ 숫자·성과·훅 직접 넣기 <i>선택</i></summary>
-          <div class="fold-body">
-            <label class="field">
-              <span>① 시청률·순위 훅 <i>'..'나 '?'로 끊기</i></span>
-              <input type="text" id="genHookRank" placeholder="예: 첫방 4%대 드라마라고? / 시청률 0.2% 였는데.." autocomplete="off">
-            </label>
-            <label class="field">
-              <span>② 캐스팅·배우 훅 <i>선택</i></span>
-              <input type="text" id="genHookCast" placeholder="예: 원래 다른 배우가 거절했다가.." autocomplete="off">
-            </label>
-            <label class="field">
-              <span>③ 제작·원작·실화 훅 <i>선택</i></span>
-              <input type="text" id="genHookMaking" placeholder="예: 작가가 5년 묵혀됐다 꺼냈다.." autocomplete="off">
-            </label>
-            <label class="field">
-              <span>④ 재평가·몰입 훅 <i>선택</i></span>
-              <input type="text" id="genHookRe" placeholder="예: 1화만 보고 껐다 후회했다.." autocomplete="off">
-            </label>
-            <label class="field">
-              <span>반전 성과 <i>'~한 / ~찍은'으로 끝나게</i></span>
-              <input type="text" id="genOutcome" placeholder="예: 넷플릭스 3위 한 / 5개국 1위 찍은" autocomplete="off">
-            </label>
-            <label class="field">
-              <span>방송사 · 차종 · 기관</span>
-              <input type="text" id="genChannel" placeholder="예: JTBC, 현대, 보건복지부" autocomplete="off">
-            </label>
-            <label class="field">
-              <span>배우 <i>선택</i></span>
-              <input type="text" id="genActor" placeholder="예: 손현주" autocomplete="off">
-            </label>
-            <p class="hint">확인한 숫자만 적어주세요. 적은 훅은 홈판형 '따옴표 훅'으로 먼저 씁니다.</p>
-          </div>
-        </details>
-
-        <div class="gen-actions">
-          <button type="button" class="btn primary wide" id="runTitles">제목 15개 뽑기</button>
-          <button type="button" class="btn soft wide" id="runAngles">각도 보기</button>
-        </div>
+        <button type="button" class="btn primary title-go" id="runTitles">제목 15개 뽑기</button>
       </div>
 
       <div id="titleOut"></div>
-      <div id="angleOut"></div>
-      <div id="formulaCard"></div>
     </section>
 
     <!-- ============ 이미지 ============ -->
@@ -497,9 +446,9 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </div>
 
-<script src="engine.js?v=12"></script>
-<script src="topics-data.js?v=36"></script>
-<script src="app.js?v=24"></script>
+<script src="engine.js?v=13"></script>
+<script src="topics-data.js?v=37"></script>
+<script src="app.js?v=25"></script>
 <script src="image-editor.js?v=4"></script>
 <script src="gif-maker.js?v=3"></script>
 </body>

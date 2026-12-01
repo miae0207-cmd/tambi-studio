@@ -317,7 +317,7 @@
       req = null;
     }
     if (!req) {
-      applyTopics(window.TOPICS_FALLBACK);
+      applyTopics(window.TOPICS_FALLBACK || window.TOPICS_DATA);
       if (manual) toast('오프라인 소재로 보여드릴게요');
       return;
     }
@@ -328,7 +328,7 @@
       if (!applyTopics(d)) throw new Error('empty');
       if (manual) toast('최신 소재로 새로고침했어요');
     }).catch(function () {
-      var ok = applyTopics(window.TOPICS_FALLBACK);
+      var ok = applyTopics(window.TOPICS_FALLBACK || window.TOPICS_DATA);
       if (!ok) meta.textContent = '소재를 불러오지 못했어요. 새로고침을 눌러주세요.';
       else if (manual) toast('지금은 저장된 소재로 보여드려요');
       if (!listOf(state.blog).length) renderTopics();
@@ -590,6 +590,7 @@
     state.work = t.work;
     state.keyword = (t.keywords && t.keywords[0]) || '';
     state.body = '';
+    if (t.blog === 'drama' || t.blog === 'car' || t.blog === 'money') state.titleTopic = t.blog;
     state.mode = t.status === 'airing' ? 'show' : 'hide';
     state.hooks = {
       rank: (f.hooks && f.hooks.rank) || f.hook || '',
@@ -605,9 +606,7 @@
     syncGenInputs();
     setTab('titles');
     runTitles(true);
-    toast(t.status === 'airing'
-      ? '작품명·회차·훅을 채우고 15개를 뽑았어요'
-      : '작품명·훅을 채우고 15개를 뽑았어요');
+    toast('이 소재로 제목 15개를 뽑았어요');
   }
 
   /* ---- 본문 초안 (접지 않고 바로 보이게) ---- */
@@ -839,15 +838,6 @@
   function syncGenInputs() {
     var body = $('genBody');
     if (body) body.value = state.body || '';
-    $('genWork').value = state.work || '';
-    $('genKeyword').value = state.keyword || '';
-    $('genHookRank').value = state.hooks.rank || '';
-    $('genHookCast').value = state.hooks.cast || '';
-    $('genHookMaking').value = state.hooks.making || '';
-    $('genHookRe').value = state.hooks.rewatch || '';
-    $('genOutcome').value = state.outcome || '';
-    $('genChannel').value = state.channel || '';
-    $('genActor').value = state.actor || '';
     renderTitleTopic();
   }
 
@@ -909,71 +899,18 @@
     });
   }
 
-  var FORMULA = {
-    past: {
-      rule: "‘짧은 훅(.. / ?)’ + ‘~한·~찍은 성과’ + 방송사 + 드라마 — 4가지 결로 돌아가며",
-      note: '① 시청률·순위 ② 캐스팅·배우 ③ 제작·원작·실화 ④ 재평가·몰입. 형식은 같고 앞 훅만 바꿔서 매번 같은 제목이 안 나오게 했어요. 작품명은 절대 쓰지 않습니다.',
-      samples: [
-        '"첫방 4%대 드라마라고?" 3주 만에 넷플릭스 세계 1위 찍은 SBS 드라마',
-        "'원래 다른 배우가 거절했다가..' 해외까지 터진 드라마",
-        "'작가가 5년 묵혀뒀다 꺼낸..' 공개되자마자 역주행 탄 드라마",
-        "'1화만 보고 껐다 후회했다..' 3화부터 반응 뒤집힌 드라마"
-      ]
-    },
-    show: {
-      rule: '[작품명] [회차·포인트], [상징적인 한 줄 훅]',
-      note: '작품명을 앞에 두고, 쉼표 뒤에 그 회차만의 장면을 한 줄로 박습니다.',
-      samples: [
-        '100일의 거짓말 10회, 터진 건 폭탄만이 아니었다'
-      ]
-    }
-  };
-
-  function renderFormulaCard() {
-    var box = $('formulaCard');
-    if (!box) return;
-    box.innerHTML = '';
-    var card = el('div', 'card formula-card');
-    card.appendChild(el('h3', null, '🏆 달래쨘 홈판 제목 공식'));
-
-    [['past', '과거·종영작', '작품명 숨김'], ['show', '방영중', '작품명 포함']].forEach(function (def) {
-      var f = FORMULA[def[0]];
-      var wrap = el('div', 'fml');
-      var head = el('div', 'fml-head');
-      head.appendChild(el('b', null, def[1]));
-      head.appendChild(el('span', 'fml-tag', def[2]));
-      wrap.appendChild(head);
-      wrap.appendChild(el('p', 'fml-rule', f.rule));
-      wrap.appendChild(el('p', 'fml-note', f.note));
-      f.samples.forEach(function (s) { wrap.appendChild(copyLine(s)); });
-      card.appendChild(wrap);
-    });
-    box.appendChild(card);
-  }
-
   function runTitles(skipToast) {
     var bodyEl = $('genBody');
-    var body = bodyEl ? bodyEl.value.trim() : '';
-    var work = $('genWork').value.trim();
-    var kw = $('genKeyword').value.trim();
-    if (!body && !work) {
-      toast('본문을 붙여넣거나 작품명·키워드를 적어주세요');
-      (bodyEl || $('genWork')).focus();
+    var body = (bodyEl ? bodyEl.value : (state.body || '')).trim();
+    /* 소재 탭에서 '이 작품으로 제목 뽑기'로 넘어온 경우에만 작품명·키워드를 씁니다.
+       본문을 붙여넣었으면 본문만 보고 뽑습니다(예전 작품명이 섞이지 않게). */
+    var fromTopic = !body && !!state.work;
+    if (!body && !fromTopic) {
+      toast('본문을 붙여넣어 주세요');
+      if (bodyEl) bodyEl.focus();
       return;
     }
     state.body = body;
-    state.work = work;
-    state.keyword = kw;
-    state.hooks = {
-      rank: $('genHookRank').value.trim(),
-      cast: $('genHookCast').value.trim(),
-      making: $('genHookMaking').value.trim(),
-      rewatch: $('genHookRe').value.trim()
-    };
-    state.hook = state.hooks.rank;
-    state.outcome = $('genOutcome').value.trim();
-    state.channel = $('genChannel').value.trim();
-    state.actor = $('genActor').value.trim();
     saveState();
 
     if (!HF || !HF.buildSmartTitles) {
@@ -982,14 +919,14 @@
     }
     var res = HF.buildSmartTitles({
       body: body,
-      work: work,
-      keyword: kw,
+      work: fromTopic ? state.work : '',
+      keyword: fromTopic ? state.keyword : '',
       topic: state.titleTopic,
-      hook: state.hook,
-      hooks: state.hooks,
-      outcome: state.outcome,
-      channel: state.channel,
-      actor: state.actor,
+      hook: fromTopic ? state.hook : '',
+      hooks: fromTopic ? state.hooks : {},
+      outcome: fromTopic ? state.outcome : '',
+      channel: fromTopic ? state.channel : '',
+      actor: fromTopic ? state.actor : '',
       rand: Math.random
     });
     renderTitles(res);
@@ -1003,7 +940,7 @@
     out.innerHTML = '';
     var list = (res && res.items) || [];
     if (!list.length) {
-      out.appendChild(el('div', 'empty', '제목을 못 만들었어요. 본문을 조금 더 넣거나 핵심 키워드를 적어주세요.'));
+      out.appendChild(el('div', 'empty', '제목을 못 만들었어요. 본문을 조금 더 넣고 다시 눌러 주세요.'));
       return;
     }
 
@@ -1068,84 +1005,6 @@
   }
 
   var GENRE_LABEL = { drama: '📺 드라마', car: '🚗 자동차', money: '💰 지원금·경제', generic: '📄 일반' };
-
-  function runAngles() {
-    var work = $('genWork').value.trim();
-    if (!work) {
-      var bodyEl = $('genBody');
-      var body = bodyEl ? bodyEl.value.trim() : '';
-      if (body && HF.analyzeBody) {
-        var info = HF.analyzeBody(body);
-        work = info.keywords[0] || '';
-      }
-    }
-    if (!work) {
-      toast('작품명이나 핵심 키워드를 적어주세요');
-      $('genWork').focus();
-      return;
-    }
-    state.work = work;
-    $('genWork').value = work;
-    state.keyword = $('genKeyword').value.trim();
-    saveState();
-
-    var catId = state.mode === 'hide' ? 'ended' : 'airing';
-    var rot = Math.floor(Math.random() * 3);
-    var angles = HF.buildAngles(catId, work, primaryKeyword(state.keyword), rot, state.mode);
-    renderAngles(angles);
-    toast('각도 ' + angles.length + '개를 준비했어요');
-  }
-
-  function renderAngles(angles) {
-    var out = $('angleOut');
-    out.innerHTML = '';
-    var head = el('div', 'block-title');
-    head.appendChild(el('h3', null, '글 각도 · 구성 가이드'));
-    head.appendChild(el('span', null, state.mode === 'hide' ? '과거작용' : '방영중용'));
-    out.appendChild(head);
-
-    angles.forEach(function (a, i) {
-      var d = el('details', 'angle-card');
-      if (i === 0) d.open = true;
-
-      var s = el('summary');
-      s.appendChild(el('span', 'a-icon', a.icon || '·'));
-      s.appendChild(el('span', 'a-name', a.name));
-      s.appendChild(el('span', 'a-tag', a.tagline));
-      d.appendChild(s);
-
-      var body = el('div', 'a-body');
-      body.appendChild(el('p', 'a-why', a.why));
-
-      if (a.guide && a.guide.length) {
-        var ol = el('ol', 'a-guide');
-        a.guide.forEach(function (g) { ol.appendChild(el('li', null, g)); });
-        body.appendChild(ol);
-      }
-
-      if (a.samples && a.samples.length) {
-        var sb = el('div', 'a-samples');
-        a.samples.forEach(function (txt) {
-          var row = el('div', 'a-sample');
-          row.appendChild(el('span', null, txt));
-          var b = el('button', 'copy-btn', '복사');
-          b.addEventListener('click', function () { copyText(txt, b); });
-          row.appendChild(b);
-          sb.appendChild(row);
-        });
-        body.appendChild(sb);
-      }
-
-      if (a.keywords && a.keywords.length) {
-        var kw = el('div', 'a-kw');
-        a.keywords.forEach(function (k) { kw.appendChild(el('i', null, '#' + k)); });
-        body.appendChild(kw);
-      }
-
-      d.appendChild(body);
-      out.appendChild(d);
-    });
-  }
 
   /* ---------------- images ---------------- */
   function currentImgQuery() {
@@ -1276,7 +1135,6 @@
     $('refreshTopics').addEventListener('click', function () { loadTopics(true); });
     loadTopics(false);
 
-    renderFormulaCard();
     syncGenInputs();
     var bodyIn = $('genBody');
     if (bodyIn) {
@@ -1284,25 +1142,13 @@
         state.body = this.value;
         saveState();
       });
+      /* PC에서 Ctrl(⌘)+Enter로도 바로 뽑기 */
+      bodyIn.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && (e.ctrlKey || e.metaKey)) { e.preventDefault(); runTitles(); }
+      });
     }
-    $('genWork').addEventListener('input', function () { state.work = this.value; saveState(); });
-    $('genKeyword').addEventListener('input', function () { state.keyword = this.value; saveState(); });
-    ['genHook', 'genOutcome', 'genChannel', 'genActor'].forEach(function (id) {
-      var n = $(id);
-      if (!n) return;
-      n.addEventListener('input', function () {
-        state[id.replace('gen', '').toLowerCase()] = this.value;
-        saveState();
-      });
-      n.addEventListener('keydown', function (e) {
-        if (e.key === 'Enter') { e.preventDefault(); runTitles(); }
-      });
-    });
-    $('genKeyword').addEventListener('keydown', function (e) {
-      if (e.key === 'Enter') { e.preventDefault(); runTitles(); }
-    });
-    $('runTitles').addEventListener('click', function () { runTitles(); });
-    $('runAngles').addEventListener('click', function () { runAngles(); });
+    var runBtn = $('runTitles');
+    if (runBtn) runBtn.addEventListener('click', function () { runTitles(); });
 
     if (state.imgQuery) $('imgQuery').value = state.imgQuery;
     $('imgQuery').addEventListener('input', updateImgLinks);
@@ -1325,13 +1171,6 @@
     });
 
     var h = (window.location.hash || '').replace('#', '');    setTab(TABS.indexOf(h) >= 0 ? h : 'topics');
-  }
-
-  function runAnglesSilent() {
-    var work = $('genWork').value.trim();
-    if (!work) return;
-    var catId = state.mode === 'hide' ? 'ended' : 'airing';
-    renderAngles(HF.buildAngles(catId, work, primaryKeyword(state.keyword), Math.floor(Math.random() * 3), state.mode));
   }
 
   if (document.readyState === 'loading') {
