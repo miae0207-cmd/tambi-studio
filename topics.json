@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T07:00:00+09:00",
+ "updated": "2026-12-02T07:29:08+09:00",
  "label": "2026년 12월 첫째 주",
- "version": 41,
+ "version": 42,
  "blogs": [
   {
    "id": "drama",
@@ -10657,40 +10657,40 @@
    ],
    "images": [
     {
-     "src": "assets/money/medins-thumb.jpg?v=40",
+     "src": "assets/money/medins-thumb.jpg?v=42",
      "role": "thumb",
      "label": "대표 썸네일 1:1 · 실손보험금 뺐더니 0원",
      "alt": "의료비 세액공제 — 실손보험금을 빼면 0원이 되는 계산"
     },
     {
-     "src": "assets/money/medins-body1.jpg?v=40",
+     "src": "assets/money/medins-body1.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 1 · 3% 문턱",
      "alt": "총급여 3%를 넘겨야 공제가 시작된다"
     },
     {
-     "src": "assets/money/medins-body2.jpg?v=40",
+     "src": "assets/money/medins-body2.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 2 · 실손보험금",
      "alt": "받은 해가 아니라 병원비를 낸 해에서 뺀다"
     },
     {
-     "src": "assets/money/medins-body3.jpg?v=40",
+     "src": "assets/money/medins-body3.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 3 · 한도",
      "alt": "본인·노인·아동은 한도 없음, 그 외 700만원"
     },
     {
-     "src": "assets/money/medins-body4.jpg?v=40",
+     "src": "assets/money/medins-body4.jpg?v=42",
      "role": "body",
-     "label": "본문 이미지 4 · 제외",
-     "alt": "미용·성형·보약·간병인은 빠진다"
+     "label": "본문 이미지 4 · 12월에 할 일",
+     "alt": "홈택스 미리보기 12월 18일까지, 3% 넘겼으면 12월 결제"
     },
     {
-     "src": "assets/money/medins-body5.jpg?v=40",
+     "src": "assets/money/medins-body5.jpg?v=42",
      "role": "body",
-     "label": "본문 이미지 5 · 12월",
-     "alt": "3% 넘겼으면 12월에 쓰는 게 낫다"
+     "label": "본문 이미지 5 · 미리보기와 간소화 시차",
+     "alt": "미리보기엔 의료비·실손 자료가 아직 없다"
     }
    ],
    "isNew": true
@@ -10863,37 +10863,37 @@
    ],
    "images": [
     {
-     "src": "assets/money/jongbuse-thumb.jpg?v=40",
+     "src": "assets/money/jongbuse-thumb.jpg?v=42",
      "role": "thumb",
      "label": "대표 썸네일 1:1 · 종부세 400만원, 300만원만",
      "alt": "종부세 분납 — 300만원 초과면 6개월"
     },
     {
-     "src": "assets/money/jongbuse-body1.jpg?v=40",
+     "src": "assets/money/jongbuse-body1.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 1 · 82만 명 6조",
      "alt": "주택 73만 명, 토지 11만 명에게 고지"
     },
     {
-     "src": "assets/money/jongbuse-body2.jpg?v=40",
+     "src": "assets/money/jongbuse-body2.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 2 · 분납",
      "alt": "300만원 넘으면 6개월 미룰 수 있다"
     },
     {
-     "src": "assets/money/jongbuse-body3.jpg?v=40",
+     "src": "assets/money/jongbuse-body3.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 3 · 카드",
      "alt": "1,000만원까지, 신용 0.7% 체크 0.4%"
     },
     {
-     "src": "assets/money/jongbuse-body4.jpg?v=40",
+     "src": "assets/money/jongbuse-body4.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 4 · 납부유예",
      "alt": "납부유예는 12월 12일이 먼저 끝난다"
     },
     {
-     "src": "assets/money/jongbuse-body5.jpg?v=40",
+     "src": "assets/money/jongbuse-body5.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 5 · 대상",
      "alt": "6월 1일 보유한 공시가격이 기준"
@@ -11065,37 +11065,37 @@
    ],
    "images": [
     {
-     "src": "assets/money/mnuricard-thumb.jpg?v=40",
+     "src": "assets/money/mnuricard-thumb.jpg?v=42",
      "role": "thumb",
      "label": "대표 썸네일 1:1 · 12월 31일에 사라진다",
      "alt": "문화누리카드 — 안 쓴 잔액은 국고로"
     },
     {
-     "src": "assets/money/mnuricard-body1.jpg?v=40",
+     "src": "assets/money/mnuricard-body1.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 1 · 기한",
      "alt": "12월 31일 23시 59분이 마지막"
     },
     {
-     "src": "assets/money/mnuricard-body2.jpg?v=40",
+     "src": "assets/money/mnuricard-body2.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 2 · 금액",
      "alt": "15만원에 생애주기 1만원이 더 붙는다"
     },
     {
-     "src": "assets/money/mnuricard-body3.jpg?v=40",
+     "src": "assets/money/mnuricard-body3.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 3 · 사용처",
      "alt": "도서·영화·KTX는 되고 식료품·의류는 안 된다"
     },
     {
-     "src": "assets/money/mnuricard-body4.jpg?v=40",
+     "src": "assets/money/mnuricard-body4.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 4 · 취소",
      "alt": "12월 20일 이후 결제 취소는 손해"
     },
     {
-     "src": "assets/money/mnuricard-body5.jpg?v=40",
+     "src": "assets/money/mnuricard-body5.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 5 · 확인",
      "alt": "잔액부터 확인하고 오늘 쓴다"
@@ -11270,37 +11270,37 @@
    ],
    "images": [
     {
-     "src": "assets/money/jaripsu-thumb.jpg?v=40",
+     "src": "assets/money/jaripsu-thumb.jpg?v=42",
      "role": "thumb",
      "label": "대표 썸네일 1:1 · 보호종료 5년, 지나면 0원",
      "alt": "자립수당 — 월 50만원, 최대 60회차"
     },
     {
-     "src": "assets/money/jaripsu-body1.jpg?v=40",
+     "src": "assets/money/jaripsu-body1.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 1 · 기한",
      "alt": "보호종료 5년이 지나면 신청할 수 없다"
     },
     {
-     "src": "assets/money/jaripsu-body2.jpg?v=40",
+     "src": "assets/money/jaripsu-body2.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 2 · 회차",
      "alt": "늦게 신청하면 남은 회차만 받는다"
     },
     {
-     "src": "assets/money/jaripsu-body3.jpg?v=40",
+     "src": "assets/money/jaripsu-body3.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 3 · 조건",
      "alt": "과거 2년 이상 연속 보호 이력이 필요하다"
     },
     {
-     "src": "assets/money/jaripsu-body4.jpg?v=40",
+     "src": "assets/money/jaripsu-body4.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 4 · 신청",
      "alt": "복지로와 주민센터, 보호종료 전 30일 사전 신청"
     },
     {
-     "src": "assets/money/jaripsu-body5.jpg?v=40",
+     "src": "assets/money/jaripsu-body5.jpg?v=42",
      "role": "body",
      "label": "본문 이미지 5 · 추가",
      "alt": "지자체가 더 주는 곳도 있다"
