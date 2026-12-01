@@ -1355,6 +1355,18 @@
     var point = tidy(o.keyword || '');
     var core = key || analysis.core || analysis.keywords[0] || '';
     if (!core) core = tidy(String(o.body || '').slice(0, 12));
+    /* 자동차는 '차종 + 검색 키워드'가 기본이라, 본문에서 뽑은 앞말이 짧으면(그랜저·K3) 둘째 키워드를 붙입니다 */
+    if (!key && !point && genre === 'car' && core && core.length <= 6 && analysis.keywords.length) {
+      for (var kk = 0; kk < analysis.keywords.length && kk < 4; kk++) {
+        var extra = analysis.keywords[kk];
+        if (!extra || extra === core) continue;
+        if (/\d/.test(extra) || extra.length > 8) continue;
+        if (extra.indexOf(core) !== -1 || core.indexOf(extra) !== -1) continue;
+        if ((core + ' ' + extra).length > 14) continue;
+        core = core + ' ' + extra;
+        break;
+      }
+    }
     var coreFull = tidy(core + (point ? ' ' + point : ''));
 
     var combo = [], home = [], seen = {};
