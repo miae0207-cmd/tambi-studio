@@ -1481,6 +1481,11 @@
       }
       /* 훅 목록 */
       var hookList = shuffleIn(pack.hooks.slice(0), rand);
+      /* 앞말이 짧으면(한 줄 키워드) 긴 훅부터 써서 24자 이상이 되게 합니다 */
+      if (keywordMode) {
+        hookList = hookList.filter(function (h) { return h.length >= 11; })
+          .concat(hookList.filter(function (h) { return h.length < 11; }));
+      }
       for (var h = 0; h < hookList.length && combo.length < 8; h++) {
         if (repeatsCore(hookList[h])) continue;
         add(combo, coreFull + ', ' + hookList[h], 38);
