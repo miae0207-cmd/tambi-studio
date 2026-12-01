@@ -1353,6 +1353,11 @@
 
     var key = tidy(o.work || '');
     var point = tidy(o.keyword || '');
+    /* 작품명과 키워드가 겹치면(수리남·수리남) 앞말이 두 번 붙지 않게 하나만 */
+    if (key && point) {
+      if (point === key || key.indexOf(point) !== -1) point = '';
+      else if (point.indexOf(key) !== -1) key = '';
+    }
     var core = key || analysis.core || analysis.keywords[0] || '';
     if (!core) core = tidy(String(o.body || '').slice(0, 12));
     /* 자동차는 '차종 + 검색 키워드'가 기본이라, 본문에서 뽑은 앞말이 짧으면(그랜저·K3) 둘째 키워드를 붙입니다 */
