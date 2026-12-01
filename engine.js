@@ -1566,7 +1566,10 @@
         var pay = payoffs[(payoffIdx + pi) % payoffs.length];
         if (usedPay[pay]) continue;
         if (repeatsCore(pay)) continue;
-        if (add(home, "'" + hookEnd(q) + "' " + pay, 38)) {
+        var homeText = "'" + hookEnd(q) + "' " + pay;
+        /* 24자 아래로 짧아지면 더 긴 마무리로 (짧은 제목 줄이기) */
+        if (homeText.length < 24 && payoffs.length > 1) continue;
+        if (add(home, homeText, 38)) {
           usedPay[pay] = true;
           payoffIdx = (payoffIdx + pi + 1) % payoffs.length;
           break;
