@@ -911,7 +911,7 @@
     var fromTopic = !body && fromTopicOnce && !!state.work;
     fromTopicOnce = false;
     if (!body && !fromTopic) {
-      toast('본문을 붙여넣어 주세요');
+      toast('본문이나 한 줄 키워드를 적어 주세요');
       if (bodyEl) bodyEl.focus();
       return;
     }
@@ -945,7 +945,7 @@
     out.innerHTML = '';
     var list = (res && res.items) || [];
     if (!list.length) {
-      out.appendChild(el('div', 'empty', '제목을 못 만들었어요. 본문을 조금 더 넣고 다시 눌러 주세요.'));
+      out.appendChild(el('div', 'empty', '제목을 못 만들었어요. 본문이나 한 줄 키워드를 넣고 다시 눌러 주세요.'));
       return;
     }
 
@@ -954,7 +954,7 @@
     if ((a.keywords && a.keywords.length) || (a.numbers && a.numbers.length)) {
       var scan = el('div', 'card title-scan');
       var top = el('div', 'ts-top');
-      top.appendChild(el('b', null, '📌 본문에서 잡은 재료'));
+      top.appendChild(el('b', null, '📌 잡은 재료'));
       if (res.genre) top.appendChild(el('span', 'kind-tag', GENRE_LABEL[res.genre] || GENRE_LABEL.generic));
       scan.appendChild(top);
       if (a.keywords && a.keywords.length) scan.appendChild(el('p', 'ts-line', '키워드 · ' + a.keywords.slice(0, 4).join(', ')));

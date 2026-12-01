@@ -1083,6 +1083,41 @@
       '장학금', '학자금', '수당', '보조금', '급식', '전기요금', '세금', '연말정산', 'IRP', '퇴직연금', '국민연금', '건보료']
   };
 
+  /* ── 본문 없이 제목부터 정할 때: 한 줄 키워드 메모인지 ──
+     · 줄바꿈 없이 35자 이하 한 줄
+     · 문장으로 끝나지 않아야 함(다./요./?/!) — 그러면 본문으로 봅니다 */
+  function shortKeywordLine(body) {
+    var t = String(body == null ? '' : body).replace(/\r/g, '\n').trim();
+    if (!t || t.indexOf('\n') !== -1) return '';
+    if (t.length > 35) return '';
+    if (/(?:[.!?。！？]|다\.|요\.|죠\.|네요\.)\s*$/.test(t)) return '';
+    if (/(?:다|요|죠|네|네요)$/.test(t)) return '';
+    if (!/[0-9가-힣A-Za-z]/.test(t)) return '';
+    return tidy(t).replace(/^[,·:;\-\s]+|[,·:;\-\s]+$/g, '');
+  }
+
+  /* 한 줄 키워드가 22자를 넘으면 낱말 경계에서 자릅니다 */
+  function kwShort(line) {
+    var t = tidy(line);
+    if (t.length <= 22) return t;
+    var cut = t.slice(0, 22).replace(/\s+\S*$/, '');
+    return cut.length >= 8 ? cut : t.slice(0, 22);
+  }
+
+  /* 한 줄만 적었을 때 주제 짐작 — 년식·시세는 자동차, 연말정산·공제는 지원금, N회·결말은 드라마 */
+  var KW_GENRE = {
+    drama: /(\d+\s*(?:회|화|회차)|결말|최종회|엔딩|몰아보기|정주행|드라마|출연|주연|배우|시청률|넷플릭스|티빙|웨이브|디즈니|OST|본방|막방|예고편)/,
+    car: /(년식|중고차|신차|시세|차종|자동차|SUV|세단|경차|하이브리드|전기차|주행|출고|견적|연비|자동차세|유류세|취등록|감가|K5|K3|K7|K8|그랜저|쏘나타|아반떼|셀토스|코나|트랙스|투싼|싼타페|카니발|스포티지|모닝|레이|아이오닉|볼트|스타리아|제네시스)/,
+    money: /(지원금|장려금|수당|바우처|공제|감면|환급|신청|마감|연말정산|연금|보험료|세액|학자금|장학금|월세|전세|급여|소득|복지|보조금|건보료|IRP)/
+  };
+  function kwGenre(line) {
+    var t = String(line || '');
+    if (KW_GENRE.drama.test(t)) return 'drama';
+    if (KW_GENRE.car.test(t)) return 'car';
+    if (KW_GENRE.money.test(t)) return 'money';
+    return 'generic';
+  }
+
   function analyzeBody(text) {
     var out = { keywords: [], numbers: [], quotes: [], genre: 'generic', hits: { drama: 0, car: 0, money: 0 }, core: '' };
     var src = String(text || '').replace(/\r/g, '\n').replace(/[ \t]+/g, ' ').trim();
@@ -1341,7 +1376,14 @@
     o = o || {};
     var rand = typeof o.rand === 'function' ? o.rand : function () { return Math.random(); };
     var analysis = analyzeBody(o.body || '');
+    /* 본문 없이 한 줄 키워드만 적었을 때 (제목부터 정하는 경우) */
+    var kwLine = (!o.work && !o.keyword) ? shortKeywordLine(o.body) : '';
+    var keywordMode = !!kwLine;
     var genre = (o.topic && o.topic !== 'auto') ? o.topic : analysis.genre;
+    if (keywordMode && genre === 'generic') {
+      var kwg = kwGenre(kwLine);
+      if (kwg !== 'generic') genre = kwg;
+    }
     if (genre === 'generic' && (o.work || o.keyword)) {
       /* 본문이 짧아도 키워드에 '지원금·차·드라마'가 있으면 그 말투로 */
       var guess = analyzeBody(tidy((o.work || '') + ' ' + (o.keyword || '')));
@@ -1358,7 +1400,7 @@
       if (point === key || key.indexOf(point) !== -1) point = '';
       else if (point.indexOf(key) !== -1) key = '';
     }
-    var core = key || analysis.core || analysis.keywords[0] || '';
+    var core = key || (keywordMode ? kwShort(kwLine) : (analysis.core || analysis.keywords[0] || ''));
     if (!core) core = tidy(String(o.body || '').slice(0, 12));
     /* 자동차는 '차종 + 검색 키워드'가 기본이라, 본문에서 뽑은 앞말이 짧으면(그랜저·K3) 둘째 키워드를 붙입니다 */
     if (!key && !point && genre === 'car' && core && core.length <= 6 && analysis.keywords.length) {
@@ -1389,11 +1431,29 @@
       if (findAggro(text).length) return false;
       if (text.length < 14) return false;
       if (text.length > (limitMax || 44)) return false;
-      if (list === home && genre === 'drama' && core.length >= 2 && text.indexOf(core) !== -1) return false;
+      if (list === home && genre === 'drama' && !keywordMode && core.length >= 2 && text.indexOf(core) !== -1) return false;
       seen[text] = true;
       var len = charLen(text);
       list.push({ text: text, len: len, fit: fitOf(len), group: list === home ? 'home' : 'combo' });
       return true;
+    }
+
+    /* 앞말과 같은 낱말로 시작하는 훅은 두 번 쓰지 않습니다 (결말 결말 / 시세 시세가) */
+    var kwTokens = [];
+    if (keywordMode) {
+      kwTokens = String(coreFull).split(/\s+/).filter(function (t) { return t.replace(/[^0-9가-힣A-Za-z]/g, '').length >= 2; });
+    }
+    function repeatsCore(s) {
+      if (!kwTokens.length) return false;
+      var lead = String(s).split(/[\s,]/)[0]
+        .replace(/(으로|에서|에게|부터|까지|은|는|이|가|을|를|의|에|도|만|로|과|와)$/, '');
+      if (lead.length < 2) return false;
+      for (var i = 0; i < kwTokens.length; i++) {
+        var tk = kwTokens[i];
+        if (tk.length < 2) continue;
+        if (lead.indexOf(tk) !== -1 || tk.indexOf(lead) !== -1) return true;
+      }
+      return false;
     }
 
     /* ── ① 홈판+검색형: 키워드 맨 앞 + 쉼표 뒤 훅 ── */
@@ -1408,6 +1468,8 @@
           if (x.kind !== nums[n].kind) return false;
           /* 날짜(12월·31일)는 금액·기간 훅에 어색해서 뺍니다 */
           if (x.kind === 'time' && /^(월|일)$/.test(x.unit)) return false;
+          /* 이미 앞말에 들어간 숫자는 두 번 쓰지 않습니다 (성균관 스캔들 8회 8회) */
+          if (coreFull.indexOf(x.raw) !== -1) return false;
           return true;
         });
         if (!cands.length) continue;
@@ -1420,10 +1482,12 @@
       /* 훅 목록 */
       var hookList = shuffleIn(pack.hooks.slice(0), rand);
       for (var h = 0; h < hookList.length && combo.length < 8; h++) {
+        if (repeatsCore(hookList[h])) continue;
         add(combo, coreFull + ', ' + hookList[h], 38);
       }
       if (combo.length < 8) {
         for (var h2 = 0; h2 < hookList.length && combo.length < 8; h2++) {
+          if (repeatsCore(hookList[h2])) continue;
           add(combo, coreFull + ', ' + hookList[h2], 44);
         }
       }
@@ -1431,6 +1495,7 @@
       if (combo.length < 8) {
         var shortCore = coreFull.length > 18 ? coreFull.slice(0, 18).replace(/\s+\S*$/, '') : coreFull;
         for (var h3 = 0; h3 < hookList.length && combo.length < 8; h3++) {
+          if (repeatsCore(hookList[h3])) continue;
           add(combo, shortCore + ', ' + hookList[h3], 44);
         }
       }
@@ -1448,6 +1513,16 @@
       (o.hooks && o.hooks.making), (o.hooks && o.hooks.rewatch)].filter(Boolean).map(tidy);
     /* 본문을 붙여넣었으면 본문의 문장이 먼저, 예전에 적어둔 훅은 뒤로 */
     var bodyQuotes = analysis.quotes || [];
+    /* 한 줄 키워드만 적었으면 그 한 줄과 숫자를 홈판 훅 재료로 먼저 씁니다 */
+    if (keywordMode) {
+      var kwQuotes = [kwLine];
+      (analysis.numbers || []).forEach(function (nm) {
+        if (nm.kind === 'ep') kwQuotes.push(nm.raw + '에서 판이 뒤집혔다');
+      });
+      bodyQuotes = kwQuotes.concat(bodyQuotes.filter(function (bq) {
+        return kwLine.indexOf(bq) === -1 && bq.indexOf(kwLine) === -1;
+      }));
+    }
     var quoteSrc = bodyQuotes.length
       ? bodyQuotes.concat(shuffleIn(pack.quotes.slice(0), rand))
       : typedHooks.concat(shuffleIn(pack.quotes.slice(0), rand));
@@ -1462,6 +1537,7 @@
       for (var pi = 0; pi < payoffs.length * 2 && home.length < 7; pi++) {
         var pay = payoffs[(payoffIdx + pi) % payoffs.length];
         if (usedPay[pay]) continue;
+        if (repeatsCore(pay)) continue;
         if (add(home, "'" + hookEnd(q) + "' " + pay, 38)) {
           usedPay[pay] = true;
           payoffIdx = (payoffIdx + pi + 1) % payoffs.length;
