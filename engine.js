@@ -1209,6 +1209,8 @@
     }
     var coreGuess = leading.length ? leading.join(' ') : (out.keywords[0] || '');
     var coreScore = -1;
+    /* 첫 문장에 나온 말을 우선 — 뒤 문장에서 붙은 조각('이하 대학생이면')이 앞머리를 차지하지 않게 */
+    var firstSentForCore = (src.split(/[.!?。\n]/)[0] || '');
     if (!leading.length) {
       for (i = 0; i < scored.length && i < 18; i++) {
         var cw = scored[i].w;
@@ -1216,6 +1218,8 @@
         /* '대학생이면 신청할'처럼 서술형으로 끝나는 말은 제목 앞머리에서 뺍니다 */
         if (/(할|하는|하면|하고|하며|이며|이고|해서|라는|라고|되는|될)$/.test(cw)) continue;
         var cv = scored[i].s + Math.min(cw.replace(/\s/g, '').length, 9) * 0.9;
+        var cwLast = cw.split(' ').pop();
+        if (cwLast.length >= 2 && firstSentForCore.indexOf(cwLast) !== -1) cv += 6;
         if (cv > coreScore) { coreScore = cv; coreGuess = cw; }
       }
     }
