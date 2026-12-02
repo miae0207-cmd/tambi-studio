@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-02T11:45:00+09:00",
+ "updated": "2026-12-02T17:45:00+09:00",
  "label": "2026년 12월 첫째 주",
- "version": 45,
+ "version": 46,
  "blogs": [
   {
    "id": "drama",
@@ -10309,28 +10309,28 @@
      "alt": "카드가 사라져도 내 카드는 계속 쓸 수 있는 이유"
     },
     {
-     "src": "assets/money/cardcut-body1.jpg?v=44",
-     "role": "body",
-     "label": "본문 이미지 1 · 단종 3단계",
-     "alt": "신규 중단과 갱신 중단 사이에 내 카드의 수명이 갈린다"
-    },
-    {
-     "src": "assets/money/cardcut-body2.jpg?v=44",
-     "role": "body",
-     "label": "본문 이미지 2 · 이용 가능 기간",
-     "alt": "지금 쓰는 카드와 새로 만들 카드의 차이"
-    },
-    {
      "src": "assets/money/cardcut-body3.jpg?v=44",
      "role": "body",
-     "label": "본문 이미지 3 · 카드 단종 실사",
+     "label": "본문 이미지 1 · 카드 단종 실사",
      "alt": "3년간 1,578종이 사라졌다"
+    },
+    {
+     "src": "assets/money/cardcut-body1.jpg?v=44",
+     "role": "body",
+     "label": "본문 이미지 2 · 단종 3단계",
+     "alt": "신규 중단과 갱신 중단 사이에 내 카드의 수명이 갈린다"
     },
     {
      "src": "assets/money/cardcut-body4.jpg?v=44",
      "role": "body",
-     "label": "본문 이미지 4 · 카드채 금리",
+     "label": "본문 이미지 3 · 혜택 축소 이유",
      "alt": "조달비용이 오르며 혜택이 줄어드는 구조"
+    },
+    {
+     "src": "assets/money/cardcut-body2.jpg?v=44",
+     "role": "body",
+     "label": "본문 이미지 4 · 이용 가능 기간",
+     "alt": "지금 쓰는 카드와 새로 만들 카드의 차이"
     },
     {
      "src": "assets/money/cardcut-body5.jpg?v=44",
