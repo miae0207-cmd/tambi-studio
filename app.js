@@ -672,7 +672,7 @@
       var ig = el('div', 'img-grid');
       t.images.forEach(function (im) {
         if (!im || !im.src) return;
-        var fig = el('figure', 'img-cell' + (im.role ? ' is-' + im.role : ''));
+        var fig = el('figure', 'img-cell' + (im.role ? ' is-' + im.role : '') + (im.role === 'thumb' && blog === 'car' ? ' is-wide16' : ''));
         var a = el('a', 'img-link');
         a.href = im.src;
         a.target = '_blank';

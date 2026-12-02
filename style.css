@@ -1240,6 +1240,12 @@ input[type="text"]:focus { outline: none; border-color: var(--violet); backgroun
   background: var(--lav);
 }
 .img-cell.is-thumb img { aspect-ratio: 1 / 1; object-fit: contain; }
+/* 실사 16:9 세트(자동차)는 대표 썸네일도 16:9로 꽉 채워 보여 준다 */
+.img-cell.is-thumb.is-wide16 img {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--lav);
+}
 /* 카드 폭이 좁은 UI라 화면 폭과 상관없이 본문 이미지는 한 장씩 */
 @media (min-width: 720px) {
   .img-grid { gap: 12px; }
