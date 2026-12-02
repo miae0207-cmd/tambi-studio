@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-02T19:14:49+09:00",
  "label": "2026년 12월 첫째 주",
- "version": 49,
+ "version": 50,
  "blogs": [
   {
    "id": "drama",
@@ -5574,7 +5574,7 @@
      "alt": "전자식 기어 다이얼이 보이는 실내 센터콘솔"
     },
     {
-     "src": "assets/car/useddrop-body3.jpg?v=49",
+     "src": "assets/car/useddrop-body3.jpg?v=50",
      "role": "body",
      "label": "본문 이미지 3 · 투싼 후면",
      "alt": "호숫가 빈 도로에 선 흰색 투싼 뒷모습"
