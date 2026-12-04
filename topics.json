@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T17:15:00+09:00",
+  "updated": "2026-12-04T19:50:00+09:00",
   "label": "2026년 12월 첫째 주",
-  "version": 62,
+  "version": 63,
   "blogs": [
     {
       "id": "drama",
@@ -5649,40 +5649,40 @@
       ],
       "images": [
         {
-          "src": "assets/car/seltos0-thumb.jpg?v=62",
+          "src": "assets/car/seltos0-thumb.jpg?v=63",
           "role": "thumb",
           "label": "대표 썸네일 · 셀토스 앞모습",
           "alt": "셀토스 앞모습"
         },
         {
-          "src": "assets/car/seltos0-body1.jpg?v=62",
+          "src": "assets/car/seltos0-body1.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 1 · 뒤모습",
+          "label": "본문 이미지 1 · 야외 뒤모습",
           "alt": "셀토스 뒷모습"
         },
         {
-          "src": "assets/car/seltos0-body2.jpg?v=62",
+          "src": "assets/car/seltos0-body2.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 2 · 측면",
-          "alt": "셀토스 측면"
+          "label": "본문 이미지 2 · 테일램프 디테일",
+          "alt": "셀토스 테일램프"
         },
         {
-          "src": "assets/car/seltos0-body3.jpg?v=62",
+          "src": "assets/car/seltos0-body3.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 3 · 실내",
+          "label": "본문 이미지 3 · 쇼룸 앞모습",
+          "alt": "셀토스 앞모습"
+        },
+        {
+          "src": "assets/car/seltos0-body4.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 4 · 야외 뒤모습",
+          "alt": "셀토스 뒷모습"
+        },
+        {
+          "src": "assets/car/seltos0-body5.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 5 · 실내",
           "alt": "셀토스 실내"
-        },
-        {
-          "src": "assets/car/seltos0-body4.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 4 · 1열",
-          "alt": "셀토스 1열"
-        },
-        {
-          "src": "assets/car/seltos0-body5.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 5 · 2열 시트",
-          "alt": "셀토스 2열"
         }
       ],
       "isNew": true
@@ -5848,40 +5848,40 @@
       ],
       "images": [
         {
-          "src": "assets/car/k5rent-thumb.jpg?v=62",
+          "src": "assets/car/k5rent-thumb.jpg?v=63",
           "role": "thumb",
           "label": "대표 썸네일 · K5 앞모습",
           "alt": "K5 앞모습"
         },
         {
-          "src": "assets/car/k5rent-body1.jpg?v=62",
+          "src": "assets/car/k5rent-body1.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 1 · 앞 로우앵글",
-          "alt": "K5 앞모습"
-        },
-        {
-          "src": "assets/car/k5rent-body2.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 2 · 뒤모습",
+          "label": "본문 이미지 1 · 야외 뒤모습",
           "alt": "K5 뒷모습"
         },
         {
-          "src": "assets/car/k5rent-body3.jpg?v=62",
+          "src": "assets/car/k5rent-body2.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 3 · 실내",
+          "label": "본문 이미지 2 · 화이트 쇼룸 앞모습",
+          "alt": "K5 앞모습"
+        },
+        {
+          "src": "assets/car/k5rent-body3.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 3 · 해안 노을 앞모습",
+          "alt": "K5 앞모습"
+        },
+        {
+          "src": "assets/car/k5rent-body4.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 4 · 주행 뒷모습",
+          "alt": "K5 주행"
+        },
+        {
+          "src": "assets/car/k5rent-body5.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 5 · 실내",
           "alt": "K5 실내"
-        },
-        {
-          "src": "assets/car/k5rent-body4.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 4 · 1열",
-          "alt": "K5 1열"
-        },
-        {
-          "src": "assets/car/k5rent-body5.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 5 · 시트",
-          "alt": "K5 시트"
         }
       ],
       "isNew": true
@@ -6047,40 +6047,40 @@
       ],
       "images": [
         {
-          "src": "assets/car/sportage6m-thumb.jpg?v=62",
+          "src": "assets/car/sportage6m-thumb.jpg?v=63",
           "role": "thumb",
           "label": "대표 썸네일 · 스포티지 앞모습",
           "alt": "스포티지 앞모습"
         },
         {
-          "src": "assets/car/sportage6m-body1.jpg?v=62",
+          "src": "assets/car/sportage6m-body1.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 1 · 주행",
+          "label": "본문 이미지 1 · 해안도로 주행",
           "alt": "스포티지 주행"
         },
         {
-          "src": "assets/car/sportage6m-body2.jpg?v=62",
+          "src": "assets/car/sportage6m-body2.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 2 · 헤드램프",
-          "alt": "스포티지 헤드램프"
+          "label": "본문 이미지 2 · 쇼룸 앞모습",
+          "alt": "스포티지 앞모습"
         },
         {
-          "src": "assets/car/sportage6m-body3.jpg?v=62",
+          "src": "assets/car/sportage6m-body3.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 3 · 실내",
+          "label": "본문 이미지 3 · 오피스 앞모습",
+          "alt": "스포티지 앞모습"
+        },
+        {
+          "src": "assets/car/sportage6m-body4.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 4 · 다크 쇼룸 뒷모습",
+          "alt": "스포티지 뒷모습"
+        },
+        {
+          "src": "assets/car/sportage6m-body5.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 5 · 실내",
           "alt": "스포티지 실내"
-        },
-        {
-          "src": "assets/car/sportage6m-body4.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 4 · 시트",
-          "alt": "스포티지 시트"
-        },
-        {
-          "src": "assets/car/sportage6m-body5.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 5 · 트렁크",
-          "alt": "스포티지 트렁크"
         }
       ],
       "isNew": true
@@ -6241,40 +6241,40 @@
       ],
       "images": [
         {
-          "src": "assets/car/ev3tax-thumb.jpg?v=62",
+          "src": "assets/car/ev3tax-thumb.jpg?v=63",
           "role": "thumb",
-          "label": "대표 썸네일 · EV3 측면",
-          "alt": "EV3 측면"
-        },
-        {
-          "src": "assets/car/ev3tax-body1.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 1 · 앞모습",
+          "label": "대표 썸네일 · EV3 앞모습",
           "alt": "EV3 앞모습"
         },
         {
-          "src": "assets/car/ev3tax-body2.jpg?v=62",
+          "src": "assets/car/ev3tax-body1.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 2 · 뒤모습",
+          "label": "본문 이미지 1 · 우드 쇼룸 뒷모습",
           "alt": "EV3 뒷모습"
         },
         {
-          "src": "assets/car/ev3tax-body3.jpg?v=62",
+          "src": "assets/car/ev3tax-body2.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 3 · 실내",
-          "alt": "EV3 실내"
+          "label": "본문 이미지 2 · 야외 측면",
+          "alt": "EV3 측면"
         },
         {
-          "src": "assets/car/ev3tax-body4.jpg?v=62",
+          "src": "assets/car/ev3tax-body3.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 4 · 실내 사이드",
-          "alt": "EV3 실내"
-        },
-        {
-          "src": "assets/car/ev3tax-body5.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 5 · 헤드램프",
+          "label": "본문 이미지 3 · 헤드램프 디테일",
           "alt": "EV3 헤드램프"
+        },
+        {
+          "src": "assets/car/ev3tax-body4.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 4 · 해안 앞모습",
+          "alt": "EV3 앞모습"
+        },
+        {
+          "src": "assets/car/ev3tax-body5.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 5 · 실내",
+          "alt": "EV3 실내"
         }
       ],
       "isNew": true
@@ -6423,40 +6423,40 @@
       ],
       "images": [
         {
-          "src": "assets/car/rayev9-thumb.jpg?v=62",
+          "src": "assets/car/rayev9-thumb.jpg?v=63",
           "role": "thumb",
           "label": "대표 썸네일 · 레이 EV 앞모습",
           "alt": "레이 EV 앞모습"
         },
         {
-          "src": "assets/car/rayev9-body1.jpg?v=62",
+          "src": "assets/car/rayev9-body1.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 1 · 실내",
-          "alt": "레이 EV 실내"
+          "label": "본문 이미지 1 · 야외 앞모습",
+          "alt": "레이 EV 앞모습"
         },
         {
-          "src": "assets/car/rayev9-body2.jpg?v=62",
+          "src": "assets/car/rayev9-body2.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 2 · 계기판",
-          "alt": "레이 EV 계기판"
+          "label": "본문 이미지 2 · 쇼룸 뒷모습",
+          "alt": "레이 EV 뒷모습"
         },
         {
-          "src": "assets/car/rayev9-body3.jpg?v=62",
+          "src": "assets/car/rayev9-body3.jpg?v=63",
           "role": "body",
-          "label": "본문 이미지 3 · 대시보드",
-          "alt": "레이 EV 대시보드"
-        },
-        {
-          "src": "assets/car/rayev9-body4.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 4 · 충전구",
-          "alt": "레이 EV 충전구"
-        },
-        {
-          "src": "assets/car/rayev9-body5.jpg?v=62",
-          "role": "body",
-          "label": "본문 이미지 5 · 휠",
+          "label": "본문 이미지 3 · 휠 디테일",
           "alt": "레이 EV 휠"
+        },
+        {
+          "src": "assets/car/rayev9-body4.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 4 · 해안 앞모습",
+          "alt": "레이 EV 앞모습"
+        },
+        {
+          "src": "assets/car/rayev9-body5.jpg?v=63",
+          "role": "body",
+          "label": "본문 이미지 5 · 실내",
+          "alt": "레이 EV 실내"
         }
       ],
       "isNew": true
