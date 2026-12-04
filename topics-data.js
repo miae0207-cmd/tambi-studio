@@ -6641,7 +6641,7 @@ window.TAMBI_TOPICS = {
         {
           "src": "assets/car/hyundai60-thumb.jpg?v=65",
           "role": "thumb",
-          "label": "대표 썸네일 · 그랜저 앞모습 · 실내",
+          "label": "대표 썸네일 · 그랜저 실사",
           "alt": "쇼룸 앞모습"
         },
         {
@@ -6835,7 +6835,7 @@ window.TAMBI_TOPICS = {
         {
           "src": "assets/car/g80grace-thumb.jpg?v=65",
           "role": "thumb",
-          "label": "대표 썸네일 · G80 앞모습 · 실내",
+          "label": "대표 썸네일 · G80 실사",
           "alt": "전시장 앞모습"
         },
         {
@@ -7029,7 +7029,7 @@ window.TAMBI_TOPICS = {
         {
           "src": "assets/car/filante12-thumb.jpg?v=65",
           "role": "thumb",
-          "label": "대표 썸네일 · 필랑트 앞모습 · 실내",
+          "label": "대표 썸네일 · 필랑트 실사",
           "alt": "전시장 앞모습"
         },
         {
@@ -7228,7 +7228,7 @@ window.TAMBI_TOPICS = {
         {
           "src": "assets/car/gv70dec-thumb.jpg?v=65",
           "role": "thumb",
-          "label": "대표 썸네일 · GV70 앞모습 · 실내",
+          "label": "대표 썸네일 · GV70 실사",
           "alt": "쇼룸 앞모습"
         },
         {
@@ -7432,7 +7432,7 @@ window.TAMBI_TOPICS = {
         {
           "src": "assets/car/ev5cut-thumb.jpg?v=65",
           "role": "thumb",
-          "label": "대표 썸네일 · EV5 앞모습 · 실내",
+          "label": "대표 썸네일 · EV5 실사",
           "alt": "전시장 앞모습"
         },
         {
