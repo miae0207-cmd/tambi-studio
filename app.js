@@ -522,6 +522,18 @@
     }
     card.appendChild(ib);
 
+    // 캡처 출처 — 방송사 공식 페이지·공식 유튜브 영상 바로가기
+    if (Array.isArray(t.captureSources) && t.captureSources.length) {
+      var cs = el('div', 'cap-src');
+      cs.appendChild(el('span', 'cap-src-label', '캡처 출처 ' + t.captureSources.length + '곳'));
+      t.captureSources.forEach(function (s) {
+        if (!s || !s.url) return;
+        cs.appendChild(outLink(s.url, (s.type === 'video' ? '▶ ' : '🖼 ') + (s.label || s.url),
+          s.url, 'cap-link'));
+      });
+      card.appendChild(cs);
+    }
+
     if (Array.isArray(t.timeline) && t.timeline.length) {
       var story = document.createElement('details');
       story.className = 'fold';
