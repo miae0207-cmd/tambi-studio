@@ -539,6 +539,18 @@
       card.appendChild(cs);
     }
 
+    // 시청률 출처 — 오늘 기사에서 확인한 숫자의 근거 링크
+    if (Array.isArray(t.ratingSources) && t.ratingSources.length) {
+      var rs = el('div', 'cap-src');
+      rs.appendChild(el('span', 'cap-src-label', '시청률 출처'));
+      t.ratingSources.forEach(function (s) {
+        if (!s || !s.url) return;
+        rs.appendChild(outLink(s.url, '📰 ' + (s.label || s.url),
+          (s.label || '') + (s.date ? ' · ' + s.date : ''), 'cap-link'));
+      });
+      card.appendChild(rs);
+    }
+
     if (Array.isArray(t.timeline) && t.timeline.length) {
       var story = document.createElement('details');
       story.className = 'fold';
