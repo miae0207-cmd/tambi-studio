@@ -476,6 +476,11 @@
     if (t.metric) card.appendChild(el('p', 'topic-metric', '📊 ' + t.metric));
     card.appendChild(el('p', 'topic-why', t.why));
 
+    // 과거작 복붙용 본문 초안 — 카드 맨 위쪽에 펼친 채로 둔다
+    if (typeof t.draft === 'string' && t.draft.length > 40) {
+      card.appendChild(draftBlock(t));
+    }
+
     if (Array.isArray(t.angles) && t.angles.length) {
       card.appendChild(el('p', 'sec-label', '이 각도로 쓰면'));
       var ul = el('ul', 'angle-list');
