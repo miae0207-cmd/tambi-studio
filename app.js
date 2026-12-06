@@ -642,8 +642,10 @@
   /* ---- 본문 초안 (접지 않고 바로 보이게) ---- */
   function bodyOnlyText(t) {
     var s = String(t.draft || '');
-    var i = s.indexOf('@함께보면 좋은글@');
-    if (i >= 0) s = s.slice(0, i);
+    ['@함께보면 좋은글@', '● 함께보면 좋은글 ●'].forEach(function (m) {
+      var i = s.indexOf(m);
+      if (i >= 0) s = s.slice(0, i);
+    });
     return s.replace(/\s+$/, '');
   }
 
@@ -658,7 +660,7 @@
         var b = bodyOnlyText(t);
         var exc = b.replace(/[ \t\n]/g, '').length.toLocaleString();
         return '자(본문 ' + b.length.toLocaleString() + ' · 공백 제외 ' + exc + ')' + (heads.length ? ' · 소제목 ' + heads.length + '개' : '');
-      })());
+      })()));
     head.appendChild(txt);
     var cpy = el('button', 'btn soft sm draft-copy', '📋 본문 전체 복사');
     cpy.type = 'button';
