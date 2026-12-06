@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T13:05:00+09:00",
+  "updated": "2026-12-06T13:10:00+09:00",
   "label": "2026년 12월 첫째 주",
-  "version": 81,
+  "version": 83,
   "blogs": [
     {
       "id": "drama",
@@ -7139,37 +7139,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/evsub0-thumb.jpg?v=80",
+          "src": "assets/car/evsub0-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/evsub0-body1.jpg?v=80",
+          "src": "assets/car/evsub0-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/evsub0-body2.jpg?v=80",
+          "src": "assets/car/evsub0-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/evsub0-body3.jpg?v=80",
+          "src": "assets/car/evsub0-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/evsub0-body4.jpg?v=80",
+          "src": "assets/car/evsub0-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외 전경",
           "alt": "야외 전경"
         },
         {
-          "src": "assets/car/evsub0-body5.jpg?v=80",
+          "src": "assets/car/evsub0-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7325,37 +7325,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/evictax-thumb.jpg?v=80",
+          "src": "assets/car/evictax-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/evictax-body1.jpg?v=80",
+          "src": "assets/car/evictax-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/evictax-body2.jpg?v=80",
+          "src": "assets/car/evictax-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/evictax-body3.jpg?v=80",
+          "src": "assets/car/evictax-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/evictax-body4.jpg?v=80",
+          "src": "assets/car/evictax-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/evictax-body5.jpg?v=80",
+          "src": "assets/car/evictax-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7501,37 +7501,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/bizdep-thumb.jpg?v=80",
+          "src": "assets/car/bizdep-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/bizdep-body1.jpg?v=80",
+          "src": "assets/car/bizdep-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/bizdep-body2.jpg?v=80",
+          "src": "assets/car/bizdep-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/bizdep-body3.jpg?v=80",
+          "src": "assets/car/bizdep-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/bizdep-body4.jpg?v=80",
+          "src": "assets/car/bizdep-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/bizdep-body5.jpg?v=80",
+          "src": "assets/car/bizdep-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7681,37 +7681,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/evtoll-thumb.jpg?v=80",
+          "src": "assets/car/evtoll-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/evtoll-body1.jpg?v=80",
+          "src": "assets/car/evtoll-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/evtoll-body2.jpg?v=80",
+          "src": "assets/car/evtoll-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/evtoll-body3.jpg?v=80",
+          "src": "assets/car/evtoll-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/evtoll-body4.jpg?v=80",
+          "src": "assets/car/evtoll-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/evtoll-body5.jpg?v=80",
+          "src": "assets/car/evtoll-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7861,37 +7861,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/santafe27-thumb.jpg?v=80",
+          "src": "assets/car/santafe27-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/santafe27-body1.jpg?v=80",
+          "src": "assets/car/santafe27-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/santafe27-body2.jpg?v=80",
+          "src": "assets/car/santafe27-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/santafe27-body3.jpg?v=80",
+          "src": "assets/car/santafe27-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/santafe27-body4.jpg?v=80",
+          "src": "assets/car/santafe27-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/santafe27-body5.jpg?v=80",
+          "src": "assets/car/santafe27-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8052,37 +8052,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/casperwait-thumb.jpg?v=80",
+          "src": "assets/car/casperwait-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/casperwait-body1.jpg?v=80",
+          "src": "assets/car/casperwait-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/casperwait-body2.jpg?v=80",
+          "src": "assets/car/casperwait-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/casperwait-body3.jpg?v=80",
+          "src": "assets/car/casperwait-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/casperwait-body4.jpg?v=80",
+          "src": "assets/car/casperwait-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/casperwait-body5.jpg?v=80",
+          "src": "assets/car/casperwait-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8233,37 +8233,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/porter23-thumb.jpg?v=80",
+          "src": "assets/car/porter23-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/porter23-body1.jpg?v=80",
+          "src": "assets/car/porter23-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/porter23-body2.jpg?v=80",
+          "src": "assets/car/porter23-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/porter23-body3.jpg?v=80",
+          "src": "assets/car/porter23-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/porter23-body4.jpg?v=80",
+          "src": "assets/car/porter23-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/porter23-body5.jpg?v=80",
+          "src": "assets/car/porter23-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8414,37 +8414,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/kgm12-thumb.jpg?v=80",
+          "src": "assets/car/kgm12-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/kgm12-body1.jpg?v=80",
+          "src": "assets/car/kgm12-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/kgm12-body2.jpg?v=80",
+          "src": "assets/car/kgm12-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/kgm12-body3.jpg?v=80",
+          "src": "assets/car/kgm12-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/kgm12-body4.jpg?v=80",
+          "src": "assets/car/kgm12-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/kgm12-body5.jpg?v=80",
+          "src": "assets/car/kgm12-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8595,37 +8595,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/k8dec-thumb.jpg?v=80",
+          "src": "assets/car/k8dec-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/k8dec-body1.jpg?v=80",
+          "src": "assets/car/k8dec-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/k8dec-body2.jpg?v=80",
+          "src": "assets/car/k8dec-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/k8dec-body3.jpg?v=80",
+          "src": "assets/car/k8dec-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/k8dec-body4.jpg?v=80",
+          "src": "assets/car/k8dec-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/k8dec-body5.jpg?v=80",
+          "src": "assets/car/k8dec-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8776,37 +8776,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/sonata3w-thumb.jpg?v=80",
+          "src": "assets/car/sonata3w-thumb.jpg?v=83",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/sonata3w-body1.jpg?v=80",
+          "src": "assets/car/sonata3w-body1.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/sonata3w-body2.jpg?v=80",
+          "src": "assets/car/sonata3w-body2.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/sonata3w-body3.jpg?v=80",
+          "src": "assets/car/sonata3w-body3.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/sonata3w-body4.jpg?v=80",
+          "src": "assets/car/sonata3w-body4.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/sonata3w-body5.jpg?v=80",
+          "src": "assets/car/sonata3w-body5.jpg?v=83",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
