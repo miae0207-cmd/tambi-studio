@@ -640,6 +640,13 @@
   }
 
   /* ---- 본문 초안 (접지 않고 바로 보이게) ---- */
+  function bodyOnlyText(t) {
+    var s = String(t.draft || '');
+    var i = s.indexOf('@함께보면 좋은글@');
+    if (i >= 0) s = s.slice(0, i);
+    return s.replace(/\s+$/, '');
+  }
+
   function draftBlock(t) {
     var heads = Array.isArray(t.draftHeads) ? t.draftHeads : [];
     var box = el('section', 'draft-open');
@@ -647,7 +654,11 @@
     var txt = el('div', 'draft-head-txt');
     txt.appendChild(el('span', 'draft-badge', '📝 복붙용 본문 초안'));
     txt.appendChild(el('span', 'draft-chars',
-      t.draft.length.toLocaleString() + '자(공백 포함)' + (heads.length ? ' · 소제목 ' + heads.length + '개' : '')));
+      (function () {
+        var b = bodyOnlyText(t);
+        var exc = b.replace(/[ \t\n]/g, '').length.toLocaleString();
+        return '자(본문 ' + b.length.toLocaleString() + ' · 공백 제외 ' + exc + ')' + (heads.length ? ' · 소제목 ' + heads.length + '개' : '');
+      })());
     head.appendChild(txt);
     var cpy = el('button', 'btn soft sm draft-copy', '📋 본문 전체 복사');
     cpy.type = 'button';
