@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-06T13:00:00+09:00",
+  "updated": "2026-12-06T13:05:00+09:00",
   "label": "2026년 12월 첫째 주",
-  "version": 79,
+  "version": 81,
   "blogs": [
     {
       "id": "drama",
@@ -7139,37 +7139,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/evsub0-thumb.jpg?v=70",
+          "src": "assets/car/evsub0-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/evsub0-body1.jpg?v=70",
+          "src": "assets/car/evsub0-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/evsub0-body2.jpg?v=70",
+          "src": "assets/car/evsub0-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/evsub0-body3.jpg?v=70",
+          "src": "assets/car/evsub0-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/evsub0-body4.jpg?v=70",
+          "src": "assets/car/evsub0-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외 전경",
           "alt": "야외 전경"
         },
         {
-          "src": "assets/car/evsub0-body5.jpg?v=70",
+          "src": "assets/car/evsub0-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7325,37 +7325,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/evictax-thumb.jpg?v=70",
+          "src": "assets/car/evictax-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/evictax-body1.jpg?v=70",
+          "src": "assets/car/evictax-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/evictax-body2.jpg?v=70",
+          "src": "assets/car/evictax-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/evictax-body3.jpg?v=70",
+          "src": "assets/car/evictax-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/evictax-body4.jpg?v=70",
+          "src": "assets/car/evictax-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/evictax-body5.jpg?v=70",
+          "src": "assets/car/evictax-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7501,37 +7501,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/bizdep-thumb.jpg?v=70",
+          "src": "assets/car/bizdep-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/bizdep-body1.jpg?v=70",
+          "src": "assets/car/bizdep-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/bizdep-body2.jpg?v=70",
+          "src": "assets/car/bizdep-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/bizdep-body3.jpg?v=70",
+          "src": "assets/car/bizdep-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/bizdep-body4.jpg?v=70",
+          "src": "assets/car/bizdep-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/bizdep-body5.jpg?v=70",
+          "src": "assets/car/bizdep-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7681,37 +7681,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/evtoll-thumb.jpg?v=70",
+          "src": "assets/car/evtoll-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/evtoll-body1.jpg?v=70",
+          "src": "assets/car/evtoll-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/evtoll-body2.jpg?v=70",
+          "src": "assets/car/evtoll-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/evtoll-body3.jpg?v=70",
+          "src": "assets/car/evtoll-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/evtoll-body4.jpg?v=70",
+          "src": "assets/car/evtoll-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/evtoll-body5.jpg?v=70",
+          "src": "assets/car/evtoll-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -7861,37 +7861,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/santafe27-thumb.jpg?v=70",
+          "src": "assets/car/santafe27-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/santafe27-body1.jpg?v=70",
+          "src": "assets/car/santafe27-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/santafe27-body2.jpg?v=70",
+          "src": "assets/car/santafe27-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/santafe27-body3.jpg?v=70",
+          "src": "assets/car/santafe27-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/santafe27-body4.jpg?v=70",
+          "src": "assets/car/santafe27-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/santafe27-body5.jpg?v=70",
+          "src": "assets/car/santafe27-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8052,37 +8052,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/casperwait-thumb.jpg?v=70",
+          "src": "assets/car/casperwait-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/casperwait-body1.jpg?v=70",
+          "src": "assets/car/casperwait-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/casperwait-body2.jpg?v=70",
+          "src": "assets/car/casperwait-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/casperwait-body3.jpg?v=70",
+          "src": "assets/car/casperwait-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/casperwait-body4.jpg?v=70",
+          "src": "assets/car/casperwait-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/casperwait-body5.jpg?v=70",
+          "src": "assets/car/casperwait-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8233,37 +8233,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/porter23-thumb.jpg?v=70",
+          "src": "assets/car/porter23-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/porter23-body1.jpg?v=70",
+          "src": "assets/car/porter23-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/porter23-body2.jpg?v=70",
+          "src": "assets/car/porter23-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/porter23-body3.jpg?v=70",
+          "src": "assets/car/porter23-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/porter23-body4.jpg?v=70",
+          "src": "assets/car/porter23-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/porter23-body5.jpg?v=70",
+          "src": "assets/car/porter23-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8414,37 +8414,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/kgm12-thumb.jpg?v=70",
+          "src": "assets/car/kgm12-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/kgm12-body1.jpg?v=70",
+          "src": "assets/car/kgm12-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/kgm12-body2.jpg?v=70",
+          "src": "assets/car/kgm12-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/kgm12-body3.jpg?v=70",
+          "src": "assets/car/kgm12-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/kgm12-body4.jpg?v=70",
+          "src": "assets/car/kgm12-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/kgm12-body5.jpg?v=70",
+          "src": "assets/car/kgm12-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8595,37 +8595,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/k8dec-thumb.jpg?v=70",
+          "src": "assets/car/k8dec-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/k8dec-body1.jpg?v=70",
+          "src": "assets/car/k8dec-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/k8dec-body2.jpg?v=70",
+          "src": "assets/car/k8dec-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/k8dec-body3.jpg?v=70",
+          "src": "assets/car/k8dec-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/k8dec-body4.jpg?v=70",
+          "src": "assets/car/k8dec-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/k8dec-body5.jpg?v=70",
+          "src": "assets/car/k8dec-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8776,37 +8776,37 @@
       "blog": "car",
       "images": [
         {
-          "src": "assets/car/sonata3w-thumb.jpg?v=70",
+          "src": "assets/car/sonata3w-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 이미지 · 앞모습",
           "alt": "앞모습"
         },
         {
-          "src": "assets/car/sonata3w-body1.jpg?v=70",
+          "src": "assets/car/sonata3w-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 측면",
           "alt": "측면"
         },
         {
-          "src": "assets/car/sonata3w-body2.jpg?v=70",
+          "src": "assets/car/sonata3w-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 뒤모습",
           "alt": "뒤모습"
         },
         {
-          "src": "assets/car/sonata3w-body3.jpg?v=70",
+          "src": "assets/car/sonata3w-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 앞 3/4",
           "alt": "앞 3/4"
         },
         {
-          "src": "assets/car/sonata3w-body4.jpg?v=70",
+          "src": "assets/car/sonata3w-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 야외",
           "alt": "야외"
         },
         {
-          "src": "assets/car/sonata3w-body5.jpg?v=70",
+          "src": "assets/car/sonata3w-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 실내",
           "alt": "실내"
@@ -8959,37 +8959,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/sg5to9-thumb.jpg?v=70",
+          "src": "assets/money/sg5to9-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 금고와 통장",
           "alt": "실사 매거진 · 금고와 통장"
         },
         {
-          "src": "assets/money/sg5to9-body1.jpg?v=70",
+          "src": "assets/money/sg5to9-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 가입 시점 비교",
           "alt": "가입 시점 비교"
         },
         {
-          "src": "assets/money/sg5to9-body2.jpg?v=70",
+          "src": "assets/money/sg5to9-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 5%와 9% 계산",
           "alt": "5%와 9% 계산"
         },
         {
-          "src": "assets/money/sg5to9-body3.jpg?v=70",
+          "src": "assets/money/sg5to9-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 3,000만원 한도",
           "alt": "3,000만원 한도"
         },
         {
-          "src": "assets/money/sg5to9-body4.jpg?v=70",
+          "src": "assets/money/sg5to9-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 비과세 대상",
           "alt": "비과세 대상"
         },
         {
-          "src": "assets/money/sg5to9-body5.jpg?v=70",
+          "src": "assets/money/sg5to9-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 가입 전 확인",
           "alt": "가입 전 확인"
@@ -9135,37 +9135,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/jeonse1h-thumb.jpg?v=70",
+          "src": "assets/money/jeonse1h-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 전세 계약서",
           "alt": "실사 매거진 · 전세 계약서"
         },
         {
-          "src": "assets/money/jeonse1h-body1.jpg?v=70",
+          "src": "assets/money/jeonse1h-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 세 조건",
           "alt": "세 조건"
         },
         {
-          "src": "assets/money/jeonse1h-body2.jpg?v=70",
+          "src": "assets/money/jeonse1h-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 12월 31일 경과조치",
           "alt": "12월 31일 경과조치"
         },
         {
-          "src": "assets/money/jeonse1h-body3.jpg?v=70",
+          "src": "assets/money/jeonse1h-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 보증비율 비교",
           "alt": "보증비율 비교"
         },
         {
-          "src": "assets/money/jeonse1h-body4.jpg?v=70",
+          "src": "assets/money/jeonse1h-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 예외 사유",
           "alt": "예외 사유"
         },
         {
-          "src": "assets/money/jeonse1h-body5.jpg?v=70",
+          "src": "assets/money/jeonse1h-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 은행 확인",
           "alt": "은행 확인"
@@ -9311,37 +9311,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/bridge3-thumb.jpg?v=70",
+          "src": "assets/money/bridge3-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 대출 서류",
           "alt": "실사 매거진 · 대출 서류"
         },
         {
-          "src": "assets/money/bridge3-body1.jpg?v=70",
+          "src": "assets/money/bridge3-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 금리 비교",
           "alt": "금리 비교"
         },
         {
-          "src": "assets/money/bridge3-body2.jpg?v=70",
+          "src": "assets/money/bridge3-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 3,000만원 한도",
           "alt": "3,000만원 한도"
         },
         {
-          "src": "assets/money/bridge3-body3.jpg?v=70",
+          "src": "assets/money/bridge3-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 대상 조건",
           "alt": "대상 조건"
         },
         {
-          "src": "assets/money/bridge3-body4.jpg?v=70",
+          "src": "assets/money/bridge3-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 1조500억원",
           "alt": "1조500억원"
         },
         {
-          "src": "assets/money/bridge3-body5.jpg?v=70",
+          "src": "assets/money/bridge3-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 신청 전 확인",
           "alt": "신청 전 확인"
@@ -9482,37 +9482,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/hatsal50-thumb.jpg?v=70",
+          "src": "assets/money/hatsal50-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 상환 영수증",
           "alt": "실사 매거진 · 상환 영수증"
         },
         {
-          "src": "assets/money/hatsal50-body1.jpg?v=70",
+          "src": "assets/money/hatsal50-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 이자 절반 환급",
           "alt": "이자 절반 환급"
         },
         {
-          "src": "assets/money/hatsal50-body2.jpg?v=70",
+          "src": "assets/money/hatsal50-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 12.5% 계산",
           "alt": "12.5% 계산"
         },
         {
-          "src": "assets/money/hatsal50-body3.jpg?v=70",
+          "src": "assets/money/hatsal50-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 1년 조건",
           "alt": "1년 조건"
         },
         {
-          "src": "assets/money/hatsal50-body4.jpg?v=70",
+          "src": "assets/money/hatsal50-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 5,636억원",
           "alt": "5,636억원"
         },
         {
-          "src": "assets/money/hatsal50-body5.jpg?v=70",
+          "src": "assets/money/hatsal50-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 신청 전 확인",
           "alt": "신청 전 확인"
@@ -9658,37 +9658,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/cardpoint-thumb.jpg?v=70",
+          "src": "assets/money/cardpoint-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 카드와 포인트",
           "alt": "실사 매거진 · 카드와 포인트"
         },
         {
-          "src": "assets/money/cardpoint-body1.jpg?v=70",
+          "src": "assets/money/cardpoint-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 5월 개통",
           "alt": "5월 개통"
         },
         {
-          "src": "assets/money/cardpoint-body2.jpg?v=70",
+          "src": "assets/money/cardpoint-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 신청 방법",
           "alt": "신청 방법"
         },
         {
-          "src": "assets/money/cardpoint-body3.jpg?v=70",
+          "src": "assets/money/cardpoint-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 다음 날 충전",
           "alt": "다음 날 충전"
         },
         {
-          "src": "assets/money/cardpoint-body4.jpg?v=70",
+          "src": "assets/money/cardpoint-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 전환 한도",
           "alt": "전환 한도"
         },
         {
-          "src": "assets/money/cardpoint-body5.jpg?v=70",
+          "src": "assets/money/cardpoint-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 포인트 소멸",
           "alt": "포인트 소멸"
@@ -9834,37 +9834,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/gift37-thumb.jpg?v=70",
+          "src": "assets/money/gift37-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 상품권",
           "alt": "실사 매거진 · 상품권"
         },
         {
-          "src": "assets/money/gift37-body1.jpg?v=70",
+          "src": "assets/money/gift37-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 32조원",
           "alt": "32조원"
         },
         {
-          "src": "assets/money/gift37-body2.jpg?v=70",
+          "src": "assets/money/gift37-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 설 5% 할인",
           "alt": "설 5% 할인"
         },
         {
-          "src": "assets/money/gift37-body3.jpg?v=70",
+          "src": "assets/money/gift37-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 온누리 5조",
           "alt": "온누리 5조"
         },
         {
-          "src": "assets/money/gift37-body4.jpg?v=70",
+          "src": "assets/money/gift37-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 수도권 환급",
           "alt": "수도권 환급"
         },
         {
-          "src": "assets/money/gift37-body5.jpg?v=70",
+          "src": "assets/money/gift37-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 언제 사야",
           "alt": "언제 사야"
@@ -10010,37 +10010,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/rare7-thumb.jpg?v=70",
+          "src": "assets/money/rare7-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 병원 접수",
           "alt": "실사 매거진 · 병원 접수"
         },
         {
-          "src": "assets/money/rare7-body1.jpg?v=70",
+          "src": "assets/money/rare7-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 12월부터 7%",
           "alt": "12월부터 7%"
         },
         {
-          "src": "assets/money/rare7-body2.jpg?v=70",
+          "src": "assets/money/rare7-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 136만명",
           "alt": "136만명"
         },
         {
-          "src": "assets/money/rare7-body3.jpg?v=70",
+          "src": "assets/money/rare7-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 등록 조건",
           "alt": "등록 조건"
         },
         {
-          "src": "assets/money/rare7-body4.jpg?v=70",
+          "src": "assets/money/rare7-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 기기 부담",
           "alt": "기기 부담"
         },
         {
-          "src": "assets/money/rare7-body5.jpg?v=70",
+          "src": "assets/money/rare7-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 확인할 것",
           "alt": "확인할 것"
@@ -10186,37 +10186,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/basicpen27-thumb.jpg?v=70",
+          "src": "assets/money/basicpen27-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 연금 통장",
           "alt": "실사 매거진 · 연금 통장"
         },
         {
-          "src": "assets/money/basicpen27-body1.jpg?v=70",
+          "src": "assets/money/basicpen27-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 1월에 오른다",
           "alt": "1월에 오른다"
         },
         {
-          "src": "assets/money/basicpen27-body2.jpg?v=70",
+          "src": "assets/money/basicpen27-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 2만7,000원",
           "alt": "2만7,000원"
         },
         {
-          "src": "assets/money/basicpen27-body3.jpg?v=70",
+          "src": "assets/money/basicpen27-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 4월 개편",
           "alt": "4월 개편"
         },
         {
-          "src": "assets/money/basicpen27-body4.jpg?v=70",
+          "src": "assets/money/basicpen27-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 받는 사람",
           "alt": "받는 사람"
         },
         {
-          "src": "assets/money/basicpen27-body5.jpg?v=70",
+          "src": "assets/money/basicpen27-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 확인",
           "alt": "확인"
@@ -10362,37 +10362,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/saechul-thumb.jpg?v=70",
+          "src": "assets/money/saechul-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 사업자 서류",
           "alt": "실사 매거진 · 사업자 서류"
         },
         {
-          "src": "assets/money/saechul-body1.jpg?v=70",
+          "src": "assets/money/saechul-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 2027년까지",
           "alt": "2027년까지"
         },
         {
-          "src": "assets/money/saechul-body2.jpg?v=70",
+          "src": "assets/money/saechul-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 대상 확대",
           "alt": "대상 확대"
         },
         {
-          "src": "assets/money/saechul-body3.jpg?v=70",
+          "src": "assets/money/saechul-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 캠코 매입",
           "alt": "캠코 매입"
         },
         {
-          "src": "assets/money/saechul-body4.jpg?v=70",
+          "src": "assets/money/saechul-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 신청 조건",
           "alt": "신청 조건"
         },
         {
-          "src": "assets/money/saechul-body5.jpg?v=70",
+          "src": "assets/money/saechul-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 확인",
           "alt": "확인"
@@ -10542,37 +10542,37 @@
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/empins10-thumb.jpg?v=70",
+          "src": "assets/money/empins10-thumb.jpg?v=80",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 급여명세서",
           "alt": "실사 매거진 · 급여명세서"
         },
         {
-          "src": "assets/money/empins10-body1.jpg?v=70",
+          "src": "assets/money/empins10-body1.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 1 · 0.9%에서 1.0%",
           "alt": "0.9%에서 1.0%"
         },
         {
-          "src": "assets/money/empins10-body2.jpg?v=70",
+          "src": "assets/money/empins10-body2.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 2 · 3,000원 계산",
           "alt": "3,000원 계산"
         },
         {
-          "src": "assets/money/empins10-body3.jpg?v=70",
+          "src": "assets/money/empins10-body3.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 3 · 아직 확정 아니다",
           "alt": "아직 확정 아니다"
         },
         {
-          "src": "assets/money/empins10-body4.jpg?v=70",
+          "src": "assets/money/empins10-body4.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 4 · 왜 오르나",
           "alt": "왜 오르나"
         },
         {
-          "src": "assets/money/empins10-body5.jpg?v=70",
+          "src": "assets/money/empins10-body5.jpg?v=80",
           "role": "body",
           "label": "본문 이미지 5 · 확인",
           "alt": "확인"
