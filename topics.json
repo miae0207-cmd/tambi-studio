@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T08:53:00+09:00",
+ "updated": "2026-12-07T12:01:52+09:00",
  "label": "2026년 12월 둘째 주",
- "version": 87,
+ "version": 88,
  "blogs": [
   {
    "id": "drama",
@@ -7127,7 +7127,44 @@
     "\"출고가 12월 안에\" 더 뉴 그랜저 무이자 적용 시점"
    ],
    "blog": "car",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/car/grandcut-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 이미지 · 앞모습",
+     "alt": "그랜저 앞모습"
+    },
+    {
+     "src": "assets/car/grandcut-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 측면",
+     "alt": "그랜저 측면"
+    },
+    {
+     "src": "assets/car/grandcut-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 뒤 3/4",
+     "alt": "그랜저 뒤 3/4"
+    },
+    {
+     "src": "assets/car/grandcut-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 앞 3/4",
+     "alt": "그랜저 앞 3/4"
+    },
+    {
+     "src": "assets/car/grandcut-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 뒤모습",
+     "alt": "그랜저 뒤모습"
+    },
+    {
+     "src": "assets/car/grandcut-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 실내",
+     "alt": "그랜저 실내"
+    }
+   ],
    "isNew": true
   },
   {
@@ -7261,7 +7298,44 @@
     "\"선수금 20% 내면\" G80 리스 무선수 81만원 차이"
    ],
    "blog": "car",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/car/g80dec-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 이미지 · 앞모습",
+     "alt": "G80 앞모습"
+    },
+    {
+     "src": "assets/car/g80dec-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 뒤 3/4",
+     "alt": "G80 뒤 3/4"
+    },
+    {
+     "src": "assets/car/g80dec-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 앞 3/4",
+     "alt": "G80 앞 3/4"
+    },
+    {
+     "src": "assets/car/g80dec-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 앞 3/4 주행",
+     "alt": "G80 앞 3/4 주행"
+    },
+    {
+     "src": "assets/car/g80dec-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 앞모습",
+     "alt": "G80 앞모습"
+    },
+    {
+     "src": "assets/car/g80dec-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 실내",
+     "alt": "G80 실내"
+    }
+   ],
    "isNew": true
   },
   {
@@ -7395,7 +7469,44 @@
     "\"3년 65% 보장\" 그랑 콜레오스 잔가 조건"
    ],
    "blog": "car",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/car/filante7y-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 이미지 · 앞 3/4",
+     "alt": "필랑트 앞 3/4"
+    },
+    {
+     "src": "assets/car/filante7y-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 뒤모습",
+     "alt": "필랑트 뒤모습"
+    },
+    {
+     "src": "assets/car/filante7y-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 앞모습",
+     "alt": "필랑트 앞모습"
+    },
+    {
+     "src": "assets/car/filante7y-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 측면",
+     "alt": "필랑트 측면"
+    },
+    {
+     "src": "assets/car/filante7y-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 뒤 3/4",
+     "alt": "필랑트 뒤 3/4"
+    },
+    {
+     "src": "assets/car/filante7y-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 실내",
+     "alt": "필랑트 실내"
+    }
+   ],
    "isNew": true
   },
   {
@@ -7529,7 +7640,44 @@
     "\"롯데렌탈에 팔면 70만원\" 쉐보레 트레이드인 조건"
    ],
    "blog": "car",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/car/trax30-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 이미지 · 앞 3/4",
+     "alt": "트랙스 앞 3/4"
+    },
+    {
+     "src": "assets/car/trax30-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 앞모습",
+     "alt": "트랙스 앞모습"
+    },
+    {
+     "src": "assets/car/trax30-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 뒤 3/4",
+     "alt": "트랙스 뒤 3/4"
+    },
+    {
+     "src": "assets/car/trax30-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 뒤 3/4 실외",
+     "alt": "트랙스 뒤 3/4 실외"
+    },
+    {
+     "src": "assets/car/trax30-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 측면",
+     "alt": "트랙스 측면"
+    },
+    {
+     "src": "assets/car/trax30-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 실내",
+     "alt": "트랙스 실내"
+    }
+   ],
    "isNew": true
   },
   {
@@ -7658,7 +7806,44 @@
     "\"표기 260만원\" 아이오닉5 견적서 빠지는 항목"
    ],
    "blog": "car",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/car/ioniq8m-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 이미지 · 앞 3/4",
+     "alt": "아이오닉5 앞 3/4"
+    },
+    {
+     "src": "assets/car/ioniq8m-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 측면",
+     "alt": "아이오닉5 측면"
+    },
+    {
+     "src": "assets/car/ioniq8m-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 앞모습",
+     "alt": "아이오닉5 앞모습"
+    },
+    {
+     "src": "assets/car/ioniq8m-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 뒤 3/4",
+     "alt": "아이오닉5 뒤 3/4"
+    },
+    {
+     "src": "assets/car/ioniq8m-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 앞 3/4 야외",
+     "alt": "아이오닉5 앞 3/4 야외"
+    },
+    {
+     "src": "assets/car/ioniq8m-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 실내",
+     "alt": "아이오닉5 실내"
+    }
+   ],
    "isNew": true
   },
   {
@@ -8884,7 +9069,44 @@
     "\"12월 31일까지 낸 돈만\" 2026 교육비 공제 마감"
    ],
    "blog": "money",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/money/edu15-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 썸네일 1:1 · 실사 매거진 · 초2 학원비",
+     "alt": "실사 매거진 · 초2 학원비"
+    },
+    {
+     "src": "assets/money/edu15-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 12월 31일까지",
+     "alt": "12월 31일까지"
+    },
+    {
+     "src": "assets/money/edu15-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 예능 학원 O, 교과 학원 X",
+     "alt": "예능 학원 O, 교과 학원 X"
+    },
+    {
+     "src": "assets/money/edu15-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 대학생 등록금",
+     "alt": "대학생 등록금"
+    },
+    {
+     "src": "assets/money/edu15-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 300만원이면 45만원",
+     "alt": "300만원이면 45만원"
+    },
+    {
+     "src": "assets/money/edu15-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 챙길 서류 세 가지",
+     "alt": "챙길 서류 세 가지"
+    }
+   ],
    "isNew": true
   },
   {
@@ -9018,7 +9240,44 @@
     "\"다자녀면 100만원 더\" 2026 카드 소득공제"
    ],
    "blog": "money",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/money/rentduo-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 썸네일 1:1 · 핀테크 카드 · 주말부부",
+     "alt": "핀테크 카드 · 주말부부"
+    },
+    {
+     "src": "assets/money/rentduo-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 다른 시군구 요건",
+     "alt": "다른 시군구 요건"
+    },
+    {
+     "src": "assets/money/rentduo-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 부부 합산 1,000만원",
+     "alt": "부부 합산 1,000만원"
+    },
+    {
+     "src": "assets/money/rentduo-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 72만원이면 81만6,000원",
+     "alt": "72만원이면 81만6,000원"
+    },
+    {
+     "src": "assets/money/rentduo-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 보육수당 20만원",
+     "alt": "보육수당 20만원"
+    },
+    {
+     "src": "assets/money/rentduo-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 카드 공제 50만원",
+     "alt": "카드 공제 50만원"
+    }
+   ],
    "isNew": true
   },
   {
@@ -9158,7 +9417,44 @@
     "\"연 9만원 더 떼인다\" 2027 국민연금 인상 부담"
    ],
    "blog": "money",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/money/np10pct-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 썸네일 1:1 · 실사 · 월급 300만원",
+     "alt": "실사 · 월급 300만원"
+    },
+    {
+     "src": "assets/money/np10pct-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 4.75% → 5%",
+     "alt": "4.75%에서 5%로"
+    },
+    {
+     "src": "assets/money/np10pct-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 직장인 7,500원·지역 15,000원",
+     "alt": "직장인 7,500원, 지역 15,000원"
+    },
+    {
+     "src": "assets/money/np10pct-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 2033년 13%",
+     "alt": "2033년 13%"
+    },
+    {
+     "src": "assets/money/np10pct-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 상한 659만원",
+     "alt": "상한 659만원"
+    },
+    {
+     "src": "assets/money/np10pct-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 월 32만9,500원",
+     "alt": "월 32만9,500원"
+    }
+   ],
    "isNew": true
   },
   {
@@ -9287,7 +9583,44 @@
     "\"세금 없으면 공제도 0원\" 고향사랑기부 주의점"
    ],
    "blog": "money",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/money/home20-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 썸네일 1:1 · 실사 매거진 · 답례품",
+     "alt": "실사 매거진 · 답례품"
+    },
+    {
+     "src": "assets/money/home20-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 20만원이면 14만4천원",
+     "alt": "20만원이면 14만4천원"
+    },
+    {
+     "src": "assets/money/home20-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 12월 31일까지",
+     "alt": "12월 31일까지"
+    },
+    {
+     "src": "assets/money/home20-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 세금 없으면 공제 0원",
+     "alt": "세금 없으면 공제 0원"
+    },
+    {
+     "src": "assets/money/home20-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 답례품까지 20만 4,000원",
+     "alt": "답례품까지 20만 4,000원"
+    },
+    {
+     "src": "assets/money/home20-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 기부 지역별 공제율",
+     "alt": "기부 지역별 공제율"
+    }
+   ],
    "isNew": true
   },
   {
@@ -9421,7 +9754,44 @@
     "\"예산안일 뿐\" K-유스개런티 1월 시행 확정될까"
    ],
    "blog": "money",
-   "images": 6,
+   "images": [
+    {
+     "src": "assets/money/youth65-thumb.jpg?v=88",
+     "role": "thumb",
+     "label": "대표 썸네일 1:1 · 실사 · 월 65만원",
+     "alt": "실사 · 월 65만원"
+    },
+    {
+     "src": "assets/money/youth65-body1.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 1 · 구직촉진수당 65만원",
+     "alt": "구직촉진수당 65만원"
+    },
+    {
+     "src": "assets/money/youth65-body2.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 2 · 취업 경험 없어도",
+     "alt": "취업 경험 없어도"
+    },
+    {
+     "src": "assets/money/youth65-body3.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 3 · 월 65만원",
+     "alt": "월 65만원"
+    },
+    {
+     "src": "assets/money/youth65-body4.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 4 · 6개월 390만원",
+     "alt": "6개월 390만원"
+    },
+    {
+     "src": "assets/money/youth65-body5.jpg?v=88",
+     "role": "body",
+     "label": "본문 이미지 5 · 고용센터와 고용24",
+     "alt": "고용센터와 고용24"
+    }
+   ],
    "isNew": true
   },
   {
