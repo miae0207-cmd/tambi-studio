@@ -1,7 +1,7 @@
 window.TAMBI_TOPICS = {
-  "updated": "2026-12-07T16:01:11+09:00",
+  "updated": "2026-12-07T16:30:00+09:00",
   "label": "2026년 12월 둘째 주",
-  "version": 90,
+  "version": 91,
   "blogs": [
     {
       "id": "drama",
@@ -9079,40 +9079,40 @@ window.TAMBI_TOPICS = {
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/edu15-thumb.jpg?v=88",
+          "src": "assets/money/edu15-thumb.jpg?v=91",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 초2 학원비",
           "alt": "실사 매거진 · 초2 학원비"
         },
         {
-          "src": "assets/money/edu15-body1.jpg?v=88",
+          "src": "assets/money/edu15-body1.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 1 · 12월 31일까지",
           "alt": "12월 31일까지"
         },
         {
-          "src": "assets/money/edu15-body2.jpg?v=88",
+          "src": "assets/money/edu15-body2.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 2 · 예능 학원 O, 교과 학원 X",
-          "alt": "예능 학원 O, 교과 학원 X"
+          "label": "본문 이미지 2 · 학원비 300만원이면 45만원",
+          "alt": "학원비 300만원이면 45만원"
         },
         {
-          "src": "assets/money/edu15-body3.jpg?v=88",
+          "src": "assets/money/edu15-body3.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 3 · 대학생 등록금",
           "alt": "대학생 등록금"
         },
         {
-          "src": "assets/money/edu15-body4.jpg?v=88",
+          "src": "assets/money/edu15-body4.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 4 · 300만원이면 45만원",
-          "alt": "300만원이면 45만원"
+          "label": "본문 이미지 4 · 예능 학원 O, 교과 학원 X",
+          "alt": "예능 학원 O, 교과 학원 X"
         },
         {
-          "src": "assets/money/edu15-body5.jpg?v=88",
+          "src": "assets/money/edu15-body5.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 5 · 챙길 서류 세 가지",
-          "alt": "챙길 서류 세 가지"
+          "label": "본문 이미지 5 · 빠지는 항목",
+          "alt": "빠지는 항목"
         }
       ],
       "isNew": true
@@ -9266,40 +9266,40 @@ window.TAMBI_TOPICS = {
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/rentduo-thumb.jpg?v=88",
+          "src": "assets/money/rentduo-thumb.jpg?v=91",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 핀테크 카드 · 주말부부",
           "alt": "핀테크 카드 · 주말부부"
         },
         {
-          "src": "assets/money/rentduo-body1.jpg?v=88",
+          "src": "assets/money/rentduo-body1.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 1 · 다른 시군구 요건",
           "alt": "다른 시군구 요건"
         },
         {
-          "src": "assets/money/rentduo-body2.jpg?v=88",
+          "src": "assets/money/rentduo-body2.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 2 · 부부 합산 1,000만원",
           "alt": "부부 합산 1,000만원"
         },
         {
-          "src": "assets/money/rentduo-body3.jpg?v=88",
+          "src": "assets/money/rentduo-body3.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 3 · 72만원이면 81만6,000원",
-          "alt": "72만원이면 81만6,000원"
-        },
-        {
-          "src": "assets/money/rentduo-body4.jpg?v=88",
-          "role": "body",
-          "label": "본문 이미지 4 · 보육수당 20만원",
+          "label": "본문 이미지 3 · 보육수당 20만원",
           "alt": "보육수당 20만원"
         },
         {
-          "src": "assets/money/rentduo-body5.jpg?v=88",
+          "src": "assets/money/rentduo-body4.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 5 · 카드 공제 50만원",
+          "label": "본문 이미지 4 · 카드 공제 50만원",
           "alt": "카드 공제 50만원"
+        },
+        {
+          "src": "assets/money/rentduo-body5.jpg?v=91",
+          "role": "body",
+          "label": "본문 이미지 5 · 증빙과 주의",
+          "alt": "증빙 서류 세 가지"
         }
       ],
       "isNew": true
@@ -9459,40 +9459,40 @@ window.TAMBI_TOPICS = {
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/np10pct-thumb.jpg?v=88",
+          "src": "assets/money/np10pct-thumb.jpg?v=91",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 · 월급 300만원",
           "alt": "실사 · 월급 300만원"
         },
         {
-          "src": "assets/money/np10pct-body1.jpg?v=88",
+          "src": "assets/money/np10pct-body1.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 1 · 4.75% → 5%",
+          "label": "본문 이미지 1 · 2033년 13%",
+          "alt": "2033년 13%까지"
+        },
+        {
+          "src": "assets/money/np10pct-body2.jpg?v=91",
+          "role": "body",
+          "label": "본문 이미지 2 · 4.75%에서 5%로",
           "alt": "4.75%에서 5%로"
         },
         {
-          "src": "assets/money/np10pct-body2.jpg?v=88",
+          "src": "assets/money/np10pct-body3.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 2 · 직장인 7,500원·지역 15,000원",
+          "label": "본문 이미지 3 · 직장인 7,500원·지역 15,000원",
           "alt": "직장인 7,500원, 지역 15,000원"
         },
         {
-          "src": "assets/money/np10pct-body3.jpg?v=88",
-          "role": "body",
-          "label": "본문 이미지 3 · 2033년 13%",
-          "alt": "2033년 13%"
-        },
-        {
-          "src": "assets/money/np10pct-body4.jpg?v=88",
+          "src": "assets/money/np10pct-body4.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 4 · 상한 659만원",
           "alt": "상한 659만원"
         },
         {
-          "src": "assets/money/np10pct-body5.jpg?v=88",
+          "src": "assets/money/np10pct-body5.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 5 · 월 32만9,500원",
-          "alt": "월 32만9,500원"
+          "label": "본문 이미지 5 · 확인할 것",
+          "alt": "확인할 것"
         }
       ],
       "isNew": true
@@ -9641,40 +9641,40 @@ window.TAMBI_TOPICS = {
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/home20-thumb.jpg?v=88",
+          "src": "assets/money/home20-thumb.jpg?v=91",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 매거진 · 답례품",
           "alt": "실사 매거진 · 답례품"
         },
         {
-          "src": "assets/money/home20-body1.jpg?v=88",
+          "src": "assets/money/home20-body1.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 1 · 20만원이면 14만4천원",
-          "alt": "20만원이면 14만4천원"
-        },
-        {
-          "src": "assets/money/home20-body2.jpg?v=88",
-          "role": "body",
-          "label": "본문 이미지 2 · 12월 31일까지",
+          "label": "본문 이미지 1 · 12월 31일까지",
           "alt": "12월 31일까지"
         },
         {
-          "src": "assets/money/home20-body3.jpg?v=88",
+          "src": "assets/money/home20-body2.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 3 · 세금 없으면 공제 0원",
-          "alt": "세금 없으면 공제 0원"
+          "label": "본문 이미지 2 · 20만원이면 14만4천원",
+          "alt": "20만원이면 14만4천원"
         },
         {
-          "src": "assets/money/home20-body4.jpg?v=88",
+          "src": "assets/money/home20-body3.jpg?v=91",
+          "role": "body",
+          "label": "본문 이미지 3 · 20만원 넘으면",
+          "alt": "20만원 넘으면"
+        },
+        {
+          "src": "assets/money/home20-body4.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 4 · 답례품까지 20만 4,000원",
           "alt": "답례품까지 20만 4,000원"
         },
         {
-          "src": "assets/money/home20-body5.jpg?v=88",
+          "src": "assets/money/home20-body5.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 5 · 기부 지역별 공제율",
-          "alt": "기부 지역별 공제율"
+          "label": "본문 이미지 5 · 세금 없으면 0원",
+          "alt": "세금 없으면 0원"
         }
       ],
       "isNew": true
@@ -9828,40 +9828,40 @@ window.TAMBI_TOPICS = {
       "blog": "money",
       "images": [
         {
-          "src": "assets/money/youth65-thumb.jpg?v=88",
+          "src": "assets/money/youth65-thumb.jpg?v=91",
           "role": "thumb",
           "label": "대표 썸네일 1:1 · 실사 · 월 65만원",
           "alt": "실사 · 월 65만원"
         },
         {
-          "src": "assets/money/youth65-body1.jpg?v=88",
+          "src": "assets/money/youth65-body1.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 1 · 구직촉진수당 65만원",
-          "alt": "구직촉진수당 65만원"
+          "label": "본문 이미지 1 · 월 65만원 × 6개월 390만원",
+          "alt": "월 65만원, 6개월이면 390만원"
         },
         {
-          "src": "assets/money/youth65-body2.jpg?v=88",
+          "src": "assets/money/youth65-body2.jpg?v=91",
           "role": "body",
           "label": "본문 이미지 2 · 취업 경험 없어도",
           "alt": "취업 경험 없어도"
         },
         {
-          "src": "assets/money/youth65-body3.jpg?v=88",
+          "src": "assets/money/youth65-body3.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 3 · 월 65만원",
-          "alt": "월 65만원"
+          "label": "본문 이미지 3 · 무엇을 해주나",
+          "alt": "진로탐색·일경험·모의면접"
         },
         {
-          "src": "assets/money/youth65-body4.jpg?v=88",
+          "src": "assets/money/youth65-body4.jpg?v=91",
           "role": "body",
-          "label": "본문 이미지 4 · 6개월 390만원",
-          "alt": "6개월 390만원"
-        },
-        {
-          "src": "assets/money/youth65-body5.jpg?v=88",
-          "role": "body",
-          "label": "본문 이미지 5 · 고용센터와 고용24",
+          "label": "본문 이미지 4 · 고용센터와 고용24",
           "alt": "고용센터와 고용24"
+        },
+        {
+          "src": "assets/money/youth65-body5.jpg?v=91",
+          "role": "body",
+          "label": "본문 이미지 5 · 예산안 단계",
+          "alt": "예산안 단계"
         }
       ],
       "isNew": true
