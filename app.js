@@ -753,6 +753,7 @@
     // 완성 세트 ③ 한눈에 정리한 표
     if (t.table && Array.isArray(t.table.head) && t.table.head.length && Array.isArray(t.table.rows) && t.table.rows.length) {
       card.appendChild(el('p', 'sec-label', '한눈에 정리한 표'));
+      if (t.table.placement) card.appendChild(el('p', 'tbl-place', '📌 추천 위치: ' + t.table.placement));
       if (t.table.caption) card.appendChild(el('p', 'tbl-cap', t.table.caption));
       var tw = el('div', 'tbl-wrap');
       var tb = document.createElement('table');
