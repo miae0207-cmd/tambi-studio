@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-07T16:30:00+09:00",
+ "updated": "2026-12-07T16:45:00+09:00",
  "label": "2026년 12월 둘째 주",
- "version": 91,
+ "version": 92,
  "blogs": [
   {
    "id": "drama",
@@ -10560,10 +10560,10 @@
      "alt": "캠코 매입"
     },
     {
-     "src": "assets/money/saechul-body4.jpg?v=80",
+     "src": "assets/money/saechul-body4.jpg?v=92",
      "role": "body",
      "label": "본문 이미지 4 · 신청 조건",
-     "alt": "신청 조건"
+     "alt": "채무조정 조건·서류는 개인별로"
     },
     {
      "src": "assets/money/saechul-body5.jpg?v=80",
