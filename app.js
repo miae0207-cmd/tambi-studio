@@ -295,7 +295,8 @@
       parts.push('방영중 <b>' + airing + '</b> · 과거작 <b>' + (items.length - airing) + '</b>');
     } else {
       var counts = {};
-      items.forEach(function (t) { counts[t.badge] = (counts[t.badge] || 0) + 1; });
+      items.forEach(function (t) { var c = String(t.badge || '').split(' \u00b7 ')[0];
+        counts[c] = (counts[c] || 0) + 1; });
       parts.push('<b>' + items.length + '</b>개 소재');
       var top = Object.keys(counts).slice(0, 3).map(function (k) { return k + ' ' + counts[k]; });
       if (top.length) parts.push(top.join(' · '));
@@ -377,7 +378,8 @@
     var items = listOf(blog);
     if (k === 'all') return items.length;
     if (blog === 'drama') return items.filter(function (t) { return t.status === k; }).length;
-    return items.filter(function (t) { return t.badge === k; }).length;
+    return items.filter(function (t) {
+      return String(t.badge || '').split(' \u00b7 ')[0] === k; }).length;
   }
 
   function renderTopicFilter() {
@@ -438,7 +440,7 @@
     var f = state.topicFilter[blog] || 'all';
     var items = listOf(blog).filter(function (t) {
       if (f !== 'all') {
-        if (blog === 'drama' ? t.status !== f : t.badge !== f) return false;
+        if (blog === 'drama' ? t.status !== f : String(t.badge || '').split(' \u00b7 ')[0] !== f) return false;
       }
       if (!q) return true;
       return hayOf(t).indexOf(q) >= 0;
