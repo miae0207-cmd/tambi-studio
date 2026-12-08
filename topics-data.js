@@ -1,5 +1,5 @@
 window.TAMBI_TOPICS = {
-  "updated": "2026-12-08T16:50:22+09:00",
+  "updated": "2026-12-08T16:52:25+09:00",
   "label": "2026년 12월 둘째 주",
   "version": 97,
   "blogs": [
@@ -7712,7 +7712,7 @@ window.TAMBI_TOPICS = {
   "money": [
     {
       "id": "flu26",
-      "badge": "정부지원 · 예방접종",
+      "badge": "정부지원 · 독감백신",
       "heat": "hot",
       "name": "올겨울 독감 백신, 14세까지 무료이고 65세는 시작일이 달랐다",
       "when": "2026년 9월 21일 ~ 2027년 4월 30일 · 생후 6개월~14세 어린이·임신부·65세 이상 무료",
@@ -7878,8 +7878,8 @@ window.TAMBI_TOPICS = {
         {
           "src": "assets/money/flu26-thumb.jpg?v=97",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 예방접종 · 14세까지 넓어졌다",
-          "alt": "예방접종 · 14세까지 넓어졌다"
+          "label": "대표 썸네일 1:1 · 독감백신 · 14세까지 넓어졌다",
+          "alt": "독감백신 · 14세까지 넓어졌다"
         },
         {
           "src": "assets/money/flu26-body1.jpg?v=97",
