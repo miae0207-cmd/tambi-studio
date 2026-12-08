@@ -1,5 +1,5 @@
 window.TAMBI_TOPICS = {
-  "updated": "2026-12-08T16:47:34+09:00",
+  "updated": "2026-12-08T16:50:22+09:00",
   "label": "2026년 12월 둘째 주",
   "version": 97,
   "blogs": [
@@ -8639,7 +8639,7 @@ window.TAMBI_TOPICS = {
           "kind": "homefeed"
         },
         {
-          "text": "\"12월 31일 지나면 못 받는다\" 미사용 연차수당 청구 시한 3년",
+          "text": "\"12월 31일 지나면 사라진다\" 연차수당으로 남기려면 3년 안에",
           "kind": "homefeed"
         },
         {
