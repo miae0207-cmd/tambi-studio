@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T23:09:19+09:00",
+ "updated": "2026-12-09T16:30:36+09:00",
  "label": "2026년 12월 둘째 주",
- "version": 102,
+ "version": 103,
  "blogs": [
   {
    "id": "drama",
@@ -3033,33 +3033,33 @@
      "alt": "독감백신 · 14세까지 넓어졌다"
     },
     {
-     "src": "assets/money/flu26-body1.jpg?v=102",
+     "src": "assets/money/flu26-body1.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 1 · 4:3 · 14세까지 넓어졌다",
+     "label": "본문 이미지 1 · 16:9 · 14세까지 넓어졌다",
      "alt": "14세까지 넓어졌다"
     },
     {
-     "src": "assets/money/flu26-body2.jpg?v=102",
+     "src": "assets/money/flu26-body2.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 2 · 4:3 · 65세는 따로 시작했다",
+     "label": "본문 이미지 2 · 16:9 · 65세는 따로 시작했다",
      "alt": "65세는 따로 시작했다"
     },
     {
-     "src": "assets/money/flu26-body3.jpg?v=102",
+     "src": "assets/money/flu26-body3.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 3 · 4:3 · 3가 백신 1회로 끝난다",
+     "label": "본문 이미지 3 · 16:9 · 3가 백신 1회로 끝난다",
      "alt": "3가 백신 1회로 끝난다"
     },
     {
-     "src": "assets/money/flu26-body4.jpg?v=102",
+     "src": "assets/money/flu26-body4.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 4 · 4:3 · 12월에 맞으면 늦다",
+     "label": "본문 이미지 4 · 16:9 · 12월에 맞으면 늦다",
      "alt": "12월에 맞으면 늦다"
     },
     {
-     "src": "assets/money/flu26-body5.jpg?v=102",
+     "src": "assets/money/flu26-body5.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 5 · 4:3 · 무료인 사람과 아닌 사람",
+     "label": "본문 이미지 5 · 16:9 · 무료인 사람과 아닌 사람",
      "alt": "무료인 사람과 아닌 사람"
     }
    ]
@@ -3228,33 +3228,33 @@
      "alt": "건강검진 · 짝수년도만 해당된다"
     },
     {
-     "src": "assets/money/check26-body1.jpg?v=102",
+     "src": "assets/money/check26-body1.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 1 · 4:3 · 짝수년도만 해당된다",
+     "label": "본문 이미지 1 · 16:9 · 짝수년도만 해당된다",
      "alt": "짝수년도만 해당된다"
     },
     {
-     "src": "assets/money/check26-body2.jpg?v=102",
+     "src": "assets/money/check26-body2.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 2 · 4:3 · 작년 미수검자도 된다",
+     "label": "본문 이미지 2 · 16:9 · 작년 미수검자도 된다",
      "alt": "작년 미수검자도 된다"
     },
     {
-     "src": "assets/money/check26-body3.jpg?v=102",
+     "src": "assets/money/check26-body3.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 3 · 4:3 · 직장인은 회사가 넣는다",
+     "label": "본문 이미지 3 · 16:9 · 직장인은 회사가 넣는다",
      "alt": "직장인은 회사가 넣는다"
     },
     {
-     "src": "assets/money/check26-body4.jpg?v=102",
+     "src": "assets/money/check26-body4.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 4 · 4:3 · 예약이 몰리는 시기",
+     "label": "본문 이미지 4 · 16:9 · 예약이 몰리는 시기",
      "alt": "예약이 몰리는 시기"
     },
     {
-     "src": "assets/money/check26-body5.jpg?v=102",
+     "src": "assets/money/check26-body5.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 5 · 4:3 · 검진 전에 챙길 것",
+     "label": "본문 이미지 5 · 16:9 · 검진 전에 챙길 것",
      "alt": "검진 전에 챙길 것"
     }
    ]
@@ -3423,33 +3423,33 @@
      "alt": "고용보험 · 바로는 못 받는다"
     },
     {
-     "src": "assets/money/reemp24-body1.jpg?v=102",
+     "src": "assets/money/reemp24-body1.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 1 · 4:3 · 바로는 못 받는다",
+     "label": "본문 이미지 1 · 16:9 · 바로는 못 받는다",
      "alt": "바로는 못 받는다"
     },
     {
-     "src": "assets/money/reemp24-body2.jpg?v=102",
+     "src": "assets/money/reemp24-body2.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 2 · 4:3 · 절반 이상 남아야",
+     "label": "본문 이미지 2 · 16:9 · 절반 이상 남아야",
      "alt": "절반 이상 남아야"
     },
     {
-     "src": "assets/money/reemp24-body3.jpg?v=102",
+     "src": "assets/money/reemp24-body3.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 3 · 4:3 · 12개월을 채워야",
+     "label": "본문 이미지 3 · 16:9 · 12개월을 채워야",
      "alt": "12개월을 채워야"
     },
     {
-     "src": "assets/money/reemp24-body4.jpg?v=102",
+     "src": "assets/money/reemp24-body4.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 4 · 4:3 · 못 받는 경우",
+     "label": "본문 이미지 4 · 16:9 · 못 받는 경우",
      "alt": "못 받는 경우"
     },
     {
-     "src": "assets/money/reemp24-body5.jpg?v=102",
+     "src": "assets/money/reemp24-body5.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 5 · 4:3 · 청구 시한은 3년",
+     "label": "본문 이미지 5 · 16:9 · 청구 시한은 3년",
      "alt": "청구 시한은 3년"
     }
    ]
@@ -3618,33 +3618,33 @@
      "alt": "숨은 환급 · 10조가 잠들어 있다"
     },
     {
-     "src": "assets/money/sleepmoney-body1.jpg?v=102",
+     "src": "assets/money/sleepmoney-body1.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 1 · 4:3 · 10조가 잠들어 있다",
+     "label": "본문 이미지 1 · 16:9 · 10조가 잠들어 있다",
      "alt": "10조가 잠들어 있다"
     },
     {
-     "src": "assets/money/sleepmoney-body2.jpg?v=102",
+     "src": "assets/money/sleepmoney-body2.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 2 · 4:3 · 몰라서 못 받는다",
+     "label": "본문 이미지 2 · 16:9 · 몰라서 못 받는다",
      "alt": "몰라서 못 받는다"
     },
     {
-     "src": "assets/money/sleepmoney-body3.jpg?v=102",
+     "src": "assets/money/sleepmoney-body3.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 3 · 4:3 · 세 곳에서 조회된다",
+     "label": "본문 이미지 3 · 16:9 · 세 곳에서 조회된다",
      "alt": "세 곳에서 조회된다"
     },
     {
-     "src": "assets/money/sleepmoney-body4.jpg?v=102",
+     "src": "assets/money/sleepmoney-body4.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 4 · 4:3 · 사칭 사이트를 조심",
+     "label": "본문 이미지 4 · 16:9 · 사칭 사이트를 조심",
      "alt": "사칭 사이트를 조심"
     },
     {
-     "src": "assets/money/sleepmoney-body5.jpg?v=102",
+     "src": "assets/money/sleepmoney-body5.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 5 · 4:3 · 찾고 나서 할 일",
+     "label": "본문 이미지 5 · 16:9 · 찾고 나서 할 일",
      "alt": "찾고 나서 할 일"
     }
    ]
@@ -3817,33 +3817,33 @@
      "alt": "연차수당 · 5인 미만은 다르다"
     },
     {
-     "src": "assets/money/leave26-body1.jpg?v=102",
+     "src": "assets/money/leave26-body1.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 1 · 4:3 · 5인 미만은 다르다",
+     "label": "본문 이미지 1 · 16:9 · 5인 미만은 다르다",
      "alt": "5인 미만은 다르다"
     },
     {
-     "src": "assets/money/leave26-body2.jpg?v=102",
+     "src": "assets/money/leave26-body2.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 2 · 4:3 · 12월 31일이 기준인 회사",
+     "label": "본문 이미지 2 · 16:9 · 12월 31일이 기준인 회사",
      "alt": "12월 31일이 기준인 회사"
     },
     {
-     "src": "assets/money/leave26-body3.jpg?v=102",
+     "src": "assets/money/leave26-body3.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 3 · 4:3 · 촉구가 있었는지 본다",
+     "label": "본문 이미지 3 · 16:9 · 촉구가 있었는지 본다",
      "alt": "촉구가 있었는지 본다"
     },
     {
-     "src": "assets/money/leave26-body4.jpg?v=102",
+     "src": "assets/money/leave26-body4.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 4 · 4:3 · 지정일에 출근했다면",
+     "label": "본문 이미지 4 · 16:9 · 지정일에 출근했다면",
      "alt": "지정일에 출근했다면"
     },
     {
-     "src": "assets/money/leave26-body5.jpg?v=102",
+     "src": "assets/money/leave26-body5.jpg?v=103",
      "role": "body",
-     "label": "본문 이미지 5 · 4:3 · 3년 안에 청구한다",
+     "label": "본문 이미지 5 · 16:9 · 3년 안에 청구한다",
      "alt": "3년 안에 청구한다"
     }
    ]

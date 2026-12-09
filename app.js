@@ -710,13 +710,13 @@
       card.appendChild(draftBlock(t));
     }
 
-    // 완성 세트 ② 대표 썸네일(1:1) + 본문 이미지(경제 4:3 · 자동차 16:9)
+    // 완성 세트 ② 대표 썸네일(1:1) + 본문 이미지(16:9)
     if (Array.isArray(t.images) && t.images.length) {
       card.appendChild(el('p', 'sec-label', '이미지 · 직접 만든 카드'));
       var ig = el('div', 'img-grid');
       t.images.forEach(function (im) {
         if (!im || !im.src) return;
-        var fig = el('figure', 'img-cell' + (im.role ? ' is-' + im.role : '') + (im.role === 'thumb' && blog === 'car' ? ' is-wide16' : '') + (im.role === 'body' && blog === 'money' ? ' is-43' : ''));
+        var fig = el('figure', 'img-cell' + (im.role ? ' is-' + im.role : '') + (im.role === 'thumb' && blog === 'car' ? ' is-wide16' : ''));
         var a = el('a', 'img-link');
         a.href = im.src;
         a.target = '_blank';

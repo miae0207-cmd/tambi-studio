@@ -1239,7 +1239,6 @@ input[type="text"]:focus { outline: none; border-color: var(--violet); backgroun
   object-fit: contain;
   background: var(--lav);
 }
-.img-cell.is-body.is-43 img { aspect-ratio: 4 / 3; object-fit: contain; }
 .img-cell.is-thumb img { aspect-ratio: 1 / 1; object-fit: contain; }
 /* 실사 16:9 세트(자동차)는 대표 썸네일도 16:9로 꽉 채워 보여 준다 */
 .img-cell.is-thumb.is-wide16 img {
