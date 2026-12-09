@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:53:56+09:00",
+ "updated": "2026-12-09T19:57:30+09:00",
  "label": "2026년 12월 셋째 주",
  "version": 104,
  "blogs": [
@@ -2200,7 +2200,7 @@
     },
     {
      "label": "기아 · 모닝 가격표",
-     "url": "https://www.kia.com/kr/vehicles/morning/features.html",
+     "url": "https://www.kia.com/kr/vehicles/morning",
      "note": "2026.12"
     },
     {
@@ -2366,8 +2366,8 @@
      "note": "2026.12.8"
     },
     {
-     "label": "쉐보레 · 트레일블레이저",
-     "url": "https://www.chevrolet.co.kr/vehicle/trailblazer",
+     "label": "쉐보레 공식 홈페이지",
+     "url": "https://www.chevrolet.co.kr",
      "note": "2026.12"
     },
     {
@@ -2691,7 +2691,7 @@
     },
     {
      "label": "기아 · 니로 하이브리드",
-     "url": "https://www.kia.com/kr/vehicles/niro-hybrid/features.html",
+     "url": "https://www.kia.com/kr/vehicles/niro",
      "note": "2026.12"
     },
     {
@@ -2857,18 +2857,18 @@
    ],
    "links": [
     {
-     "label": "르노코리아 · 아르카나",
-     "url": "https://www.renaultkorea.co.kr/vehicles/arkana",
-     "note": "2026.11"
-    },
-    {
-     "label": "르노코리아 · 가격표",
-     "url": "https://www.renaultkorea.co.kr/price",
+     "label": "르노코리아 공식 홈페이지",
+     "url": "https://www.renault.co.kr",
      "note": "2026.11"
     },
     {
      "label": "르노코리아 공식 홈페이지",
-     "url": "https://www.renaultkorea.co.kr",
+     "url": "https://www.renault.co.kr",
+     "note": "2026.11"
+    },
+    {
+     "label": "르노코리아 공식 홈페이지",
+     "url": "https://www.renault.co.kr",
      "note": "2026.12"
     }
    ],
@@ -3027,13 +3027,13 @@
    ],
    "links": [
     {
-     "label": "쉐보레 · 트랙스 크로스오버",
-     "url": "https://www.chevrolet.co.kr/vehicle/trax-crossover",
+     "label": "쉐보레 공식 홈페이지",
+     "url": "https://www.chevrolet.co.kr",
      "note": "2026.12"
     },
     {
      "label": "쉐보레 · 가격표",
-     "url": "https://www.chevrolet.co.kr/vehicle/trax-crossover/price",
+     "url": "https://www.chevrolet.co.kr",
      "note": "2026.11"
     },
     {
@@ -3199,13 +3199,13 @@
    ],
    "links": [
     {
-     "label": "현대차 · 스타리아",
-     "url": "https://www.hyundai.com/kr/ko/vehicles/staria",
+     "label": "현대차 공식 홈페이지",
+     "url": "https://www.hyundai.com/kr/ko/main",
      "note": "2026.12"
     },
     {
-     "label": "현대차 · 스타리아 하이브리드 가격표",
-     "url": "https://www.hyundai.com/kr/ko/vehicles/staria/price",
+     "label": "현대차 공식 홈페이지",
+     "url": "https://www.hyundai.com/kr/ko/main",
      "note": "2026.12"
     },
     {
@@ -3366,13 +3366,13 @@
    ],
    "links": [
     {
-     "label": "현대차 · 아이오닉5",
-     "url": "https://www.hyundai.com/kr/ko/vehicles/ioniq5",
+     "label": "현대차 공식 홈페이지",
+     "url": "https://www.hyundai.com/kr/ko/main",
      "note": "2026.12"
     },
     {
-     "label": "현대차 · 아이오닉5 가격표",
-     "url": "https://www.hyundai.com/kr/ko/vehicles/ioniq5/price",
+     "label": "현대차 공식 홈페이지",
+     "url": "https://www.hyundai.com/kr/ko/main",
      "note": "2026.12.1"
     },
     {
@@ -3544,7 +3544,7 @@
     },
     {
      "label": "기아 · 타스만",
-     "url": "https://www.kia.com/kr/vehicles/tasman/features.html",
+     "url": "https://www.kia.com/kr/vehicles/tasman",
      "note": "2026.12"
     }
    ],
@@ -3696,12 +3696,12 @@
    "links": [
     {
      "label": "기아 · K8",
-     "url": "https://www.kia.com/kr/vehicles/k8/features.html",
+     "url": "https://www.kia.com/kr/vehicles/k8",
      "note": "2026.12"
     },
     {
-     "label": "현대차 · 그랜저",
-     "url": "https://www.hyundai.com/kr/ko/vehicles/grandeur",
+     "label": "현대차 공식 홈페이지",
+     "url": "https://www.hyundai.com/kr/ko/main",
      "note": "2026.12"
     },
     {
