@@ -1,5 +1,5 @@
 window.TAMBI_TOPICS = {
-  "updated": "2026-12-10T10:24:43+09:00",
+  "updated": "2026-12-10T10:30:35+09:00",
   "label": "2026년 12월 둘째 주",
   "version": 105,
   "blogs": [
@@ -3911,7 +3911,7 @@ window.TAMBI_TOPICS = {
           "kind": "search"
         },
         {
-          "text": "\"31일 넘기면 35만원이 사라진다\" 평생교육이용권 사용 기한",
+          "text": "\"카드 없으면 한도도 안 찍힌다\" 평생교육이용권 농협채움카드",
           "kind": "homefeed"
         },
         {
