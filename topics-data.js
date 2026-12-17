@@ -1,5 +1,5 @@
 window.TAMBI_TOPICS = {
-  "updated": "2026-12-17T21:23:48+09:00",
+  "updated": "2026-12-17T21:25:47+09:00",
   "label": "2026년 12월 셋째 주",
   "version": 113,
   "blogs": [
