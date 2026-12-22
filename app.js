@@ -802,7 +802,8 @@
             setTimeout(function () { tbtn.textContent = old; }, 1400);
           }
         };
-        // 2차 fallback: ClipboardItem이 실패/미지원이면 숨은 div의 HTML 표를 execCommand('copy')로 복사
+        // 2차 fallback: ClipboardItem이 실패/미지원이면 숨은 div를 선택해 execCommand('copy')로 복사하되,
+        // copy 이벤트에서 클립보드 데이터를 우리 html 그대로 직접 써서 페이지 CSS(배경·글꼴 크기)가 섞이지 않게 한다.
         var copyHtmlExec = function () {
           var holder = document.createElement('div');
           holder.innerHTML = html.replace(/^<meta charset="utf-8">/, '');
@@ -814,12 +815,24 @@
           document.body.appendChild(holder);
           var ok = false;
           var sel = window.getSelection ? window.getSelection() : null;
+          var onCopy = function (e) {
+            try {
+              if (e.clipboardData) {
+                e.clipboardData.setData('text/html', html);
+                e.clipboardData.setData('text/plain', plain);
+                e.preventDefault();
+                ok = true;
+              }
+            } catch (err) {}
+          };
+          document.addEventListener('copy', onCopy, true);
           try {
             var range = document.createRange();
             range.selectNodeContents(holder);
             if (sel) { sel.removeAllRanges(); sel.addRange(range); }
-            ok = document.execCommand('copy');
-          } catch (e) { ok = false; }
+            document.execCommand('copy');
+          } catch (e) {}
+          document.removeEventListener('copy', onCopy, true);
           try { if (sel) sel.removeAllRanges(); } catch (e) {}
           if (holder.parentNode) holder.parentNode.removeChild(holder);
           if (ok) done(true); else copyText(plain, tbtn);
