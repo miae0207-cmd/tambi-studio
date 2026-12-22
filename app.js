@@ -782,15 +782,15 @@
         t.table.rows.forEach(function (row) { lines.push(row.join('\t')); });
         var plain = lines.join('\n');
         // 네이버 스마트에디터 ONE은 border·border-collapse 인라인 스타일이 없는 bare <table>을 평문으로 뭉갠다.
-        // 테두리 인라인 스타일만 넣고 font-family·font-size·color는 넣지 않는다(네이버 기본 글꼴 유지).
+        // 탐비 캡처 스타일 그대로: 연두 헤더(#c2e0a8)·굵은 첫 열·회색 테두리. font-family·font-size·color는 넣지 않는다(네이버 기본 글꼴 유지).
         var html = '<meta charset="utf-8"><table border="1" style="border-collapse:collapse;width:100%;"><thead><tr>'
           + t.table.head.map(function (h) {
-              return '<th style="border:1px solid #d1d5db;background:#f5f6f8;padding:8px 10px;text-align:center;">' + esc(h) + '</th>';
+              return '<th style="border:1px solid #d9e2d2;background:#c2e0a8;padding:10px 8px;text-align:center;font-weight:700;">' + esc(h) + '</th>';
             }).join('')
           + '</tr></thead><tbody>'
           + t.table.rows.map(function (row) {
               return '<tr>' + row.map(function (cell, ci) {
-                return '<td style="border:1px solid #d1d5db;padding:8px 10px;text-align:' + (ci === 0 ? 'left' : 'center') + ';">' + esc(cell) + '</td>';
+                return '<td style="border:1px solid #e5e7eb;padding:10px 8px;text-align:center;' + (ci === 0 ? 'font-weight:700;' : '') + '">' + esc(cell) + '</td>';
               }).join('') + '</tr>';
             }).join('')
           + '</tbody></table>';
