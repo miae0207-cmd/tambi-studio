@@ -1,7 +1,7 @@
 window.TOPICS_DATA = {
-  "updated": "2026-12-22T13:26:12+09:00",
+  "updated": "2026-12-22T13:41:56+09:00",
   "label": "2026년 12월 셋째 주",
-  "version": 123,
+  "version": 124,
   "blogs": [
     {
       "id": "drama",
@@ -9272,23 +9272,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“1968년생부터 61세” 65세 정년연장 퇴직 나이 달라지는 이유",
+          "text": "“1967년생만 또 빠졌다” 65세 정년연장, 내 퇴직 나이는?",
           "kind": "homefeed"
         },
         {
-          "text": "“1972년생은 65세까지” 정년연장 법안대로면 내 퇴직 나이는?",
+          "text": "“5년 더 일하게 생겼네” 65세 정년연장, 1972년생은?",
           "kind": "homefeed"
         },
         {
-          "text": "“60세 퇴직 후 5년 공백” 65세 정년연장 국민연금은 언제?",
+          "text": "“월급 끊기고 연금도 끊기고” 65세 정년연장 5년 공백은?",
           "kind": "homefeed"
         },
         {
-          "text": "60세 퇴직과 65세 연금 사이, 65세 정년연장이 메우는 5년 공백",
+          "text": "1967년생만 빠진 65세 정년연장, 2027년 60세 퇴직 이유",
           "kind": "search"
         },
         {
-          "text": "1967년생만 빠진 65세 정년연장, 발의안이 아직 확정이 아닌 이유",
+          "text": "60세 정년과 65세 연금 사이, 최대 5년 공백이 생기는 이유",
           "kind": "search"
         }
       ],
@@ -9299,38 +9299,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/retire65-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 고용 · 1968년생은 61세, 1972년생은 65세",
-          "alt": "1968년생은 61세, 1972년생은 65세"
+          "label": "대표 썸네일 1:1 · 고용 · 출생연도별 퇴직 나이",
+          "alt": "출생연도별 퇴직 나이"
         },
         {
-          "src": "assets/money/retire65-body1.jpg?v=120",
+          "src": "assets/money/retire65-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 1968년생은 61세, 1972년생은 65세",
-          "alt": "1968년생은 61세, 1972년생은 65세"
+          "label": "본문 이미지 1 · 16:9 · 출생연도별 퇴직 나이",
+          "alt": "출생연도별 퇴직 나이"
         },
         {
-          "src": "assets/money/retire65-body2.jpg?v=120",
+          "src": "assets/money/retire65-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 왜 지금 정년이 문제인가",
-          "alt": "왜 지금 정년이 문제인가"
+          "label": "본문 이미지 2 · 16:9 · 정년과 연금의 5년 공백",
+          "alt": "정년과 연금의 5년 공백"
         },
         {
-          "src": "assets/money/retire65-body3.jpg?v=120",
+          "src": "assets/money/retire65-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 60세에 나오면 65세까지 5년이 빈다",
-          "alt": "60세에 나오면 65세까지 5년이 빈다"
+          "label": "본문 이미지 3 · 16:9 · 퇴직 후 5년 소득 공백",
+          "alt": "퇴직 후 5년 소득 공백"
         },
         {
-          "src": "assets/money/retire65-body4.jpg?v=120",
+          "src": "assets/money/retire65-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 내년에 퇴직하는 1967년생은 예외다",
-          "alt": "내년에 퇴직하는 1967년생은 예외다"
+          "label": "본문 이미지 4 · 16:9 · 1967년생만 예외다",
+          "alt": "1967년생만 예외다"
         },
         {
-          "src": "assets/money/retire65-body5.jpg?v=120",
+          "src": "assets/money/retire65-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 아직 확정된 법이 아니다",
-          "alt": "아직 확정된 법이 아니다"
+          "label": "본문 이미지 5 · 16:9 · 아직 확정 전인 법안",
+          "alt": "아직 확정 전인 법안"
         }
       ]
     },
@@ -9508,23 +9508,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“200만 원이 140만 원” 국민연금 조기수령, 언제 손해 보나",
+          "text": "“60만 원이 평생 날아가네” 국민연금 조기수령, 5년 먼저 받으면?",
           "kind": "homefeed"
         },
         {
-          "text": "“200만 원이 272만 원” 국민연금 연기수령 5년, 평생 차이는?",
+          "text": "“5년 먼저 당겼다가 멘붕” 국민연금 조기수령, 월 얼마 되나?",
           "kind": "homefeed"
         },
         {
-          "text": "“83세 11개월이 손익분기” 국민연금 연기수령이 더 유리한 조건",
+          "text": "“83세 넘겨야 본전” 국민연금 연기수령, 5년 늦추면 얼마?",
           "kind": "homefeed"
         },
         {
-          "text": "국민연금 140만 원과 272만 원, 조기수령·연기수령 갈리는 나이",
+          "text": "국민연금 5년 조기수령 140만 원, 본전 넘기는 76세 8개월",
           "kind": "search"
         },
         {
-          "text": "정상 200만 원 국민연금, 조기수령 5년이면 60만 원이 빠진다",
+          "text": "정상 200만 원 국민연금, 일하면 조기수령 140만 원도 멈춘다",
           "kind": "search"
         }
       ],
@@ -9535,38 +9535,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/npsearly-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 국민연금 · 1년 빨리 받으면 6%씩 깎인다",
-          "alt": "1년 빨리 받으면 6%씩 깎인다"
+          "label": "대표 썸네일 1:1 · 국민연금 · 조기수령 감액률 6%",
+          "alt": "조기수령 감액률 6%"
         },
         {
-          "src": "assets/money/npsearly-body1.jpg?v=120",
+          "src": "assets/money/npsearly-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 1년 빨리 받으면 6%씩 깎인다",
-          "alt": "1년 빨리 받으면 6%씩 깎인다"
+          "label": "본문 이미지 1 · 16:9 · 조기수령 감액률 6%",
+          "alt": "조기수령 감액률 6%"
         },
         {
-          "src": "assets/money/npsearly-body2.jpg?v=120",
+          "src": "assets/money/npsearly-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 200만 원이 140만 원 또는 272만 원이 된다",
-          "alt": "200만 원이 140만 원 또는 272만 원이 된다"
+          "label": "본문 이미지 2 · 16:9 · 조기·연기 실제 수령액",
+          "alt": "조기·연기 실제 수령액"
         },
         {
-          "src": "assets/money/npsearly-body3.jpg?v=120",
+          "src": "assets/money/npsearly-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 76세 8개월과 83세 11개월",
-          "alt": "76세 8개월과 83세 11개월"
+          "label": "본문 이미지 3 · 16:9 · 조기·연기 손익분기 나이",
+          "alt": "조기·연기 손익분기 나이"
         },
         {
-          "src": "assets/money/npsearly-body4.jpg?v=120",
+          "src": "assets/money/npsearly-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 일하면서 받으면 감액될 수 있다",
-          "alt": "일하면서 받으면 감액될 수 있다"
+          "label": "본문 이미지 4 · 16:9 · 일하면 조기연금 정지",
+          "alt": "일하면 조기연금 정지"
         },
         {
-          "src": "assets/money/npsearly-body5.jpg?v=120",
+          "src": "assets/money/npsearly-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 부분 연기와 신청 시점을 챙긴다",
-          "alt": "부분 연기와 신청 시점을 챙긴다"
+          "label": "본문 이미지 5 · 16:9 · 일부만 미루는 부분 연기",
+          "alt": "일부만 미루는 부분 연기"
         }
       ]
     },
@@ -9728,23 +9728,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“3억 세금 1,361만 원” 퇴직연금 10년이면 달라지는 금액",
+          "text": "“408만 원이 그냥 날아가네” 퇴직연금 일시금, 10년 나누면?",
           "kind": "homefeed"
         },
         {
-          "text": "“IRP 넣으면 30% 감면” 퇴직연금 3억, 세금 얼마나 줄어드나",
+          "text": "“한 번에 받으니 세금이 크네” 퇴직연금 IRP 연금수령, 왜?",
           "kind": "homefeed"
         },
         {
-          "text": "“10년이면 408만 원 차이” 퇴직연금 일시금 vs 연금수령",
+          "text": "“IRP 받으니 건보료 그대로” 퇴직연금 연금수령, 세금은?",
           "kind": "homefeed"
         },
         {
-          "text": "퇴직금 3억, 일시금 1,361만 원보다 퇴직연금이 나은 뜻밖의 이유",
+          "text": "퇴직금 3억 일시금 세금 1,361만 원, 10년 나누면 952만 원",
           "kind": "search"
         },
         {
-          "text": "퇴직연금, 연금소득세 3.3~5.5%보다 먼저 볼 퇴직소득세 감면",
+          "text": "퇴직연금 55세와 60일, 놓치면 세금 408만 원 차이 나는 이유",
           "kind": "search"
         }
       ],
@@ -9755,38 +9755,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/retirtax-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 퇴직연금 · 한 번에 받으면 세금이 더 크다",
-          "alt": "한 번에 받으면 세금이 더 크다"
+          "label": "대표 썸네일 1:1 · 퇴직연금 · 일시금이 세금 더 크다",
+          "alt": "일시금이 세금 더 크다"
         },
         {
-          "src": "assets/money/retirtax-body1.jpg?v=120",
+          "src": "assets/money/retirtax-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 한 번에 받으면 세금이 더 크다",
-          "alt": "한 번에 받으면 세금이 더 크다"
+          "label": "본문 이미지 1 · 16:9 · 일시금이 세금 더 크다",
+          "alt": "일시금이 세금 더 크다"
         },
         {
-          "src": "assets/money/retirtax-body2.jpg?v=120",
+          "src": "assets/money/retirtax-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 3억을 10년 만에 받으면 세금이 이렇게 갈린다",
-          "alt": "3억을 10년 만에 받으면 세금이 이렇게 갈린다"
+          "label": "본문 이미지 2 · 16:9 · 3억 퇴직금 세금 차이",
+          "alt": "3억 퇴직금 세금 차이"
         },
         {
-          "src": "assets/money/retirtax-body3.jpg?v=120",
+          "src": "assets/money/retirtax-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 연 125만 원까지가 5.5% 선이다",
-          "alt": "연 125만 원까지가 5.5% 선이다"
+          "label": "본문 이미지 3 · 16:9 · 연금소득세 5.5% 한도",
+          "alt": "연금소득세 5.5% 한도"
         },
         {
-          "src": "assets/money/retirtax-body4.jpg?v=120",
+          "src": "assets/money/retirtax-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 국민연금과 달리 건보료를 안 잡는다",
-          "alt": "국민연금과 달리 건보료를 안 잡는다"
+          "label": "본문 이미지 4 · 16:9 · 사적연금은 건보료 제외",
+          "alt": "사적연금은 건보료 제외"
         },
         {
-          "src": "assets/money/retirtax-body5.jpg?v=120",
+          "src": "assets/money/retirtax-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 55세와 60일, 두 날짜를 기억한다",
-          "alt": "55세와 60일, 두 날짜를 기억한다"
+          "label": "본문 이미지 5 · 16:9 · 55세와 60일 두 날짜",
+          "alt": "55세와 60일 두 날짜"
         }
       ]
     },
@@ -9947,23 +9947,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“1억 줄이면 월 43만 원” 전월세 전환율 5.25% 월세 상한은?",
+          "text": "“금리 오르니 월세도 오르네” 전월세 전환율 5.25%, 월세는?",
           "kind": "homefeed"
         },
         {
-          "text": "“월 100만 원은 상한 밖” 전월세 전환율 5.25%, 초과분은?",
+          "text": "“보증금 줄이니 월세가 이렇게” 전월세 전환율 5.25%, 얼마?",
           "kind": "homefeed"
         },
         {
-          "text": "“전세 3억이 보증금 1억” 전월세 전환율 5.25% 월세는 얼마?",
+          "text": "“100만 원 부르다니 황당” 전월세 전환율 5.25%, 초과분은?",
           "kind": "homefeed"
         },
         {
-          "text": "전세 3억을 보증금 1억으로, 전월세 전환율 5.25%면 월세는?",
-          "kind": "question"
+          "text": "전세 3억 보증금 1억으로 바꾸면 월세 87만 5,000원 나온다",
+          "kind": "search"
         },
         {
-          "text": "전월세 전환율 5.25%인데 월세 100만 원, 6.0%로 넘는 이유",
+          "text": "전월세 전환율 5.25%인데 월세 100만 원, 초과분은 효력 없다",
           "kind": "search"
         }
       ],
@@ -9974,38 +9974,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/jeonwolse-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 전월세 · 전환율은 기준금리에 2%p를 더한 값이다",
-          "alt": "전환율은 기준금리에 2%p를 더한 값이다"
+          "label": "대표 썸네일 1:1 · 전월세 · 기준금리 더하기 2%p",
+          "alt": "기준금리 더하기 2%p"
         },
         {
-          "src": "assets/money/jeonwolse-body1.jpg?v=120",
+          "src": "assets/money/jeonwolse-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 전환율은 기준금리에 2%p를 더한 값이다",
-          "alt": "전환율은 기준금리에 2%p를 더한 값이다"
+          "label": "본문 이미지 1 · 16:9 · 기준금리 더하기 2%p",
+          "alt": "기준금리 더하기 2%p"
         },
         {
-          "src": "assets/money/jeonwolse-body2.jpg?v=120",
+          "src": "assets/money/jeonwolse-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 전세 3억 원을 보증금 1억 원으로 바꾸면",
-          "alt": "전세 3억 원을 보증금 1억 원으로 바꾸면"
+          "label": "본문 이미지 2 · 16:9 · 전세 3억→보증금 1억",
+          "alt": "전세 3억→보증금 1억"
         },
         {
-          "src": "assets/money/jeonwolse-body3.jpg?v=120",
+          "src": "assets/money/jeonwolse-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 월세 100만 원을 부르면 상한을 넘는다",
-          "alt": "월세 100만 원을 부르면 상한을 넘는다"
+          "label": "본문 이미지 3 · 16:9 · 월 100만 원 상한 초과",
+          "alt": "월 100만 원 상한 초과"
         },
         {
-          "src": "assets/money/jeonwolse-body4.jpg?v=120",
+          "src": "assets/money/jeonwolse-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 2027년 1월 14일이 갈림길이다",
-          "alt": "2027년 1월 14일이 갈림길이다"
+          "label": "본문 이미지 4 · 16:9 · 2027년 1월 기준금리",
+          "alt": "2027년 1월 기준금리"
         },
         {
-          "src": "assets/money/jeonwolse-body5.jpg?v=120",
+          "src": "assets/money/jeonwolse-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 5% 갱신 상한과 전환율은 다른 제도다",
-          "alt": "5% 갱신 상한과 전환율은 다른 제도다"
+          "label": "본문 이미지 5 · 16:9 · 갱신 5%와 전환율 차이",
+          "alt": "갱신 5%와 전환율 차이"
         }
       ]
     },
@@ -10167,23 +10167,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“4년이면 240만 원” 장기수선충당금 이사 가기 전 챙길 돈",
+          "text": "“이사 가고도 몰랐네요” 장기수선충당금 240만 원 돌려받는 법",
           "kind": "homefeed"
         },
         {
-          "text": "“집주인이 내야 할 돈” 장기수선충당금 세입자가 대신 냈다면?",
+          "text": "“집주인 돈을 내가 냈네” 장기수선충당금 240만 원 돌려받나?",
           "kind": "homefeed"
         },
         {
-          "text": "“관리비 속에 숨어 있던 돈” 장기수선충당금 이사 때 돌려받는다",
+          "text": "“관리비에 숨은 돈을 찾았다” 장기수선충당금 반환, 어디서 확인?",
           "kind": "homefeed"
         },
         {
-          "text": "월 5만 원 장기수선충당금, 4년 240만 원이 사라지는 이유",
+          "text": "장기수선충당금 월 5만 원, 4년이면 240만 원 사라지는 이유",
           "kind": "search"
         },
         {
-          "text": "장기수선충당금 납부확인서 한 장, 이사 정산에서 240만 원 갈린다",
+          "text": "장기수선충당금 납부확인서 한 장, 이사 정산 240만 원 가른다",
           "kind": "search"
         }
       ],
@@ -10194,38 +10194,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/longrepair-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 주거 · 집주인이 내야 할 돈을 세입자가 낸다",
-          "alt": "집주인이 내야 할 돈을 세입자가 낸다"
+          "label": "대표 썸네일 1:1 · 주거 · 세입자가 대신 낸 충당금",
+          "alt": "세입자가 대신 낸 충당금"
         },
         {
-          "src": "assets/money/longrepair-body1.jpg?v=120",
+          "src": "assets/money/longrepair-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 집주인이 내야 할 돈을 세입자가 낸다",
-          "alt": "집주인이 내야 할 돈을 세입자가 낸다"
+          "label": "본문 이미지 1 · 16:9 · 세입자가 대신 낸 충당금",
+          "alt": "세입자가 대신 낸 충당금"
         },
         {
-          "src": "assets/money/longrepair-body2.jpg?v=120",
+          "src": "assets/money/longrepair-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 월 5만 원이면 4년에 240만 원이다",
-          "alt": "월 5만 원이면 4년에 240만 원이다"
+          "label": "본문 이미지 2 · 16:9 · 4년이면 240만 원",
+          "alt": "4년이면 240만 원"
         },
         {
-          "src": "assets/money/longrepair-body3.jpg?v=120",
+          "src": "assets/money/longrepair-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 고지서에서 장기수선충당금만 더한다",
-          "alt": "고지서에서 장기수선충당금만 더한다"
+          "label": "본문 이미지 3 · 16:9 · 장기수선충당금만 더한다",
+          "alt": "장기수선충당금만 더한다"
         },
         {
-          "src": "assets/money/longrepair-body4.jpg?v=120",
+          "src": "assets/money/longrepair-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 납부확인서는 관리사무소가 바로 준다",
-          "alt": "납부확인서는 관리사무소가 바로 준다"
+          "label": "본문 이미지 4 · 16:9 · 납부확인서 바로 발급",
+          "alt": "납부확인서 바로 발급"
         },
         {
-          "src": "assets/money/longrepair-body5.jpg?v=120",
+          "src": "assets/money/longrepair-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 임대주택 임차인과 특약은 다르다",
-          "alt": "임대주택 임차인과 특약은 다르다"
+          "label": "본문 이미지 5 · 16:9 · 임대주택은 반환 대상 제외",
+          "alt": "임대주택은 반환 대상 제외"
         }
       ]
     },
@@ -10391,23 +10391,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“2,000만 원까지 0원” 건강보험 피부양자 1만 원의 경계",
+          "text": "“부모님 건보료 0원이라더니” 피부양자 소득 2,000만 원 경계",
           "kind": "homefeed"
         },
         {
-          "text": "“2,001만 원이면 상실” 건강보험 피부양자 월 6만 7,830원",
+          "text": "“1만 원 차이로 뒷목 잡겠네” 피부양자 2,001만 원 자격 상실",
           "kind": "homefeed"
         },
         {
-          "text": "“공적연금 100%와 50%” 건강보험 피부양자 소득 판정의 함정",
+          "text": "“연금은 전액, 보험료는 절반” 피부양자 소득 판정, 왜 다르나?",
           "kind": "homefeed"
         },
         {
-          "text": "부모님 국민연금 연 2,000만 원, 건강보험 피부양자 0원의 조건",
+          "text": "부모님 국민연금 2,000만 원, 피부양자 0원과 2,001만 원",
           "kind": "search"
         },
         {
-          "text": "건강보험 피부양자 재산 5.4억, 소득 2,000만 원의 함정",
+          "text": "건강보험 피부양자 재산 5.4억 넘으면 소득 1,000만 원 기준",
           "kind": "search"
         }
       ],
@@ -10418,38 +10418,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/pibu-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 건강보험 · 2,000만 원과 2,001만 원 사이",
-          "alt": "2,000만 원과 2,001만 원 사이"
+          "label": "대표 썸네일 1:1 · 건강보험 · 2,000만 원 자격 경계",
+          "alt": "2,000만 원 자격 경계"
         },
         {
-          "src": "assets/money/pibu-body1.jpg?v=120",
+          "src": "assets/money/pibu-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 2,000만 원과 2,001만 원 사이",
-          "alt": "2,000만 원과 2,001만 원 사이"
+          "label": "본문 이미지 1 · 16:9 · 2,000만 원 자격 경계",
+          "alt": "2,000만 원 자격 경계"
         },
         {
-          "src": "assets/money/pibu-body2.jpg?v=120",
+          "src": "assets/money/pibu-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 소득은 전액, 보험료는 절반만 본다",
-          "alt": "소득은 전액, 보험료는 절반만 본다"
+          "label": "본문 이미지 2 · 16:9 · 소득 전액·보험료 절반",
+          "alt": "소득 전액·보험료 절반"
         },
         {
-          "src": "assets/money/pibu-body3.jpg?v=120",
+          "src": "assets/money/pibu-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 재산이 5.4억 원을 넘으면 선이 내려간다",
-          "alt": "재산이 5.4억 원을 넘으면 선이 내려간다"
+          "label": "본문 이미지 3 · 16:9 · 재산 5.4억이 기준선",
+          "alt": "재산 5.4억이 기준선"
         },
         {
-          "src": "assets/money/pibu-body4.jpg?v=120",
+          "src": "assets/money/pibu-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 90일 안에 신고하면 소급된다",
-          "alt": "90일 안에 신고하면 소급된다"
+          "label": "본문 이미지 4 · 16:9 · 90일 안 신고 소급 적용",
+          "alt": "90일 안 신고 소급 적용"
         },
         {
-          "src": "assets/money/pibu-body5.jpg?v=120",
+          "src": "assets/money/pibu-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 부부는 둘 다 통과해야 한다",
-          "alt": "부부는 둘 다 통과해야 한다"
+          "label": "본문 이미지 5 · 16:9 · 부부 둘 다 통과해야",
+          "alt": "부부 둘 다 통과해야"
         }
       ]
     },
@@ -10614,23 +10614,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“원금 1억 꽉 채웠더니” 예금자보호 밖 400만 원, 연 4% 함정",
+          "text": "“1억 맡겼더니 이자가 밖” 예금자보호 1억, 400만 원 보호 밖",
           "kind": "homefeed"
         },
         {
-          "text": "“1억 맡기면 400만 원 밖” 예금자보호 이자 포함, 안전 원금은?",
+          "text": "“한 은행에 뒀다가 아차” 예금자보호 1억, 계좌 쪼개도 합산",
           "kind": "homefeed"
         },
         {
-          "text": "“연 4%면 9,615만 원” 예금자보호 1억, 원금 얼마가 안전선?",
+          "text": "“원금 1억 꽉 채웠더니” 예금자보호 1억, 안전 원금은 얼마?",
           "kind": "homefeed"
         },
         {
-          "text": "정기예금 1억 연 4%, 예금자보호가 400만 원을 잘라내는 이유",
+          "text": "정기예금 1억 연 4%, 이자 400만 원은 예금자보호 밖이다",
           "kind": "search"
         },
         {
-          "text": "예금자보호 1억, 한 은행 3개 계좌로 나눠도 합산되는 뜻밖의 이유",
+          "text": "예금자보호 1억, 같은 은행 3개 계좌로 나눠도 합산되는 이유",
           "kind": "search"
         }
       ],
@@ -10641,38 +10641,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/depoprot-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 금융 · 1억 원을 꽉 채우면 이자 400만 원은 밖이다",
-          "alt": "1억 원을 꽉 채우면 이자 400만 원은 밖이다"
+          "label": "대표 썸네일 1:1 · 금융 · 원금 1억과 이자의 함정",
+          "alt": "원금 1억과 이자의 함정"
         },
         {
-          "src": "assets/money/depoprot-body1.jpg?v=120",
+          "src": "assets/money/depoprot-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 1억 원을 꽉 채우면 이자 400만 원은 밖이다",
-          "alt": "1억 원을 꽉 채우면 이자 400만 원은 밖이다"
+          "label": "본문 이미지 1 · 16:9 · 원금 1억과 이자의 함정",
+          "alt": "원금 1억과 이자의 함정"
         },
         {
-          "src": "assets/money/depoprot-body2.jpg?v=120",
+          "src": "assets/money/depoprot-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 안전 원금은 1억 원을 이자율로 나눈 값이다",
-          "alt": "안전 원금은 1억 원을 이자율로 나눈 값이다"
+          "label": "본문 이미지 2 · 16:9 · 이자 포함 1억 안전선",
+          "alt": "이자 포함 1억 안전선"
         },
         {
-          "src": "assets/money/depoprot-body3.jpg?v=120",
+          "src": "assets/money/depoprot-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 같은 은행 계좌는 모두 합쳐 1억 원이다",
-          "alt": "같은 은행 계좌는 모두 합쳐 1억 원이다"
+          "label": "본문 이미지 3 · 16:9 · 같은 은행은 모두 합산",
+          "alt": "같은 은행은 모두 합산"
         },
         {
-          "src": "assets/money/depoprot-body4.jpg?v=120",
+          "src": "assets/money/depoprot-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 퇴직연금과 연금저축은 한도가 따로다",
-          "alt": "퇴직연금과 연금저축은 한도가 따로다"
+          "label": "본문 이미지 4 · 16:9 · 퇴직연금·연금저축 별도",
+          "alt": "퇴직연금·연금저축 별도"
         },
         {
-          "src": "assets/money/depoprot-body5.jpg?v=120",
+          "src": "assets/money/depoprot-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 펀드와 CMA는 보호되지 않는다",
-          "alt": "펀드와 CMA는 보호되지 않는다"
+          "label": "본문 이미지 5 · 16:9 · 펀드와 CMA 보호 제외",
+          "alt": "펀드와 CMA 보호 제외"
         }
       ]
     },
@@ -10837,23 +10837,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“2년 넣으면 600만 원” 주택청약종합저축 이자 얼마 붙나?",
+          "text": "“10만 원만 넣었다가” 주택청약 25만 원 인정액, 2년 차이",
           "kind": "homefeed"
         },
         {
-          "text": "“2년이면 600만 원” 청약통장 25만 원, 이자 19.4만 원뿐",
+          "text": "“2년 넣어도 이자 19만 원” 주택청약, 그래도 넣는 이유?",
           "kind": "homefeed"
         },
         {
-          "text": "“10만 원이면 240만 원” 주택청약종합저축 1순위가 멀어지는 이유",
+          "text": "“1순위인 줄 알았더니” 월 10만 원과 25만 원, 인정액 2.5배",
           "kind": "homefeed"
         },
         {
-          "text": "청약통장 25만 원 2년, 600만 원 인정돼도 1순위는 왜?",
-          "kind": "question"
+          "text": "주택청약종합저축 10만 원과 25만 원, 2년 인정액 2.5배",
+          "kind": "search"
         },
         {
-          "text": "청약통장 금리 3.1%, 소득공제 120만 원의 5년 해지 함정",
+          "text": "청약통장 소득공제 120만 원, 5년 안에 해지하면 6.6% 추징",
           "kind": "search"
         }
       ],
@@ -10864,38 +10864,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/cheongyak-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 청약 · 월 10만 원과 25만 원은 인정액이 2.5배 차이다",
-          "alt": "월 10만 원과 25만 원은 인정액이 2.5배 차이다"
+          "label": "대표 썸네일 1:1 · 청약 · 10만·25만 인정액 차이",
+          "alt": "10만·25만 인정액 차이"
         },
         {
-          "src": "assets/money/cheongyak-body1.jpg?v=120",
+          "src": "assets/money/cheongyak-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 월 10만 원과 25만 원은 인정액이 2.5배 차이다",
-          "alt": "월 10만 원과 25만 원은 인정액이 2.5배 차이다"
+          "label": "본문 이미지 1 · 16:9 · 10만·25만 인정액 차이",
+          "alt": "10만·25만 인정액 차이"
         },
         {
-          "src": "assets/money/cheongyak-body2.jpg?v=120",
+          "src": "assets/money/cheongyak-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 월 25만 원이면 2년에 600만 원이 인정된다",
-          "alt": "월 25만 원이면 2년에 600만 원이 인정된다"
+          "label": "본문 이미지 2 · 16:9 · 2년이면 600만 원",
+          "alt": "2년이면 600만 원"
         },
         {
-          "src": "assets/money/cheongyak-body3.jpg?v=120",
+          "src": "assets/money/cheongyak-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 2년을 넘기면 금리가 3.1%로 올라간다",
-          "alt": "2년을 넘기면 금리가 3.1%로 올라간다"
+          "label": "본문 이미지 3 · 16:9 · 2년 넘으면 금리 3.1%",
+          "alt": "2년 넘으면 금리 3.1%"
         },
         {
-          "src": "assets/money/cheongyak-body4.jpg?v=120",
+          "src": "assets/money/cheongyak-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 소득공제 120만 원과 5년 함정",
-          "alt": "소득공제 120만 원과 5년 함정"
+          "label": "본문 이미지 4 · 16:9 · 소득공제 최대 120만 원",
+          "alt": "소득공제 최대 120만 원"
         },
         {
-          "src": "assets/money/cheongyak-body5.jpg?v=120",
+          "src": "assets/money/cheongyak-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 청년은 4.5% 통장으로 갈아탈 수 있다",
-          "alt": "청년은 4.5% 통장으로 갈아탈 수 있다"
+          "label": "본문 이미지 5 · 16:9 · 청년 4.5% 통장 전환",
+          "alt": "청년 4.5% 통장 전환"
         }
       ]
     },
@@ -11060,23 +11060,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“1,000만이 500만 원” 2026 운전자보험 변호사비, 반값?",
+          "text": "“변호사비 반만 나온다니 황당” 2026 운전자보험, 내 계약은?",
           "kind": "homefeed"
         },
         {
-          "text": "“새 계약만 자기부담 50%” 2026 운전자보험, 기존 계약은?",
+          "text": "“기존 계약은 그대로라 다행” 운전자보험 변호사비, 갱신하면?",
           "kind": "homefeed"
         },
         {
-          "text": "“500만 써도 250만 원” 2026 운전자보험 변호사비 보장",
+          "text": "“사고 나니 절반만 보상” 운전자보험 변호사비 50% 적용 조건",
           "kind": "homefeed"
         },
         {
-          "text": "2026 운전자보험 변호사비, 1,000만 원이 500만 원만 나온다",
+          "text": "2026 운전자보험 변호사비, 1,000만 원 쓰면 500만 원",
           "kind": "search"
         },
         {
-          "text": "운전자보험 갱신 전, 자기부담 50%보다 먼저 볼 내 계약 약관",
+          "text": "운전자보험 갱신 전 확인할 것, 기존 계약 약관은 그대로 유지된다",
           "kind": "search"
         }
       ],
@@ -11087,38 +11087,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/driverins-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 보험 · 자동차보험이 안 주는 형사 비용을 덮는다",
-          "alt": "자동차보험이 안 주는 형사 비용을 덮는다"
+          "label": "대표 썸네일 1:1 · 보험 · 자동차보험 밖 형사비용",
+          "alt": "자동차보험 밖 형사비용"
         },
         {
-          "src": "assets/money/driverins-body1.jpg?v=120",
+          "src": "assets/money/driverins-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 자동차보험이 안 주는 형사 비용을 덮는다",
-          "alt": "자동차보험이 안 주는 형사 비용을 덮는다"
+          "label": "본문 이미지 1 · 16:9 · 자동차보험 밖 형사비용",
+          "alt": "자동차보험 밖 형사비용"
         },
         {
-          "src": "assets/money/driverins-body2.jpg?v=120",
+          "src": "assets/money/driverins-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 세 가지 담보만 알면 된다",
-          "alt": "세 가지 담보만 알면 된다"
+          "label": "본문 이미지 2 · 16:9 · 운전자보험 3대 담보",
+          "alt": "운전자보험 3대 담보"
         },
         {
-          "src": "assets/money/driverins-body3.jpg?v=120",
+          "src": "assets/money/driverins-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 변호사비 1,000만 원이면 500만 원만 나온다",
-          "alt": "변호사비 1,000만 원이면 500만 원만 나온다"
+          "label": "본문 이미지 3 · 16:9 · 변호사비 절반만 나온다",
+          "alt": "변호사비 절반만 나온다"
         },
         {
-          "src": "assets/money/driverins-body4.jpg?v=120",
+          "src": "assets/money/driverins-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 이미 들어 둔 계약은 약관이 그대로다",
-          "alt": "이미 들어 둔 계약은 약관이 그대로다"
+          "label": "본문 이미지 4 · 16:9 · 기존 계약은 약관 그대로",
+          "alt": "기존 계약은 약관 그대로"
         },
         {
-          "src": "assets/money/driverins-body5.jpg?v=120",
+          "src": "assets/money/driverins-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 음주와 무면허는 어떤 담보도 안 된다",
-          "alt": "음주와 무면허는 어떤 담보도 안 된다"
+          "label": "본문 이미지 5 · 16:9 · 음주·무면허는 보장 제외",
+          "alt": "음주·무면허는 보장 제외"
         }
       ]
     },
@@ -11294,23 +11294,23 @@ window.TOPICS_DATA = {
       ],
       "titles": [
         {
-          "text": "“성년 자녀 5,000만 원” 증여세 0원의 조건, 1억 원이면?",
+          "text": "“5천만 원은 0원이라더니” 자녀 증여세, 1억 원이면 485만 원",
           "kind": "homefeed"
         },
         {
-          "text": "“1억 원이면 485만 원” 자녀 증여세, 혼인·출산 공제로 0원?",
+          "text": "“혼인·출산 공제 몰랐다” 자녀 증여세 1억, 485만 원을 0원으로",
           "kind": "homefeed"
         },
         {
-          "text": "“1억 5천만 원까지 0원” 증여세 면제 한도, 혼인·출산 공제 조건",
+          "text": "“1억 5천만 원까지 0원” 증여세 혼인·출산 공제, 평생 한 번",
           "kind": "homefeed"
         },
         {
-          "text": "성년 자녀 증여세, 5,000만 원은 0원 1억 원은 485만 원",
+          "text": "성년 자녀 증여세 5,000만 원은 0원, 1억 원은 485만 원",
           "kind": "search"
         },
         {
-          "text": "자녀 증여세 1억, 혼인·출산 공제 놓치면 485만 원 더 낸다",
+          "text": "자녀 증여세 1억, 혼인·출산 공제 놓치면 485만 원 더 내는 이유",
           "kind": "search"
         }
       ],
@@ -11321,38 +11321,38 @@ window.TOPICS_DATA = {
         {
           "src": "assets/money/giftax-thumb.jpg?v=120",
           "role": "thumb",
-          "label": "대표 썸네일 1:1 · 세금 · 자녀에게 주는 5,000만 원까지가 기본 한도다",
-          "alt": "자녀에게 주는 5,000만 원까지가 기본 한도다"
+          "label": "대표 썸네일 1:1 · 세금 · 기본 면제 한도 5천만",
+          "alt": "기본 면제 한도 5천만"
         },
         {
-          "src": "assets/money/giftax-body1.jpg?v=120",
+          "src": "assets/money/giftax-body1.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 1 · 16:9 · 자녀에게 주는 5,000만 원까지가 기본 한도다",
-          "alt": "자녀에게 주는 5,000만 원까지가 기본 한도다"
+          "label": "본문 이미지 1 · 16:9 · 기본 면제 한도 5천만",
+          "alt": "기본 면제 한도 5천만"
         },
         {
-          "src": "assets/money/giftax-body2.jpg?v=120",
+          "src": "assets/money/giftax-body2.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 2 · 16:9 · 1억 원이면 485만 원, 혼인·출산이면 0원",
-          "alt": "1억 원이면 485만 원, 혼인·출산이면 0원"
+          "label": "본문 이미지 2 · 16:9 · 1억 증여세 485만 원",
+          "alt": "1억 증여세 485만 원"
         },
         {
-          "src": "assets/money/giftax-body3.jpg?v=120",
+          "src": "assets/money/giftax-body3.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 3 · 16:9 · 혼인·출산 공제는 평생 1억 원 한 번이다",
-          "alt": "혼인·출산 공제는 평생 1억 원 한 번이다"
+          "label": "본문 이미지 3 · 16:9 · 혼인·출산 공제 평생 1억",
+          "alt": "혼인·출산 공제 평생 1억"
         },
         {
-          "src": "assets/money/giftax-body4.jpg?v=120",
+          "src": "assets/money/giftax-body4.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 4 · 16:9 · 10년을 합산하고 신고는 3개월 안에",
-          "alt": "10년을 합산하고 신고는 3개월 안에"
+          "label": "본문 이미지 4 · 16:9 · 10년 합산·3개월 신고",
+          "alt": "10년 합산·3개월 신고"
         },
         {
-          "src": "assets/money/giftax-body5.jpg?v=120",
+          "src": "assets/money/giftax-body5.jpg?v=124",
           "role": "body",
-          "label": "본문 이미지 5 · 16:9 · 모르고 넘기면 20% 가산세가 붙는다",
-          "alt": "모르고 넘기면 20% 가산세가 붙는다"
+          "label": "본문 이미지 5 · 16:9 · 늦으면 20% 가산세",
+          "alt": "늦으면 20% 가산세"
         }
       ]
     }
