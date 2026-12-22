@@ -780,7 +780,34 @@
       tbtn.addEventListener('click', function () {
         var lines = [t.table.head.join('\t')];
         t.table.rows.forEach(function (row) { lines.push(row.join('\t')); });
-        copyText(lines.join('\n'), tbtn);
+        var plain = lines.join('\n');
+        // 서식 없는 순수 구조 HTML 표(인라인 스타일 없음) — 네이버 스마트에디터 ONE이 기본 표 스타일 그대로 붙여넣도록
+        var html = '<table><thead><tr>'
+          + t.table.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('')
+          + '</tr></thead><tbody>'
+          + t.table.rows.map(function (row) {
+              return '<tr>' + row.map(function (cell) { return '<td>' + esc(cell) + '</td>'; }).join('') + '</tr>';
+            }).join('')
+          + '</tbody></table>';
+        var done = function (ok) {
+          toast(ok ? '복사했어요 · 붙여넣기 하세요' : '복사가 안 됐어요. 길게 눌러 복사해 주세요');
+          if (ok) {
+            var old = tbtn.textContent;
+            tbtn.textContent = '복사됨 ✓';
+            setTimeout(function () { tbtn.textContent = old; }, 1400);
+          }
+        };
+        if (navigator.clipboard && navigator.clipboard.write && window.ClipboardItem && window.isSecureContext) {
+          try {
+            var item = new ClipboardItem({
+              'text/html': new Blob([html], { type: 'text/html' }),
+              'text/plain': new Blob([plain], { type: 'text/plain' })
+            });
+            navigator.clipboard.write([item]).then(function () { done(true); }, function () { copyText(plain, tbtn); });
+            return;
+          } catch (e) {}
+        }
+        copyText(plain, tbtn);
       });
       card.appendChild(tbtn);
     }
