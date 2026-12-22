@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-22T14:07:00+09:00",
+  "updated": "2026-12-22T14:22:09+09:00",
   "label": "2026년 12월 셋째 주",
-  "version": 125,
+  "version": 126,
   "blogs": [
     {
       "id": "drama",
@@ -9309,13 +9309,13 @@
           "alt": "출생연도별 퇴직 나이"
         },
         {
-          "src": "assets/money/retire65-body2.jpg?v=124",
+          "src": "assets/money/retire65-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 정년과 연금의 5년 공백",
           "alt": "정년과 연금의 5년 공백"
         },
         {
-          "src": "assets/money/retire65-body3.jpg?v=124",
+          "src": "assets/money/retire65-body3.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 3 · 16:9 · 퇴직 후 5년 소득 공백",
           "alt": "퇴직 후 5년 소득 공백"
@@ -9539,13 +9539,13 @@
           "alt": "조기수령 감액률 6%"
         },
         {
-          "src": "assets/money/npsearly-body1.jpg?v=124",
+          "src": "assets/money/npsearly-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 조기수령 감액률 6%",
           "alt": "조기수령 감액률 6%"
         },
         {
-          "src": "assets/money/npsearly-body2.jpg?v=124",
+          "src": "assets/money/npsearly-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 조기·연기 실제 수령액",
           "alt": "조기·연기 실제 수령액"
@@ -9563,7 +9563,7 @@
           "alt": "일하면 조기연금 정지"
         },
         {
-          "src": "assets/money/npsearly-body5.jpg?v=124",
+          "src": "assets/money/npsearly-body5.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 일부만 미루는 부분 연기",
           "alt": "일부만 미루는 부분 연기"
@@ -9759,31 +9759,31 @@
           "alt": "일시금이 세금 더 크다"
         },
         {
-          "src": "assets/money/retirtax-body1.jpg?v=124",
+          "src": "assets/money/retirtax-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 일시금이 세금 더 크다",
           "alt": "일시금이 세금 더 크다"
         },
         {
-          "src": "assets/money/retirtax-body2.jpg?v=124",
+          "src": "assets/money/retirtax-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 3억 퇴직금 세금 차이",
           "alt": "3억 퇴직금 세금 차이"
         },
         {
-          "src": "assets/money/retirtax-body3.jpg?v=124",
+          "src": "assets/money/retirtax-body3.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 3 · 16:9 · 연금소득세 5.5% 한도",
           "alt": "연금소득세 5.5% 한도"
         },
         {
-          "src": "assets/money/retirtax-body4.jpg?v=124",
+          "src": "assets/money/retirtax-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 사적연금은 건보료 제외",
           "alt": "사적연금은 건보료 제외"
         },
         {
-          "src": "assets/money/retirtax-body5.jpg?v=124",
+          "src": "assets/money/retirtax-body5.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 55세와 60일 두 날짜",
           "alt": "55세와 60일 두 날짜"
@@ -9978,25 +9978,25 @@
           "alt": "기준금리 더하기 2%p"
         },
         {
-          "src": "assets/money/jeonwolse-body1.jpg?v=124",
+          "src": "assets/money/jeonwolse-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 기준금리 더하기 2%p",
           "alt": "기준금리 더하기 2%p"
         },
         {
-          "src": "assets/money/jeonwolse-body2.jpg?v=124",
+          "src": "assets/money/jeonwolse-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 전세 3억→보증금 1억",
           "alt": "전세 3억→보증금 1억"
         },
         {
-          "src": "assets/money/jeonwolse-body3.jpg?v=124",
+          "src": "assets/money/jeonwolse-body3.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 3 · 16:9 · 월 100만 원 상한 초과",
           "alt": "월 100만 원 상한 초과"
         },
         {
-          "src": "assets/money/jeonwolse-body4.jpg?v=124",
+          "src": "assets/money/jeonwolse-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 2027년 1월 기준금리",
           "alt": "2027년 1월 기준금리"
@@ -10198,7 +10198,7 @@
           "alt": "세입자가 대신 낸 충당금"
         },
         {
-          "src": "assets/money/longrepair-body1.jpg?v=124",
+          "src": "assets/money/longrepair-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 세입자가 대신 낸 충당금",
           "alt": "세입자가 대신 낸 충당금"
@@ -10210,13 +10210,13 @@
           "alt": "4년이면 240만 원"
         },
         {
-          "src": "assets/money/longrepair-body3.jpg?v=124",
+          "src": "assets/money/longrepair-body3.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 3 · 16:9 · 장기수선충당금만 더한다",
           "alt": "장기수선충당금만 더한다"
         },
         {
-          "src": "assets/money/longrepair-body4.jpg?v=124",
+          "src": "assets/money/longrepair-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 납부확인서 바로 발급",
           "alt": "납부확인서 바로 발급"
@@ -10422,13 +10422,13 @@
           "alt": "2,000만 원 자격 경계"
         },
         {
-          "src": "assets/money/pibu-body1.jpg?v=124",
+          "src": "assets/money/pibu-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 2,000만 원 자격 경계",
           "alt": "2,000만 원 자격 경계"
         },
         {
-          "src": "assets/money/pibu-body2.jpg?v=124",
+          "src": "assets/money/pibu-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 소득 전액·보험료 절반",
           "alt": "소득 전액·보험료 절반"
@@ -10440,13 +10440,13 @@
           "alt": "재산 5.4억이 기준선"
         },
         {
-          "src": "assets/money/pibu-body4.jpg?v=124",
+          "src": "assets/money/pibu-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 90일 안 신고 소급 적용",
           "alt": "90일 안 신고 소급 적용"
         },
         {
-          "src": "assets/money/pibu-body5.jpg?v=124",
+          "src": "assets/money/pibu-body5.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 부부 둘 다 통과해야",
           "alt": "부부 둘 다 통과해야"
@@ -10645,25 +10645,25 @@
           "alt": "원금 1억과 이자의 함정"
         },
         {
-          "src": "assets/money/depoprot-body1.jpg?v=124",
+          "src": "assets/money/depoprot-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 원금 1억과 이자의 함정",
           "alt": "원금 1억과 이자의 함정"
         },
         {
-          "src": "assets/money/depoprot-body2.jpg?v=124",
+          "src": "assets/money/depoprot-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 이자 포함 1억 안전선",
           "alt": "이자 포함 1억 안전선"
         },
         {
-          "src": "assets/money/depoprot-body3.jpg?v=124",
+          "src": "assets/money/depoprot-body3.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 3 · 16:9 · 같은 은행은 모두 합산",
           "alt": "같은 은행은 모두 합산"
         },
         {
-          "src": "assets/money/depoprot-body4.jpg?v=124",
+          "src": "assets/money/depoprot-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 퇴직연금·연금저축 별도",
           "alt": "퇴직연금·연금저축 별도"
@@ -10868,25 +10868,25 @@
           "alt": "10만·25만 인정액 차이"
         },
         {
-          "src": "assets/money/cheongyak-body1.jpg?v=124",
+          "src": "assets/money/cheongyak-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 10만·25만 인정액 차이",
           "alt": "10만·25만 인정액 차이"
         },
         {
-          "src": "assets/money/cheongyak-body2.jpg?v=124",
+          "src": "assets/money/cheongyak-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 2년이면 600만 원",
           "alt": "2년이면 600만 원"
         },
         {
-          "src": "assets/money/cheongyak-body3.jpg?v=124",
+          "src": "assets/money/cheongyak-body3.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 3 · 16:9 · 2년 넘으면 금리 3.1%",
           "alt": "2년 넘으면 금리 3.1%"
         },
         {
-          "src": "assets/money/cheongyak-body4.jpg?v=124",
+          "src": "assets/money/cheongyak-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 소득공제 최대 120만 원",
           "alt": "소득공제 최대 120만 원"
@@ -11097,7 +11097,7 @@
           "alt": "자동차보험 밖 형사비용"
         },
         {
-          "src": "assets/money/driverins-body2.jpg?v=124",
+          "src": "assets/money/driverins-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 운전자보험 3대 담보",
           "alt": "운전자보험 3대 담보"
@@ -11109,13 +11109,13 @@
           "alt": "변호사비 절반만 나온다"
         },
         {
-          "src": "assets/money/driverins-body4.jpg?v=124",
+          "src": "assets/money/driverins-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 기존 계약은 약관 그대로",
           "alt": "기존 계약은 약관 그대로"
         },
         {
-          "src": "assets/money/driverins-body5.jpg?v=124",
+          "src": "assets/money/driverins-body5.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 음주·무면허는 보장 제외",
           "alt": "음주·무면허는 보장 제외"
@@ -11325,13 +11325,13 @@
           "alt": "기본 면제 한도 5천만"
         },
         {
-          "src": "assets/money/giftax-body1.jpg?v=124",
+          "src": "assets/money/giftax-body1.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 1 · 16:9 · 기본 면제 한도 5천만",
           "alt": "기본 면제 한도 5천만"
         },
         {
-          "src": "assets/money/giftax-body2.jpg?v=124",
+          "src": "assets/money/giftax-body2.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 1억 증여세 485만 원",
           "alt": "1억 증여세 485만 원"
@@ -11343,13 +11343,13 @@
           "alt": "혼인·출산 공제 평생 1억"
         },
         {
-          "src": "assets/money/giftax-body4.jpg?v=124",
+          "src": "assets/money/giftax-body4.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 4 · 16:9 · 10년 합산·3개월 신고",
           "alt": "10년 합산·3개월 신고"
         },
         {
-          "src": "assets/money/giftax-body5.jpg?v=124",
+          "src": "assets/money/giftax-body5.jpg?v=126",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 늦으면 20% 가산세",
           "alt": "늦으면 20% 가산세"
