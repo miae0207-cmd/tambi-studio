@@ -781,12 +781,17 @@
         var lines = [t.table.head.join('\t')];
         t.table.rows.forEach(function (row) { lines.push(row.join('\t')); });
         var plain = lines.join('\n');
-        // 서식 없는 순수 구조 HTML 표(인라인 스타일 없음) — 네이버 스마트에디터 ONE이 기본 표 스타일 그대로 붙여넣도록
-        var html = '<table><thead><tr>'
-          + t.table.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('')
+        // 네이버 스마트에디터 ONE은 border·border-collapse 인라인 스타일이 없는 bare <table>을 평문으로 뭉갠다.
+        // 테두리 인라인 스타일만 넣고 font-family·font-size·color는 넣지 않는다(네이버 기본 글꼴 유지).
+        var html = '<meta charset="utf-8"><table border="1" style="border-collapse:collapse;width:100%;"><thead><tr>'
+          + t.table.head.map(function (h) {
+              return '<th style="border:1px solid #d1d5db;background:#f5f6f8;padding:8px 10px;text-align:center;">' + esc(h) + '</th>';
+            }).join('')
           + '</tr></thead><tbody>'
           + t.table.rows.map(function (row) {
-              return '<tr>' + row.map(function (cell) { return '<td>' + esc(cell) + '</td>'; }).join('') + '</tr>';
+              return '<tr>' + row.map(function (cell, ci) {
+                return '<td style="border:1px solid #d1d5db;padding:8px 10px;text-align:' + (ci === 0 ? 'left' : 'center') + ';">' + esc(cell) + '</td>';
+              }).join('') + '</tr>';
             }).join('')
           + '</tbody></table>';
         var done = function (ok) {
@@ -797,17 +802,39 @@
             setTimeout(function () { tbtn.textContent = old; }, 1400);
           }
         };
+        // 2차 fallback: ClipboardItem이 실패/미지원이면 숨은 div의 HTML 표를 execCommand('copy')로 복사
+        var copyHtmlExec = function () {
+          var holder = document.createElement('div');
+          holder.innerHTML = html.replace(/^<meta charset="utf-8">/, '');
+          holder.style.position = 'fixed';
+          holder.style.left = '-9999px';
+          holder.style.top = '0';
+          holder.style.opacity = '0';
+          holder.style.pointerEvents = 'none';
+          document.body.appendChild(holder);
+          var ok = false;
+          var sel = window.getSelection ? window.getSelection() : null;
+          try {
+            var range = document.createRange();
+            range.selectNodeContents(holder);
+            if (sel) { sel.removeAllRanges(); sel.addRange(range); }
+            ok = document.execCommand('copy');
+          } catch (e) { ok = false; }
+          try { if (sel) sel.removeAllRanges(); } catch (e) {}
+          if (holder.parentNode) holder.parentNode.removeChild(holder);
+          if (ok) done(true); else copyText(plain, tbtn);
+        };
         if (navigator.clipboard && navigator.clipboard.write && window.ClipboardItem && window.isSecureContext) {
           try {
             var item = new ClipboardItem({
               'text/html': new Blob([html], { type: 'text/html' }),
               'text/plain': new Blob([plain], { type: 'text/plain' })
             });
-            navigator.clipboard.write([item]).then(function () { done(true); }, function () { copyText(plain, tbtn); });
+            navigator.clipboard.write([item]).then(function () { done(true); }, copyHtmlExec);
             return;
           } catch (e) {}
         }
-        copyText(plain, tbtn);
+        copyHtmlExec();
       });
       card.appendChild(tbtn);
     }
