@@ -1,7 +1,7 @@
 window.TOPICS_DATA = {
-  "updated": "2026-12-22T12:15:22+09:00",
+  "updated": "2026-12-22T12:18:34+09:00",
   "label": "2026년 12월 셋째 주",
-  "version": 121,
+  "version": 122,
   "blogs": [
     {
       "id": "drama",
@@ -9273,15 +9273,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“1968년생부터 61세” 65세 정년연장 퇴직 나이 달라지는 이유",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“1972년생은 65세까지” 정년연장 법안대로면 내 퇴직 나이는?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“60세 퇴직 후 5년 공백” 65세 정년연장 국민연금은 언제?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "60세 퇴직과 65세 연금 사이, 65세 정년연장이 메우는 5년 공백",
@@ -9509,15 +9509,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“200만 원이 140만 원” 국민연금 조기수령, 언제 손해 보나",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“200만 원이 272만 원” 국민연금 연기수령 5년, 평생 차이는?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“83세 11개월이 손익분기” 국민연금 연기수령이 더 유리한 조건",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "국민연금 140만 원과 272만 원, 조기수령·연기수령 갈리는 나이",
@@ -9729,15 +9729,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“3억 세금 1,361만 원” 퇴직연금 10년이면 달라지는 금액",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“IRP 넣으면 30% 감면” 퇴직연금 3억, 세금 얼마나 줄어드나",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“10년이면 408만 원 차이” 퇴직연금 일시금 vs 연금수령",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "퇴직금 3억, 일시금 1,361만 원보다 퇴직연금이 나은 뜻밖의 이유",
@@ -9948,15 +9948,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“1억 줄이면 월 43만 원” 전월세 전환율 5.25% 월세 상한은?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“월 100만 원은 상한 밖” 전월세 전환율 5.25%, 초과분은?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“전세 3억이 보증금 1억” 전월세 전환율 5.25% 월세는 얼마?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "전세 3억을 보증금 1억으로, 전월세 전환율 5.25%면 월세는?",
@@ -10168,15 +10168,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“4년이면 240만 원” 장기수선충당금 이사 가기 전 챙길 돈",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“집주인이 내야 할 돈” 장기수선충당금 세입자가 대신 냈다면?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“관리비 속에 숨어 있던 돈” 장기수선충당금 이사 때 돌려받는다",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "월 5만 원 장기수선충당금, 4년 240만 원이 사라지는 이유",
@@ -10392,15 +10392,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“2,000만 원까지 0원” 건강보험 피부양자 1만 원의 경계",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“2,001만 원이면 상실” 건강보험 피부양자 월 6만 7,830원",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“공적연금 100%와 50%” 건강보험 피부양자 소득 판정의 함정",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "부모님 국민연금 연 2,000만 원, 건강보험 피부양자 0원의 조건",
@@ -10615,15 +10615,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“원금 1억 꽉 채웠더니” 예금자보호 밖 400만 원, 연 4% 함정",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“1억 맡기면 400만 원 밖” 예금자보호 이자 포함, 안전 원금은?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“연 4%면 9,615만 원” 예금자보호 1억, 원금 얼마가 안전선?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "정기예금 1억 연 4%, 예금자보호가 400만 원을 잘라내는 이유",
@@ -10838,15 +10838,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“2년 넣으면 600만 원” 주택청약종합저축 이자 얼마 붙나?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“2년이면 600만 원” 청약통장 25만 원, 이자 19.4만 원뿐",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“10만 원이면 240만 원” 주택청약종합저축 1순위가 멀어지는 이유",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "청약통장 25만 원 2년, 600만 원 인정돼도 1순위는 왜?",
@@ -11061,15 +11061,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“1,000만이 500만 원” 2026 운전자보험 변호사비, 반값?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“새 계약만 자기부담 50%” 2026 운전자보험, 기존 계약은?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“500만 써도 250만 원” 2026 운전자보험 변호사비 보장",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "2026 운전자보험 변호사비, 1,000만 원이 500만 원만 나온다",
@@ -11295,15 +11295,15 @@ window.TOPICS_DATA = {
       "titles": [
         {
           "text": "“성년 자녀 5,000만 원” 증여세 0원의 조건, 1억 원이면?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“1억 원이면 485만 원” 자녀 증여세, 혼인·출산 공제로 0원?",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "“1억 5천만 원까지 0원” 증여세 면제 한도, 혼인·출산 공제 조건",
-          "kind": "hook"
+          "kind": "homefeed"
         },
         {
           "text": "성년 자녀 증여세, 5,000만 원은 0원 1억 원은 485만 원",

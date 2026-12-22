@@ -154,7 +154,7 @@
     return row;
   }
   function copyLineSaved(text, blog, name, kind, mode) {
-    var row = el('div', 'mini-title' + (kind === 'homefeed' ? ' hf' : ''));
+    var row = el('div', 'mini-title' + ((kind === 'homefeed' || kind === 'hook') ? ' hf' : ''));
     var wrap = el('span', 'mt-wrap');
     wrap.appendChild(el('span', 'mt-text', text));
     row.appendChild(wrap);
@@ -821,7 +821,7 @@
         var txt = typeof x === 'string' ? x : x.text;
         var kind = typeof x === 'string' ? 'search' : (x.kind || 'search');
         var row = copyLineSaved(txt, blog, t.name || '', kind);
-        if (kind === 'homefeed') {
+        if (kind === 'homefeed' || kind === 'hook') {
           (row.querySelector('.mt-wrap') || row).appendChild(el('span', 'kind-tag', '홈판형'));
         } else {
           (row.querySelector('.mt-wrap') || row).appendChild(el('span', 'kind-tag search', '검색형'));
