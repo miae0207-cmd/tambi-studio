@@ -1,7 +1,7 @@
 window.TOPICS_DATA = {
-  "updated": "2026-12-24T18:11:30+09:00",
+  "updated": "2026-12-25T20:56:12+09:00",
   "label": "2026년 12월 셋째 주",
-  "version": 133,
+  "version": 134,
   "blogs": [
     {
       "id": "drama",
@@ -9302,7 +9302,7 @@ window.TOPICS_DATA = {
           "alt": "전역일 하루가 기준이다"
         },
         {
-          "src": "assets/money/milcredit-body2.jpg?v=132",
+          "src": "assets/money/milcredit-body2.jpg?v=134",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 12개월 상한이 사라진다",
           "alt": "12개월 상한이 사라진다"
@@ -10199,7 +10199,7 @@ window.TOPICS_DATA = {
           "alt": "수강료와 재료비에 쓴다"
         },
         {
-          "src": "assets/money/afterschool-body5.jpg?v=132",
+          "src": "assets/money/afterschool-body5.jpg?v=134",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 학교 공지부터 확인한다",
           "alt": "학교 공지부터 확인한다"
@@ -11079,7 +11079,7 @@ window.TOPICS_DATA = {
           "alt": "학교가 참여해야 나온다"
         },
         {
-          "src": "assets/money/aiuniv-body5.jpg?v=132",
+          "src": "assets/money/aiuniv-body5.jpg?v=134",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 국고 200억이 들어간다",
           "alt": "국고 200억이 들어간다"
@@ -11271,7 +11271,7 @@ window.TOPICS_DATA = {
           "alt": "내년 사용분부터 바뀐다"
         },
         {
-          "src": "assets/money/transit27-body2.jpg?v=132",
+          "src": "assets/money/transit27-body2.jpg?v=134",
           "role": "body",
           "label": "본문 이미지 2 · 16:9 · 신용 15% 체크 30%",
           "alt": "신용 15% 체크 30%"
@@ -11496,7 +11496,7 @@ window.TOPICS_DATA = {
           "alt": "매달 신고로 간단해진다"
         },
         {
-          "src": "assets/money/insurejob-body5.jpg?v=132",
+          "src": "assets/money/insurejob-body5.jpg?v=134",
           "role": "body",
           "label": "본문 이미지 5 · 16:9 · 이직 전까지 자격이 간다",
           "alt": "이직 전까지 자격이 간다"
